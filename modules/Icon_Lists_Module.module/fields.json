@@ -1,0 +1,122 @@
+[ {
+  "id" : "e3d2f8ac-f041-af63-4256-23d3b6cf83d2",
+  "name" : "heading",
+  "label" : "Heading",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<h6>A Place Where You Can Thrive</h6>\n<h2>Why work at Michael James Remodeling ?</h2>\n<p>Working with Michael James Remodeling requires more than skill and experience; it requires a willingness to grow and dedication to exceeding client expectations by providing the best service in the industry.</p>"
+}, {
+  "id" : "78ddacbf-392a-74e7-bb4f-7fb1456b623f",
+  "name" : "item",
+  "label" : "Item",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : "26045cdb-68cc-7fbd-fbdd-17da7add7a59",
+    "default" : 4
+  },
+  "children" : [ {
+    "id" : "29a8c547-0cdb-1cf7-1f6e-8d4d01af79f0",
+    "name" : "image",
+    "label" : "Icon Image",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/About/icon-1-1.svg",
+      "alt" : "icon-1-1",
+      "loading" : "lazy",
+      "width" : 80,
+      "height" : 80,
+      "max_width" : 80,
+      "max_height" : 80
+    }
+  }, {
+    "id" : "26045cdb-68cc-7fbd-fbdd-17da7add7a59",
+    "name" : "title",
+    "label" : "Title",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Competitive salary based on experience"
+  }, {
+    "id" : "0ace62a7-8758-dcc3-52b1-bffa27d19838",
+    "name" : "sub_text",
+    "label" : "Sub Text",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Lorem ipsum dolor sit amet consectetur. "
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/About/icon-1-1.svg",
+      "alt" : "icon-1-1",
+      "loading" : "lazy",
+      "width" : 80,
+      "height" : 80,
+      "max_width" : 80,
+      "max_height" : 80
+    },
+    "title" : "Competitive salary based on experience",
+    "sub_text" : "Lorem ipsum dolor sit amet consectetur. "
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/About/icon-1-1.svg",
+      "alt" : "icon-1-1",
+      "loading" : "lazy",
+      "width" : 80,
+      "height" : 80,
+      "max_width" : 80,
+      "max_height" : 80
+    },
+    "title" : "Competitive salary based on experience",
+    "sub_text" : "Lorem ipsum dolor sit amet consectetur. "
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/About/icon-1-1.svg",
+      "alt" : "icon-1-1",
+      "loading" : "lazy",
+      "width" : 80,
+      "height" : 80,
+      "max_width" : 80,
+      "max_height" : 80
+    },
+    "title" : "Competitive salary based on experience",
+    "sub_text" : "Lorem ipsum dolor sit amet consectetur. "
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/About/icon-1-1.svg",
+      "alt" : "icon-1-1",
+      "loading" : "lazy",
+      "width" : 80,
+      "height" : 80,
+      "max_width" : 80,
+      "max_height" : 80
+    },
+    "title" : "Competitive salary based on experience",
+    "sub_text" : "Lorem ipsum dolor sit amet consectetur. "
+  } ]
+} ]

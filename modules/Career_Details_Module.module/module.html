@@ -1,0 +1,29 @@
+<div class="{{name}} crr-dtls-wrap">
+  <div class="page-center">
+    <div class="crr-dtls-otr"> 
+      {% for item in module.list_item %}
+        <div class="crr-dtls-item">
+          {% if item.header %}
+            <div class="crr-dtls-hdr">
+               <h2>{{ item.header }}</h2>
+            </div> 
+          {% endif %} 
+          {% if item.content %}
+              <div class="crr-dtls-desc">
+                {{ item.content }}
+              </div> 
+            {% endif %} 
+        </div> 
+      {% endfor %}
+    </div>
+	</div>
+</div>
+
+ 
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+ 

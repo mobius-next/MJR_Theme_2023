@@ -1,0 +1,169 @@
+.form-wrap {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    background-color: #214A3A;
+    padding: 100px 0px 40px;
+}
+ 
+.form-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+
+.form-hdr {
+    text-align: center;
+    padding-bottom: 15px;
+}
+ 
+.form-hdr h4 { 
+    color: #FFFFFF;
+}
+
+.form-hdr p {
+    color: #fff;
+    text-align: center;
+    font-size: 19.422px;
+    margin-bottom: 11px !important;
+}
+    
+.form-hdr h4 {
+    font-family: Plus Jakarta Sans,sans-serif;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    margin-bottom: 10px !important;
+}
+
+.form-hdr h2 {
+    color: #fff;
+}
+
+.form-main {
+    max-width: 1080px;
+    margin: 0px auto;
+}
+
+.form-main form input[type=email],
+.form-main form input[type=file],
+.form-main form input[type=number],
+.form-main form input[type=password],
+.form-main form input[type=search],
+.form-main form input[type=tel],
+.form-main form input[type=text],
+.form-main form select,
+.form-main form textarea {
+    background-color: #EEE;
+    border: 2px solid #EEE;
+    border-radius: 3px;
+    color: #214a3a;
+}
+
+.form-main .hs_submit.hs-submit {
+    text-align: right;
+}
+
+.form-main input.hs-button.primary.large {
+    border-radius: 3px;
+    background-color: #F0EFED;
+    color: #113628;
+    font-size: 18px;
+    font-family: Plus Jakarta Sans,sans-serif;
+}
+
+.form-main textarea {
+    height: 150px;
+    resize: none !important;
+}
+
+.form-main .hs_error_rollup {
+    display: none !important;
+}
+
+.form-main .submitted-message {
+    text-align: center;
+    color: #fff;
+    font-weight: 600;
+    font-size: 20px;
+    padding-top: 70px;
+}
+
+.form-main .submitted-message h1 ,
+.form-main .submitted-message h2 ,
+.form-main .submitted-message h3 ,
+.form-main .submitted-message h4 ,
+.form-main .submitted-message h5 ,
+.form-main .submitted-message h6 ,
+.form-main .submitted-message p ,
+.form-main .submitted-message span {
+    color: #fff;
+}
+
+
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+
+  
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+
+  .form-main input {
+      padding: 15px 20px !important;
+  }
+
+  .form-hdr h2 {
+      color: #fff;
+      font-size: 36px;
+  }
+   
+  .form-main .hs-form-field {
+      margin-bottom: 10px !important;
+  }
+
+  .form-main .hs_submit.hs-submit {
+      text-align: center;
+  }
+  
+  .form-hdr br {
+      display: none;
+  }
+  
+  .form-hdr p {
+      color: #fff; 
+      margin-bottom: 5px !important;
+      font-size: 14px;
+      margin-top: -5px !important;
+  }
+  
+  .form-hdr {
+      max-width: 100%;
+      padding: 0 20px 30px;
+      text-align: center;
+  }
+  
+  .form-main .submitted-message { 
+      padding-top: 20px; 
+  }
+  
+  
+}
+
+@media (max-width: 479px) {
+
+  .form-hdr h4 { 
+      font-size: 14px;
+  }
+  
+  .form-main input.hs-button.primary.large { 
+      font-size: 16px;
+      padding: 12px 20px!important;
+  }
+  
+}

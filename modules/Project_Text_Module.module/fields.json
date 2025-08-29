@@ -1,0 +1,20 @@
+[ {
+  "id" : "c3fd75e9-12d1-080f-7822-f93b789d60bd",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Transitional Master Suite Remodel"
+}, {
+  "id" : "5ca85f96-fa74-b8fe-543c-aca74ea87de1",
+  "name" : "content",
+  "label" : "Content",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<p>This master suite remodel included a complete gut of the existing master bathroom, installation of a new zero-entry shower, brick accent wall, acrylic tub with barrel shiplap ceiling, and heated tile floor. The master bedroom remodel included new doors, moldings, brick accent wall as well as a new fireplace façade and reclaimed timber mantlepiece.</p>"
+} ]

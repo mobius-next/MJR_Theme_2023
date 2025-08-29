@@ -1,0 +1,60 @@
+{% if module.display_section %} 
+<div class="{{name}} glry-wrap">
+  <div class="page-center">
+    <div class="glry-main"> 
+      <div class="glry-left"> 
+        <div class="iglry-otr"> 
+          <div class="gallery"> 
+            {% for item in module.gallery_item %}
+              <div class="iglry-items">
+                 <a href="{{ item.image.src }}" class="tile" >
+                   <div class="iglry-gimg" style="background-image: url({{ item.image.src }});">
+                   </div>
+                 </a> 
+              </div> 
+            {% endfor %}
+          </div> 
+        </div>  
+      </div>
+      <div class="glry-rgt">
+        {% if module.header %}
+          <div class="glry-hdr">
+             <h3>{{ module.header }}</h3>
+          </div> 
+        {% endif %}
+        {% if module.content %}
+          <div class="glry-desc">
+             {{ module.content }}
+          </div> 
+        {% endif %} 
+      </div> 
+    </div> 
+	</div>
+</div>
+ 
+{% require_css %}
+<style> 
+   
+</style>
+{% end_require_css %}
+ 
+{% require_js %}
+<script> 
+  
+$(document).ready(function() {
+    $('.tile').magnificPopup({
+        type: 'image',
+        gallery: {
+            enabled: true
+        }
+    });
+});
+
+</script>
+{% end_require_js %}
+{% endif %}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/magnific-popup.css"> 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js"></script>
+    
+
+

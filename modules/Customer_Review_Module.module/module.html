@@ -1,0 +1,101 @@
+<div class="cstm-sldr-wrap" >
+  <div class="page-center">
+    <div class="cstm-sldr-main ">  
+      <div class="cstm-hdr-otr"> 
+        {% if module.header %}
+          <div class="cstm-sldr-header"> 
+            <h2>{{ module.header }}</h2>
+          </div>
+        {% endif %}  
+        {% if module.description %}
+          <div class="cstm-sldr-desc">  
+            {{ module.description }}
+          </div>
+        {% endif %} 
+      </div>
+      <div class="cstm-sldr-otr"> 
+        {% for item in module.item %}
+            <div class="cstm-sldr-item"> 
+              <div class="sldr-stars"> 
+                {% if item.star_image.src %}
+                  {% set sizeAttrs = 'width="{{ item.star_image.width }}" height="{{ item.star_image.height }}"' %}
+                  {% if item.star_image.size_type == 'auto' %}
+                    {% set sizeAttrs = 'width="{{ item.star_image.width }}" height="{{ item.star_image.height }}" style="max-width: 100%; height: auto;"' %}
+                  {% elif item.star_image.size_type == 'auto_custom_max' %}
+                    {% set sizeAttrs = 'width="{{ item.star_image.max_width }}" height="{{ item.star_image.max_height }}" style="max-width: 100%; height: auto;"' %}
+                  {% endif %}
+                   {% set loadingAttr = item.star_image.loading != 'disabled' ? 'loading="{{ item.star_image.loading }}"' : '' %}
+                  <img src="{{ item.star_image.src }}" alt="{{ item.star_image.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+                {% endif %}
+              </div>
+              <div class="sldr-item-inr">  
+                <div class="sldr-content"> 
+                  {% if item.quote %}
+                    <div class="sldr-quote"> 
+                      {{ item.quote }}
+                    </div>
+                  {% endif %}  
+                  {% if item.pname %}
+                    <div class="sldr-name"> 
+                      <p>{{ item.pname }}</p>
+                    </div>
+                  {% endif %}
+                </div>  
+              </div> 
+            </div>
+        {% endfor %}
+      </div> 
+    </div>
+  </div>
+</div>
+
+{% require_css %}
+<style> 
+   
+</style>
+{% end_require_css %}
+ 
+{% require_js %}
+<script>
+   
+  $(document).ready(function() {
+    $('.cstm-sldr-otr').slick({        
+      autoplay: true,
+      autoplaySpeed: 5000, 
+      slidesToShow: 1, 
+      slidesToScroll: 1,       
+      dots: false, 
+      infinite: true,
+      arrows: true, 
+        responsive: [
+  				  {
+  				    breakpoint: 1024,
+  				    settings: { 
+  				    }
+  				  },
+    				{
+      				breakpoint: 900,
+      				settings: {
+        			slidesToShow: 2,
+        			slidesToScroll: 1,
+              arrows: true, 
+                dots: false
+     					}
+    				},
+    				{
+     					breakpoint: 500,
+     					settings: {
+        			slidesToShow: 1,
+        			slidesToScroll: 1,
+              arrows: true, 
+                dots: false
+      			}
+    				}
+  				]  
+    });    
+  });  
+  
+</script>
+{% end_require_js %}
+
+ 

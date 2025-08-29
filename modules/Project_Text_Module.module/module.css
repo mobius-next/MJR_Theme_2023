@@ -1,0 +1,102 @@
+.prj-txt-wrap {
+    position: relative; 
+    display: inline-block;
+    width: 100%; 
+}
+ 
+.prj-txt-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+ 
+.prj-txt-main { 
+    position: relative;
+}
+  
+.prj-txt-top {
+    display: block;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center; 
+}
+  
+.prj-txt-left {
+    text-align:center;
+}
+
+.prj-txt-rgt {
+    
+}
+
+.prj-txt-hdr h2 {
+    color: #113628;
+    font-size: 62px;
+}
+
+.prj-txt-desc p {
+    color: #656565;
+    font-size: 18px;
+}
+ 
+ 
+
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+  
+  .prj-txt-hdr h2 { 
+      font-size: 40px;
+  }
+
+   
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+     
+  .prj-txt-hdr h2 {
+      color: #333;
+      font-size: 26px;
+  }
+
+  .prj-txt-desc p {  
+    font-size: 16px;
+}
+  .prj-txt-hdr {
+      text-align: center;
+  }
+   
+  .prj-txt-left {
+      width: 100%;
+  }
+  
+  .prj-txt-rgt {
+      width: 100%;
+  }
+
+  
+  
+}
+
+@media (max-width: 479px) {
+
+  .prj-txt-hdr {    
+      margin: 0px auto;
+  }
+  
+  .prj-txt-hdr h2 {
+      color: #333;
+  }
+  
+  .prj-txt-hdr {  
+      max-width: 100%;
+  }
+  
+  
+   
+}

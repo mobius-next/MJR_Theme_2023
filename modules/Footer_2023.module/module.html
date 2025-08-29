@@ -1,0 +1,139 @@
+<div class="{{name}} footer-wrap footer-mjr">
+  <div class="footer-top desk-display">
+    <div class="page-center">
+       <div class="footer-otr ">  
+          <div class="footer-col footer-col1"> 
+            <div class="footer-logo">  
+              {% set loadingAttr = module.logo.loading != 'disabled' ? '{{ module.logo.loading }}' : '' %} 
+              {% logo
+                override_inherited_src="{{ module.logo.override_inherited_src }}"
+                src="{{ module.logo.src }}"
+                alt="{{ module.logo.alt }}"
+                width="{{ module.logo.width }}"
+                height="{{ module.logo.height }}"
+                loading="{{ loadingAttr }}"
+                suppress_company_name="{{ module.logo.suppress_company_name }}"
+              %} 
+            </div> 
+          </div>
+          <div class="footer-col footer-col2"> 
+            <div class="footer-title"> 
+               <h5>{{ module.column_1.title }}</h5> 
+            </div>
+            <div class="footer-menu"> 
+              {% simple_menu menu_tree="{{ module.column_1.menu }}" %}
+            </div>
+         </div> 
+         <div class="footer-col footer-col3"> 
+            <div class="footer-title"> 
+               <h5>{{ module.column_2.title }}</h5>
+            </div>
+            <div class="footer-menu"> 
+              {% simple_menu menu_tree="{{ module.column_2.menu }}" %}
+            </div>
+         </div> 
+         <div class="footer-col footer-col4"> 
+            <div class="footer-title"> 
+               <h5>{{ module.column_3.title }}</h5>
+            </div>
+            <div class="footer-txt"> 
+               {{ module.column_3.contact_details }}
+            </div>
+            <div class="footer-social"> 
+              {% simple_menu menu_tree="{{ module.column_3.social_menu }}" %}
+            </div>
+         </div> 
+      </div>  
+    </div>
+  </div>
+  
+  <div class="footer-top mob-display">
+    <div class="page-center">  
+       <div class="footer-otr ">  
+          <div class="footer-col footer-col1">  
+            <div class="footer-logo">  
+              {% set loadingAttr = module.logo.loading != 'disabled' ? '{{ module.logo.loading }}' : '' %} 
+              {% logo
+                override_inherited_src="{{ module.logo.override_inherited_src }}"
+                src="{{ module.logo.src }}"
+                alt="{{ module.logo.alt }}"
+                width="{{ module.logo.width }}"
+                height="{{ module.logo.height }}"
+                loading="{{ loadingAttr }}"
+                suppress_company_name="{{ module.logo.suppress_company_name }}"
+              %} 
+            </div> 
+          </div>
+          <div class="footer-col footer-col2"> 
+            <div class="accordion-item">
+              <div class="accordion-inner">
+                <h5 class="accordion-title">{{ module.column_1.title }} <span class="ftr-icon"><img src="https://info.michaeljamesremodeling.com/hubfs/MJR_2023/Images/General/right-arrow.svg" alt="right-arrow" width="26" height="26"></span></h5>
+                <div class="accordion-content" style="display:none">
+                  <div class="footer-menu"> 
+                    {% simple_menu menu_tree="{{ module.column_1.menu }}" %}
+                  </div>
+                </div>
+              </div>
+            </div> 
+         </div> 
+         <div class="footer-col footer-col3"> 
+            <div class="accordion-item">
+              <div class="accordion-inner">
+                <h5 class="accordion-title">{{ module.column_2.title }} <span class="ftr-icon"><img src="https://info.michaeljamesremodeling.com/hubfs/MJR_2023/Images/General/right-arrow.svg" alt="right-arrow" width="26" height="26"></span></h5>
+                <div class="accordion-content" style="display:none">
+                  <div class="footer-menu"> 
+                    {% simple_menu menu_tree="{{ module.column_2.menu }}" %}
+                  </div>
+                </div>
+              </div>
+            </div> 
+         </div> 
+         <div class="footer-col footer-col4"> 
+           <div class="accordion-item">
+              <div class="accordion-inner">
+                <h5 class="accordion-title">{{ module.column_3.title }} <span class="ftr-icon"><img src="https://info.michaeljamesremodeling.com/hubfs/MJR_2023/Images/General/right-arrow.svg" alt="right-arrow" width="26" height="26"></span></h5>
+                <div class="accordion-content" style="display:none">
+                  <div class="footer-txt"> 
+                     {{ module.column_3.contact_details }}
+                  </div>
+                </div>
+              </div>
+            </div>   
+            <div class="footer-social"> 
+              {% simple_menu menu_tree="{{ module.column_3.social_menu }}" %}
+            </div>
+         </div> 
+      </div>
+    </div>
+  </div>
+  <div class="footer-btm">
+    <div class="page-center">
+      <div class="footer-btm-inr">
+        <div class="footer-btm-left">
+          <div class="footer-cpyrgt">  
+            <p>{{ module.copyright_text }}</p>   
+          </div>
+        </div>
+        <div class="footer-btm-rgt">
+          <div class="footer-smenu"> 
+           {# {% simple_menu menu_tree="{{ module.privacy_menu }}" %}#}
+          </div> 
+        </div> 
+      </div>
+    </div>   
+	</div>
+</div>
+ 
+<a href="javascript:;" id="backToTop" class="back-to-top" style="display:none;">
+  <i class="fa-solid fa-chevron-up"></i> 
+</a>
+ 
+
+{% require_css %}
+<style> 
+   
+  
+</style>
+{% end_require_css %}
+ 
+ 

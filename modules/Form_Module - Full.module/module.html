@@ -1,0 +1,40 @@
+<div class="{{name}} cform-wrap">
+  <div class="page-center">
+    <div class="cform-otr">
+      <div class="cform-top"> 
+        <div class="cform-top-inr"> 
+          <div class="cform-inner"> 
+            {% if module.heading %}
+              <div class="cform-hdr">
+                {{ module.heading }}
+              </div> 
+            {% endif %}  
+          </div>
+        </div>  
+      </div>
+      <div class="cform-btm"> 
+        <div class="cform-btm-inr">  
+         <div class="cform-main"> 
+            {% form
+              form_to_use="{{ module.form.form_id }}"
+              response_response_type="{{ module.form.response_type }}"
+              response_message="{{ module.form.message }}"
+              response_redirect_id="{{ module.form.redirect_id }}"
+              response_redirect_url="{{module.form.redirect_url}}"
+              gotowebinar_webinar_key="{{ module.form.gotowebinar_webinar_key }}"
+            %}
+         </div> 
+        </div>
+      </div>  
+    </div> 
+	</div>
+</div>
+
+ 
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+ 

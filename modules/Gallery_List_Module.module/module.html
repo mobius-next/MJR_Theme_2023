@@ -1,0 +1,43 @@
+<div class="{{name}} glry-list-wrap">
+  <div class="page-center">
+    {% if module.header %}
+       <div class="glry-list-header">
+         <h1>{{ module.header }}</h1>
+       </div> 
+    {% endif %} 
+    
+    <div class="glry-list-main"> 
+      {% for item in module.item %}
+       <div class="glry-list-item" style="background-image: url({{ item.image.src }});"> 
+         <div class="glry-litem-inr">
+           <div class="glry-litem-link">
+             {% set href = item.link.url.href %}
+              {% if item.link.url.type is equalto "EMAIL_ADDRESS" %}
+                {% set href = "mailto:" + href %}
+              {% endif %}
+              <a href="{{ href }}"
+                {% if item.link.open_in_new_tab %}target="_blank"{% endif %}
+                {% if item.link.rel %}rel="{{ item.link.rel }}"{% endif %}
+                > 
+              </a>
+           </div> 
+           {% if item.text %}
+             <div class="glry-list-txt">
+                <h3>{{ item.text }}</h3>
+              </div> 
+            {% endif %} 
+          </div>
+        </div>
+      {% endfor %}
+    </div> 
+	</div>
+</div>
+ 
+ 
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+  

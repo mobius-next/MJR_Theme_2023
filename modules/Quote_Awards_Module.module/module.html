@@ -1,0 +1,94 @@
+<div class="qte-awrd-wrap" >
+  <div class="page-center">
+    <div class="qte-awrd-main">  
+      <div class="qte-awrd-top">  
+        <div class="qte-top-inr">
+          <div class="qte-top-left">
+            <div class="qte-icon"> 
+               {% if module.block.quote_icon.src %}
+                {% set sizeAttrs = 'width="{{ module.block.quote_icon.width }}" height="{{ module.block.quote_icon.height }}"' %}
+                {% if module.block.quote_icon.size_type == 'auto' %}
+                  {% set sizeAttrs = 'width="{{ module.block.quote_icon.width }}" height="{{ module.block.quote_icon.height }}" style="max-width: 100%; height: auto;"' %}
+                {% elif module.block.quote_icon.size_type == 'auto_custom_max' %}
+                  {% set sizeAttrs = 'width="{{ module.block.quote_icon.max_width }}" height="{{ module.block.quote_icon.max_height }}" style="max-width: 100%; height: auto;"' %}
+                {% endif %}
+                 {% set loadingAttr = module.block.quote_icon.loading != 'disabled' ? 'loading="{{ module.block.quote_icon.loading }}"' : '' %}
+                <img src="{{ module.block.quote_icon.src }}" alt="{{ module.block.quote_icon.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+              {% endif %}
+            </div>
+            <div class="qte-pimg"> 
+               {% if module.block.person_image.src %}
+                {% set sizeAttrs = 'width="{{ module.block.person_image.width }}" height="{{ module.block.person_image.height }}"' %}
+                {% if module.block.person_image.size_type == 'auto' %}
+                  {% set sizeAttrs = 'width="{{ module.block.person_image.width }}" height="{{ module.block.person_image.height }}" style="max-width: 100%; height: auto;"' %}
+                {% elif module.block.person_image.size_type == 'auto_custom_max' %}
+                  {% set sizeAttrs = 'width="{{ module.block.person_image.max_width }}" height="{{ module.block.person_image.max_height }}" style="max-width: 100%; height: auto;"' %}
+                {% endif %}
+                 {% set loadingAttr = module.block.person_image.loading != 'disabled' ? 'loading="{{ module.block.person_image.loading }}"' : '' %}
+                <img src="{{ module.block.person_image.src }}" alt="{{ module.block.person_image.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+              {% endif %}
+            </div>
+          </div>
+          <div class="qte-top-rgt">
+            <div class="qte-content"> 
+              {% if module.block.pname %}
+               <div class="qte-name mob-display"> 
+                 <p>{{ module.block.pname }}</p>
+               </div>
+             {% endif %}
+              {% if module.block.quote %}
+                <div class="qte-quote"> 
+                  {{ module.block.quote }}
+                </div>
+             {% endif %}  
+             {% if module.block.pname %}
+               <div class="qte-name desk-display"> 
+                 <p>{{ module.block.pname }}</p>
+               </div>
+             {% endif %}
+            </div>  
+            <div class="qte-icon2"> 
+               {% if module.block.quote_icon_2.src %}
+                {% set sizeAttrs = 'width="{{ module.block.quote_icon_2.width }}" height="{{ module.block.quote_icon_2.height }}"' %}
+                {% if module.block.quote_icon_2.size_type == 'auto' %}
+                  {% set sizeAttrs = 'width="{{ module.block.quote_icon_2.width }}" height="{{ module.block.quote_icon_2.height }}" style="max-width: 100%; height: auto;"' %}
+                {% elif module.block.quote_icon_2.size_type == 'auto_custom_max' %}
+                  {% set sizeAttrs = 'width="{{ module.block.quote_icon_2.max_width }}" height="{{ module.block.quote_icon_2.max_height }}" style="max-width: 100%; height: auto;"' %}
+                {% endif %}
+                 {% set loadingAttr = module.block.quote_icon_2.loading != 'disabled' ? 'loading="{{ module.block.quote_icon_2.loading }}"' : '' %}
+                <img src="{{ module.block.quote_icon_2.src }}" alt="{{ module.block.quote_icon_2.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+              {% endif %}
+            </div>
+          </div>
+        </div> 
+      </div> 
+      
+      <div class="qte-awrd-btm"> 
+        {% for item in module.award_item %}
+          <div class="awrd-item"> 
+            <div class="awrd-img"> 
+              {% if item.image.src %}
+                {% set sizeAttrs = 'width="{{ item.image.width }}" height="{{ item.image.height }}"' %}
+                {% if item.image.size_type == 'auto' %}
+                  {% set sizeAttrs = 'width="{{ item.image.width }}" height="{{ item.image.height }}" style="max-width: 100%; height: auto;"' %}
+                {% elif item.image.size_type == 'auto_custom_max' %}
+                  {% set sizeAttrs = 'width="{{ item.image.max_width }}" height="{{ item.image.max_height }}" style="max-width: 100%; height: auto;"' %}
+                {% endif %}
+                 {% set loadingAttr = item.image.loading != 'disabled' ? 'loading="{{ item.image.loading }}"' : '' %}
+                <img src="{{ item.image.src }}" alt="{{ item.image.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+              {% endif %} 
+            </div> 
+          </div>
+        {% endfor %}
+      </div> 
+    </div>
+  </div>
+</div>
+
+{% require_css %}
+<style> 
+   
+</style>
+{% end_require_css %}
+  
+ 

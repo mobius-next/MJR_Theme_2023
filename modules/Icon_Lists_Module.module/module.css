@@ -1,0 +1,155 @@
+.icon-lists-wrap {
+    position: relative; 
+    display: inline-block;
+    width: 100%; 
+}
+ 
+.icon-lists-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+ 
+.icon-lists-otr {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.icon-lists-left {
+    width: 37%;
+}
+
+.icon-lists-rgt {
+    width: 63%;
+}
+
+.iblrb-header {
+    padding-bottom: 20px;
+    max-width: 400px;
+}
+
+.icon-lists-main { 
+    display: flex;
+    flex-wrap: wrap; 
+}
+   
+.icon-lists-item {
+    width: 47.5%; 
+    margin: 10px;
+    position: relative;
+}
+      
+.iblrb-icon {
+    margin-bottom: 10px;
+    min-height: 90px;
+}
+
+.iblrb-title h4 {
+    font-family: Plus Jakarta Sans, sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    color: #113628;
+    letter-spacing: 0.01em;
+}
+
+.iblrb-stxt p {
+    color: #656565;
+    font-size: 18px;
+}
+
+.iblrb-header h2 {
+    max-width: 260px;
+}
+ 
+.iblrb-header h6 {
+    font-family: Plus Jakarta Sans, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.iblrb-header p {
+    font-size: 18px;
+}
+
+
+
+
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+
+  .iblrb-header {
+      max-width: 100%;
+      padding-bottom: 20px;
+  }
+  
+  .icon-lists-rgt {
+      width: 100%;
+      padding-top: 20px;
+  }
+  
+  .iblrb-header h2 {
+      max-width: 100%;
+  }
+  
+  .icon-lists-left {
+      width: 100%;
+  }
+
+  .iblrb-title h3 { 
+      font-size: 30px;
+  }
+  
+  .iblrb-stxt p { 
+      font-size: 20px;
+  }
+  
+  .icon-lists-item { 
+      width: 47%;
+  }
+  
+  
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+ 
+  .iblrb-title h3 { 
+      font-size: 24px;
+  }
+  
+  .icon-lists-item {
+      margin: 5px 5px 20px;
+      width: 100%;
+  }
+  
+  .iblrb-stxt p { 
+      font-size: 16px;
+  }
+  
+  .iblrb-icon {
+      margin-bottom: 25px;
+      min-height: auto;
+  }
+    
+  .iblrb-icon img {
+      max-width: 75px !important;
+  }
+ 
+  .iblrb-title h4 { 
+      font-size: 20px; 
+  }
+  
+  
+}
+
+@media (max-width: 479px) {
+ 
+  
+  
+}

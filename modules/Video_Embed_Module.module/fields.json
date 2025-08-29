@@ -1,0 +1,38 @@
+[ {
+  "id" : "401a7c67-92e7-1ad5-233a-4a7ed10b3cef",
+  "name" : "video_embed",
+  "label" : "Video Embed",
+  "required" : false,
+  "locked" : false,
+  "supported_source_types" : [ "oembed", "html" ],
+  "supported_oembed_types" : [ "photo", "video", "link", "rich" ],
+  "resizable" : true,
+  "show_preview" : true,
+  "supported_media_bridge_providers" : [ ],
+  "type" : "embed",
+  "display_width" : null,
+  "default" : {
+    "source_type" : "oembed",
+    "oembed_url" : "https://youtu.be/jpv2SBCJKCM",
+    "oembed_response" : {
+      "type" : "video",
+      "version" : "1.0",
+      "html" : "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/jpv2SBCJKCM?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen title=\"What do customers think of Michael James Remodeling?\"></iframe>",
+      "title" : "What do customers think of Michael James Remodeling?",
+      "author_name" : "Michael James Remodeling",
+      "author_url" : "https://www.youtube.com/@michaeljamesremodeling3351",
+      "provider_name" : "YouTube",
+      "provider_url" : "https://www.youtube.com/",
+      "thumbnail_url" : "https://i.ytimg.com/vi/jpv2SBCJKCM/hqdefault.jpg",
+      "thumbnail_width" : "480",
+      "thumbnail_height" : "360",
+      "height" : "113",
+      "width" : "200"
+    },
+    "width" : 200,
+    "height" : 113,
+    "size_type" : "auto_full_width",
+    "max_width" : 200,
+    "max_height" : 113
+  }
+} ]

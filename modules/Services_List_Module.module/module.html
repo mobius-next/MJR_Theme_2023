@@ -1,0 +1,102 @@
+<div class="{{name}} serv-txt-wrap">
+  <div class="page-center1"> 
+     <div class="serv-txt-otr">  
+       <div class="serv-txt-left" style="background-image: url({{ module.image.src }});">  
+          <div class="serv-txt-image">
+            {% if module.image.src %}
+              {% set sizeAttrs = 'width="{{ module.image.width }}" height="{{ module.image.height }}"' %}
+              {% if module.image.size_type == 'auto' %}
+                {% set sizeAttrs = 'width="{{ module.image.width }}" height="{{ module.image.height }}" style="max-width: 100%; height: auto;"' %}
+              {% elif module.image.size_type == 'auto_custom_max' %}
+                {% set sizeAttrs = 'width="{{ module.image.max_width }}" height="{{ module.image.max_height }}" style="max-width: 100%; height: auto;"' %}
+              {% endif %}
+               {% set loadingAttr = module.image.loading != 'disabled' ? 'loading="{{ module.image.loading }}"' : '' %}
+              <img src="{{ module.image.src }}" alt="{{ module.image.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+            {% endif %}
+          </div>  
+       </div> 
+       <div class="serv-txt-rgt"> 
+         <div class="serv-rgt-otr"> 
+           <div class="serv-rgt-top"> 
+             {% if module.header %}
+              <div class="serv-txt-hdr">
+                 <h2>{{ module.header }}</h2>
+              </div> 
+              {% endif %}
+              {% if module.content %}
+                <div class="serv-txt-cnt">
+                  {{ module.content }}
+                </div> 
+              {% endif %} 
+           </div> 
+           <div class="serv-rgt-btm">  
+             <div class="serv-btm-left">  
+              {% if module.title %}
+                <div class="serv-title">
+                   <h2>{{ module.title }}</h2>
+                </div> 
+              {% endif %}
+              {% if module.sub_title %}
+                <div class="serv-stle">
+                   <p>{{ module.sub_title }}</p>
+                </div> 
+              {% endif %}
+              <div class="desk-display"> 
+                 {% if module.button.text %}
+                  <div class="serv-btn {{ module.button.class }}">
+                    {% set href = module.button.link.url.href %}
+                    {% if module.button.link.url.type is equalto "EMAIL_ADDRESS" %}
+                      {% set href = "mailto:" + href %}
+                    {% endif %}
+                    <a href="{{ href }}"
+                      {% if module.button.link.open_in_new_tab %}target="_blank"{% endif %}
+                      {% if module.button.link.rel %}rel="{{ module.button.link.rel }}"{% endif %}
+                      >
+                      {{ module.button.text }}
+                    </a>
+                  </div> 
+                {% endif %} 
+               </div>
+             </div>
+             <div class="serv-btm-rgt">  
+                <div class="serv-list-otr">
+                  {% for item in module.list_item %}
+                   <div class="serv-list-item">
+                     <div class="serv-list">
+                      <a href="{{ item.link.href }}"><i class="fa-solid fa-chevron-right"></i> {{ item.text }}</a>
+                     </div> 
+                   </div> 
+                  {% endfor %}
+                </div> 
+                <div class="mob-display">
+                 {% if module.button.text %}
+                  <div class="serv-btn {{ module.button.class }}">
+                    {% set href = module.button.link.url.href %}
+                    {% if module.button.link.url.type is equalto "EMAIL_ADDRESS" %}
+                      {% set href = "mailto:" + href %}
+                    {% endif %}
+                    <a href="{{ href }}"
+                      {% if module.button.link.open_in_new_tab %}target="_blank"{% endif %}
+                      {% if module.button.link.rel %}rel="{{ module.button.link.rel }}"{% endif %}
+                      >
+                      {{ module.button.text }}
+                    </a>
+                  </div> 
+                {% endif %} 
+               </div>
+             </div>
+           </div> 
+          </div> 
+        </div>
+     </div>   
+	</div>
+</div>
+
+ 
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+ 

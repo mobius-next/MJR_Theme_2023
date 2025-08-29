@@ -1,0 +1,184 @@
+<div class="{{name}} glry-wrap">
+  <div class="page-center"> 
+    <div class="glry-main-otr"> 
+      {% for item in module.gallery_item %}
+      <div class="glry-main"> 
+        <div class="iglry-otr"> 
+          <div class="gallery"> 
+            <div class="iglry-left"> 
+              <div class="iglry-left-btm"> 
+                <div class="iglry-lbtm-col">
+                  <a href="{{ item.image_1.src }}" class="tile" > 
+                     <div class="iglry-gimg iglry-limg2" style="">
+                        {% if item.image_1.src %}
+                          {% set sizeAttrs = 'width="{{ item.image_1.width }}" height="{{ item.image_1.height }}"' %}
+                          {% if item.image_1.size_type == 'auto' %}
+                            {% set sizeAttrs = 'width="{{ item.image_1.width }}" height="{{ item.image_1.height }}" style="max-width: 100%; height: auto;"' %}
+                          {% elif item.image_1.size_type == 'auto_custom_max' %}
+                            {% set sizeAttrs = 'width="{{ item.image_1.max_width }}" height="{{ item.image_1.max_height }}" style="max-width: 100%; height: auto;"' %}
+                          {% endif %}
+                           {% set loadingAttr = item.image_1.loading != 'disabled' ? 'loading="{{ item.image_1.loading }}"' : '' %}
+                          <img src="{{ item.image_1.src }}" alt="{{ item.image_1.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+                        {% endif %}
+                     </div> 
+                 </a> 
+                </div>
+                <div class="iglry-lbtm-col">
+                  <a href="{{ item.image_2.src }}" class="tile" > 
+                     <div class="iglry-gimg iglry-limg3" style="">
+                        {% if item.image_2.src %}
+                          {% set sizeAttrs = 'width="{{ item.image_2.width }}" height="{{ item.image_2.height }}"' %}
+                          {% if item.image_2.size_type == 'auto' %}
+                            {% set sizeAttrs = 'width="{{ item.image_2.width }}" height="{{ item.image_2.height }}" style="max-width: 100%; height: auto;"' %}
+                          {% elif item.image_2.size_type == 'auto_custom_max' %}
+                            {% set sizeAttrs = 'width="{{ item.image_2.max_width }}" height="{{ item.image_2.max_height }}" style="max-width: 100%; height: auto;"' %}
+                          {% endif %}
+                           {% set loadingAttr = item.image_2.loading != 'disabled' ? 'loading="{{ item.image_2.loading }}"' : '' %}
+                          <img src="{{ item.image_2.src }}" alt="{{ item.image_2.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+                        {% endif %}
+                     </div> 
+                 </a>
+                </div>
+              </div> 
+               <a href="{{ item.image_3.src }}" class="tile" > 
+                   <div class="iglry-gimg iglry-limg1" style="">
+                      {% if item.image_3.src %}
+                        {% set sizeAttrs = 'width="{{ item.image_3.width }}" height="{{ item.image_3.height }}"' %}
+                        {% if item.image_3.size_type == 'auto' %}
+                          {% set sizeAttrs = 'width="{{ item.image_3.width }}" height="{{ item.image_3.height }}" style="max-width: 100%; height: auto;"' %}
+                        {% elif item.image_3.size_type == 'auto_custom_max' %}
+                          {% set sizeAttrs = 'width="{{ item.image_3.max_width }}" height="{{ item.image_3.max_height }}" style="max-width: 100%; height: auto;"' %}
+                        {% endif %}
+                         {% set loadingAttr = item.image_3.loading != 'disabled' ? 'loading="{{ item.image_3.loading }}"' : '' %}
+                        <img src="{{ item.image_3.src }}" alt="{{ item.image_3.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+                      {% endif %}
+                   </div> 
+               </a>  
+            </div>
+            <div class="iglry-rgt">
+               <a href="{{ item.image_4.src }}" class="tile" > 
+                 <div class="iglry-gimg iglry-rimg1" style="">
+                    {% if item.image_4.src %}
+                      {% set sizeAttrs = 'width="{{ item.image_4.width }}" height="{{ item.image_4.height }}"' %}
+                      {% if item.image_4.size_type == 'auto' %}
+                        {% set sizeAttrs = 'width="{{ item.image_4.width }}" height="{{ item.image_4.height }}" style="max-width: 100%; height: auto;"' %}
+                      {% elif item.image_4.size_type == 'auto_custom_max' %}
+                        {% set sizeAttrs = 'width="{{ item.image_4.max_width }}" height="{{ item.image_4.max_height }}" style="max-width: 100%; height: auto;"' %}
+                      {% endif %}
+                       {% set loadingAttr = item.image_4.loading != 'disabled' ? 'loading="{{ item.image_4.loading }}"' : '' %}
+                      <img src="{{ item.image_4.src }}" alt="{{ item.image_4.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+                    {% endif %}
+                 </div> 
+               </a>  
+              <div class="iglry-rgt-btm"> 
+                <div class="iglry-rbtm-col">
+                  <a href="{{ item.image_5.src }}" class="tile" > 
+                     <div class="iglry-gimg iglry-rimg2" style="">
+                        {% if item.image_5.src %}
+                          {% set sizeAttrs = 'width="{{ item.image_5.width }}" height="{{ item.image_5.height }}"' %}
+                          {% if item.image_5.size_type == 'auto' %}
+                            {% set sizeAttrs = 'width="{{ item.image_5.width }}" height="{{ item.image_5.height }}" style="max-width: 100%; height: auto;"' %}
+                          {% elif item.image_5.size_type == 'auto_custom_max' %}
+                            {% set sizeAttrs = 'width="{{ item.image_5.max_width }}" height="{{ item.image_5.max_height }}" style="max-width: 100%; height: auto;"' %}
+                          {% endif %}
+                           {% set loadingAttr = item.image_5.loading != 'disabled' ? 'loading="{{ item.image_5.loading }}"' : '' %}
+                          <img src="{{ item.image_5.src }}" alt="{{ item.image_5.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+                        {% endif %}
+                     </div> 
+                   </a> 
+                </div>
+                <div class="iglry-rbtm-col">
+                  <a href="{{ item.image_6.src }}" class="tile" > 
+                     <div class="iglry-gimg iglry-rimg3" style="">
+                        {% if item.image_6.src %}
+                          {% set sizeAttrs = 'width="{{ item.image_6.width }}" height="{{ item.image_6.height }}"' %}
+                          {% if item.image_6.size_type == 'auto' %}
+                            {% set sizeAttrs = 'width="{{ item.image_6.width }}" height="{{ item.image_6.height }}" style="max-width: 100%; height: auto;"' %}
+                          {% elif item.image_6.size_type == 'auto_custom_max' %}
+                            {% set sizeAttrs = 'width="{{ item.image_6.max_width }}" height="{{ item.image_6.max_height }}" style="max-width: 100%; height: auto;"' %}
+                          {% endif %}
+                           {% set loadingAttr = item.image_6.loading != 'disabled' ? 'loading="{{ item.image_6.loading }}"' : '' %}
+                          <img src="{{ item.image_6.src }}" alt="{{ item.image_6.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+                        {% endif %}
+                     </div> 
+                   </a>
+                </div>
+              </div>  
+            </div> 
+          </div> 
+        </div>  
+      </div> 
+      {% endfor %}
+    </div>
+	</div>
+</div>
+ 
+
+ 
+
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+ 
+
+{% require_js %}
+<script> 
+  
+$(document).ready(function() {
+    $('.glry-main-otr').slick({        
+      autoplay: false,
+      autoplaySpeed: 5000, 
+      slidesToShow: 1, 
+      slidesToScroll: 1,
+      infinite: true,
+      dots: true, 
+      arrows: false, 
+      responsive: [
+  				  {
+  				    breakpoint: 1024,
+  				    settings: { 
+  				    }
+  				  },
+    				{
+      				breakpoint: 600,
+      				settings: {
+        			slidesToShow: 1,
+        			slidesToScroll: 1,
+                dots: true
+     					}
+    				},
+    				{
+     					breakpoint: 480,
+     					settings: {
+        			slidesToShow: 1,
+        			slidesToScroll: 1,
+                dots: true
+      			}
+    				}
+  				] 
+    });    
+  }); 
+  
+  
+  
+  
+  
+$(document).ready(function() {
+    $('.slick-slide:not(".slick-cloned") .tile').not().magnificPopup({
+        type: 'image',
+        gallery: {
+            enabled: true
+        }
+    });
+});
+
+</script>
+{% end_require_js %}
+ 
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/magnific-popup.css"> 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js"></script>
+    

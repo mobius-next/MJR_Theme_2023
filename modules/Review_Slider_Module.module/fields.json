@@ -1,0 +1,58 @@
+[ {
+  "id" : "6ed5e2f3-f8a1-0be8-3b28-4a52dc59c9d6",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "What Our Customers Say"
+}, {
+  "id" : "5db37f8e-f3d7-5e76-2de1-30b014a986b4",
+  "name" : "item",
+  "label" : "Slide Item",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : "273ac82b-562f-90af-1718-5141bf2e59c9",
+    "default" : 3
+  },
+  "children" : [ {
+    "id" : "5e61f48a-02b8-b06f-16c8-c18031d8528c",
+    "name" : "quote",
+    "label" : "Quote",
+    "required" : false,
+    "locked" : false,
+    "type" : "richtext",
+    "display_width" : null,
+    "default" : "<p>Michael James and his team are extremely Professional in every way from returning phone calls promptly to remove their shoes inside the house and wearing masks, to clean up behind themselves. Michael James takes a keen interest in this clients and strives to give them the best possible outcome in terms of both value and service. Michael James Remodeling will be my “go-to” contractor for all my future home improvement projects!</p>"
+  }, {
+    "id" : "273ac82b-562f-90af-1718-5141bf2e59c9",
+    "name" : "pname",
+    "label" : "Name",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Teresa Dudis"
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "quote" : "<p>Michael James and his team are extremely Professional in every way from returning phone calls promptly to remove their shoes inside the house and wearing masks, to clean up behind themselves. Michael James takes a keen interest in this clients and strives to give them the best possible outcome in terms of both value and service. Michael James Remodeling will be my “go-to” contractor for all my future home improvement projects!</p>",
+    "pname" : "Teresa Dudis"
+  }, {
+    "quote" : "<p>Michael James and his team are extremely Professional in every way from returning phone calls promptly to remove their shoes inside the house and wearing masks, to clean up behind themselves. Michael James takes a keen interest in this clients and strives to give them the best possible outcome in terms of both value and service. Michael James Remodeling will be my “go-to” contractor for all my future home improvement projects!</p>",
+    "pname" : "Teresa Dudis"
+  }, {
+    "quote" : "<p>Michael James and his team are extremely Professional in every way from returning phone calls promptly to remove their shoes inside the house and wearing masks, to clean up behind themselves. Michael James takes a keen interest in this clients and strives to give them the best possible outcome in terms of both value and service. Michael James Remodeling will be my “go-to” contractor for all my future home improvement projects!</p>",
+    "pname" : "Teresa Dudis"
+  } ]
+} ]

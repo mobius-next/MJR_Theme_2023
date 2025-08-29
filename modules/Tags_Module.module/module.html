@@ -1,0 +1,28 @@
+<div class="{{name}} tags-wrap">
+  <div class="page-center">
+    <div class="tags-otr">  
+   {#   <div class="tags-left"> 
+        {% if module.header %}
+          <div class="tags-header">
+             <h3>{{ module.header }}</h3>
+          </div> 
+        {% endif %} 
+      </div> #}
+      <div class="tags-rgt">  
+        <div class="tag-inr blog-tags">  
+          <div class="dropdown"> 
+             <div class="list-all-btn"> 
+            <a onclick="myFunction()" class="dropbtn" href="/blog">All</a>  
+            </div>   
+            <div id="myDropdown" class="dropdown-content">  
+              {% post_filter "posts_by_topic" select_blog=' module.select_blog ', overrideable=False, max_links=8, filter_type='topic', label='Posts by Topic' %} 
+            </div>
+          </div>  
+        </div>
+      </div>
+    </div> 
+	</div>
+</div>
+
+
+ 

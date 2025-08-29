@@ -1,0 +1,31 @@
+<div class="{{name}} prj-txt-wrap">
+  <div class="page-center">
+    <div class="prj-txt-main">
+      <div class="prj-txt-top">
+        <div class="prj-txt-left">
+          {% if module.header %}
+            <div class="prj-txt-hdr">
+               <h2>{{ module.header }}</h2>
+            </div> 
+          {% endif %}
+        </div>
+        <div class="prj-txt-rgt">
+          {% if module.content %}
+            <div class="prj-txt-desc">
+               {{ module.content }}
+            </div> 
+          {% endif %} 
+        </div>
+      </div>  
+    </div> 
+	</div>
+</div> 
+
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+ 
+ 

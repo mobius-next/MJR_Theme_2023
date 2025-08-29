@@ -1,0 +1,125 @@
+.blog-pagination {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.blog-pagination__link {
+    color: #582753;
+}
+
+.blog-pagination__prev-link--disabled, .blog-pagination__next-link--disabled { 
+    pointer-events: none;
+    cursor: default;
+    font-family: Oranienbaum,serif;
+    opacity: 1;
+}
+
+.blog-pagination__prev-link {
+    text-align: right;
+    margin-right: .25rem;
+}
+
+.blog-pagination__prev-link, .blog-pagination__next-link {
+    display: inline-flex;
+    align-items: center;
+}
+
+.blog-pagination__link {
+    display: block;
+    transition: color 0.1s ease-in-out;
+    line-height: 1.25;
+    color: #582753;
+    font-family: Oranienbaum,serif;
+    background-color: transparent;
+    border: 2px solid #582753;
+    padding: 20px 27px; 
+    margin-left: 10px;
+    font-size: 24px;
+}
+
+.blog-pagination__link:hover {
+    text-decoration: none;
+    color: #fff;
+    background-color: #582753;
+    border-color: #582753; 
+    font-family: Oranienbaum,serif;
+}
+
+.blog-pagination__link--active {
+    border: 2px solid #582753;
+    background-color: #582753;
+    color: #fff;
+    font-family: Oranienbaum,serif;
+}
+
+.blog-pagination__link svg {
+    position: relative;
+    top: 2px;
+    margin: 0px 5px;
+    fill: #582753;
+}
+
+.blog-pagination__link:hover svg path {
+    fill: #fff;
+}
+
+
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+ 
+  .blog-pagination__link { 
+      border: 2px solid #582753; 
+      font-size: 18px; 
+      margin-left: 10px;
+      padding: 12px 20px; 
+  }
+
+  
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+    
+  .blog-pagination__link { 
+      font-size: 13.129px;
+      line-height: 1.25;
+      margin-left: 10px;
+      padding: 10px 14px;
+      transition: color .1s ease-in-out;
+  }
+  
+  .blog-pagination__link svg {
+      margin: 0 2px;
+      position: relative;
+      top: 2px;
+      width: 8px;
+  }
+
+  .blog-pagination { 
+      padding-top: 10px; 
+  }
+   
+  .row-fluid-wrapper.row-depth-1.row-number-3.dnd_area-row-1-padding.dnd_area-row-1-background-color.dnd-section.dnd_area-row-1-force-full-width-section ,
+  .row-fluid-wrapper.row-depth-1.row-number-5.dnd_area-row-2-force-full-width-section.dnd_area-row-2-padding.dnd_area-row-2-background-color.dnd-section {
+      background-color: #fff !important;
+  }
+  
+  
+  
+}
+
+@media (max-width: 479px) {
+
+  
+}
+

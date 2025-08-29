@@ -1,0 +1,948 @@
+[ {
+  "id" : "c3fd75e9-12d1-080f-7822-f93b789d60bd",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Kitchen  Remodeling"
+}, {
+  "id" : "78ddacbf-392a-74e7-bb4f-7fb1456b623f",
+  "name" : "gallery_item",
+  "label" : "Gallery Item",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : "29a8c547-0cdb-1cf7-1f6e-8d4d01af79f0",
+    "default" : 40
+  },
+  "children" : [ {
+    "id" : "29a8c547-0cdb-1cf7-1f6e-8d4d01af79f0",
+    "name" : "image",
+    "label" : "Image",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "id" : "fa2080f6-1d95-9244-a36c-5efeee277e48",
+    "name" : "image_thumbnail",
+    "label" : "Image Thumbnail",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    },
+    "image_copy" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/g-1.jpg",
+      "alt" : "g-1",
+      "loading" : "lazy",
+      "width" : 932,
+      "height" : 619,
+      "max_width" : 932,
+      "max_height" : 619
+    }
+  } ]
+}, {
+  "id" : "169269fe-e5c7-573d-226c-7a96200b9212",
+  "name" : "button",
+  "label" : "Button",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "f485df89-d534-2490-1f50-01fe8a084f9d",
+    "name" : "text",
+    "label" : "Text",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "View More"
+  }, {
+    "id" : "04b764d1-4297-5468-2ff8-07fa888a0970",
+    "name" : "class",
+    "label" : "Class",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "btn-purple"
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "text" : "View More",
+    "class" : "btn-purple"
+  }
+} ]

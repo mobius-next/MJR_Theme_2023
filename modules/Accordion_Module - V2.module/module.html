@@ -1,0 +1,49 @@
+<div class="{{name}} acrdn-wrap" >
+  <div class="page-center"> 
+    <div class="acrdn-otr" >
+      {% if module.header %}
+        <div class="acrdn-hdr">
+          <h1>{{ module.header }}</h1>
+        </div> 
+      {% endif %}
+      {% if module.content %}
+        <div class="acrdn-desc">
+           {{ module.content }}
+        </div> 
+      {% endif %} 
+      <div class="acrdn-inner"> 
+        <ul class="hs-accordion accordion">     
+          {% for accordion in module.accordions %}  
+          <li class="hs-accordion__item {% if accordion.open_by_default %} open {% endif %}" > 
+            <button class="accordion--headline">
+              <div class="btn-left"> 
+                <span class="acrdn-lqicon"><img src="https://info.michaeljamesremodeling.com/hubfs/MJR_2023/Images/Home/qlight.svg" alt="img1"></span>
+                <span class="acrdn-dqicon"><img src="https://info.michaeljamesremodeling.com/hubfs/MJR_2023/Images/Home/qdark.svg" alt="img2"></span>
+              </div>
+              <div class="btn-mid"> 
+                {{ accordion.title }}
+              </div>
+              <div class="btn-rgt"> 
+                <span class="hs-accordion__item-icon"><img src="https://info.michaeljamesremodeling.com/hubfs/MJR_2023/Images/General/CaretDown.svg" alt="img3"></span> 
+              </div> 
+              </button>
+            <main class="accordion--content">
+              <div class="hs-accordion__item-content">
+               {{ accordion.description }}
+              </div>
+            </main>
+            </li>
+          {% endfor %}
+        </ul> 
+      </div>
+    </div>
+  </div>
+</div>
+  
+{% require_css %}
+<style> 
+   
+   
+</style>
+{% end_require_css %}
+ 

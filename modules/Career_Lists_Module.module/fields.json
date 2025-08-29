@@ -1,0 +1,225 @@
+[ {
+  "id" : "e3d2f8ac-f041-af63-4256-23d3b6cf83d2",
+  "name" : "heading",
+  "label" : "Heading",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<h6>Competitive Benefits</h6>\n<h2>Latest job positions for you</h2>"
+}, {
+  "id" : "78ddacbf-392a-74e7-bb4f-7fb1456b623f",
+  "name" : "item",
+  "label" : "Item",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : "26045cdb-68cc-7fbd-fbdd-17da7add7a59",
+    "default" : 6
+  },
+  "children" : [ {
+    "id" : "26045cdb-68cc-7fbd-fbdd-17da7add7a59",
+    "name" : "title",
+    "label" : "Title",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Interior Designer"
+  }, {
+    "id" : "e44a924e-2e14-b0a1-ee05-69f8bf59ea05",
+    "name" : "sub_title",
+    "label" : "Sub Title",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Full time / 2yr experience"
+  }, {
+    "id" : "0ace62a7-8758-dcc3-52b1-bffa27d19838",
+    "name" : "sub_text",
+    "label" : "Sub Text",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Michael James did a great job installing a completely new kitchen into our downstairs area. Excellent service and workmanship. I can’t thank them enough!"
+  }, {
+    "id" : "48b7e281-3550-f60c-40ea-760b6463e2ff",
+    "name" : "button",
+    "label" : "Button",
+    "required" : false,
+    "locked" : false,
+    "children" : [ {
+      "id" : "a52d7e11-b71c-8732-716c-770677f2d2ba",
+      "name" : "text",
+      "label" : "Text",
+      "required" : false,
+      "locked" : false,
+      "allow_new_line" : false,
+      "type" : "text",
+      "display_width" : null,
+      "default" : "Apply now"
+    }, {
+      "id" : "95f9875a-5f2a-aa80-dbad-ffd6c3318a6f",
+      "name" : "class",
+      "label" : "Class",
+      "required" : false,
+      "locked" : false,
+      "allow_new_line" : false,
+      "type" : "text",
+      "display_width" : null,
+      "default" : "btn-purple "
+    }, {
+      "id" : "ca53a977-99b2-177b-e690-f4fd76b31f10",
+      "name" : "link",
+      "label" : "Link",
+      "required" : false,
+      "locked" : false,
+      "supported_types" : [ "EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG", "CALL_TO_ACTION", "PHONE_NUMBER", "WHATSAPP_NUMBER", "PAYMENT" ],
+      "show_advanced_rel_options" : false,
+      "type" : "link",
+      "display_width" : null,
+      "default" : {
+        "url" : {
+          "content_id" : null,
+          "type" : "EXTERNAL",
+          "href" : ""
+        },
+        "open_in_new_tab" : false,
+        "no_follow" : false
+      }
+    } ],
+    "tab" : "CONTENT",
+    "expanded" : false,
+    "group_occurrence_meta" : null,
+    "type" : "group",
+    "display_width" : null,
+    "default" : {
+      "text" : "Apply now",
+      "class" : "btn-purple ",
+      "link" : {
+        "url" : {
+          "content_id" : null,
+          "type" : "EXTERNAL",
+          "href" : ""
+        },
+        "open_in_new_tab" : false,
+        "no_follow" : false
+      }
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "title" : "Interior Designer",
+    "sub_title" : "Full time / 2yr experience",
+    "sub_text" : "Michael James did a great job installing a completely new kitchen into our downstairs area. Excellent service and workmanship. I can’t thank them enough!",
+    "button" : {
+      "text" : "Apply now",
+      "class" : "btn-purple ",
+      "link" : {
+        "url" : {
+          "content_id" : null,
+          "type" : "EXTERNAL",
+          "href" : ""
+        },
+        "open_in_new_tab" : false,
+        "no_follow" : false
+      }
+    }
+  }, {
+    "title" : "Interior Designer",
+    "sub_title" : "Full time / 2yr experience",
+    "sub_text" : "Michael James did a great job installing a completely new kitchen into our downstairs area. Excellent service and workmanship. I can’t thank them enough!",
+    "button" : {
+      "text" : "Apply now",
+      "class" : "btn-purple ",
+      "link" : {
+        "url" : {
+          "content_id" : null,
+          "type" : "EXTERNAL",
+          "href" : ""
+        },
+        "open_in_new_tab" : false,
+        "no_follow" : false
+      }
+    }
+  }, {
+    "title" : "Interior Designer",
+    "sub_title" : "Full time / 2yr experience",
+    "sub_text" : "Michael James did a great job installing a completely new kitchen into our downstairs area. Excellent service and workmanship. I can’t thank them enough!",
+    "button" : {
+      "text" : "Apply now",
+      "class" : "btn-purple ",
+      "link" : {
+        "url" : {
+          "content_id" : null,
+          "type" : "EXTERNAL",
+          "href" : ""
+        },
+        "open_in_new_tab" : false,
+        "no_follow" : false
+      }
+    }
+  }, {
+    "title" : "Interior Designer",
+    "sub_title" : "Full time / 2yr experience",
+    "sub_text" : "Michael James did a great job installing a completely new kitchen into our downstairs area. Excellent service and workmanship. I can’t thank them enough!",
+    "button" : {
+      "text" : "Apply now",
+      "class" : "btn-purple ",
+      "link" : {
+        "url" : {
+          "content_id" : null,
+          "type" : "EXTERNAL",
+          "href" : ""
+        },
+        "open_in_new_tab" : false,
+        "no_follow" : false
+      }
+    }
+  }, {
+    "title" : "Interior Designer",
+    "sub_title" : "Full time / 2yr experience",
+    "sub_text" : "Michael James did a great job installing a completely new kitchen into our downstairs area. Excellent service and workmanship. I can’t thank them enough!",
+    "button" : {
+      "text" : "Apply now",
+      "class" : "btn-purple ",
+      "link" : {
+        "url" : {
+          "content_id" : null,
+          "type" : "EXTERNAL",
+          "href" : ""
+        },
+        "open_in_new_tab" : false,
+        "no_follow" : false
+      }
+    }
+  }, {
+    "title" : "Interior Designer",
+    "sub_title" : "Full time / 2yr experience",
+    "sub_text" : "Michael James did a great job installing a completely new kitchen into our downstairs area. Excellent service and workmanship. I can’t thank them enough!",
+    "button" : {
+      "text" : "Apply now",
+      "class" : "btn-purple ",
+      "link" : {
+        "url" : {
+          "content_id" : null,
+          "type" : "EXTERNAL",
+          "href" : ""
+        },
+        "open_in_new_tab" : false,
+        "no_follow" : false
+      }
+    }
+  } ]
+} ]

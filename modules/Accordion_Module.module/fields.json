@@ -1,0 +1,114 @@
+[ {
+  "id" : "c3fd75e9-12d1-080f-7822-f93b789d60bd",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Frequently Asked <br>Questions"
+}, {
+  "id" : "5ca85f96-fa74-b8fe-543c-aca74ea87de1",
+  "name" : "content",
+  "label" : "Content",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<p>Have a specific question? <a href=\"/contact-us\">Get in touch</a></p>"
+}, {
+  "id" : "78ddacbf-392a-74e7-bb4f-7fb1456b623f",
+  "name" : "accordions",
+  "label" : "FAQ Item",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : "2f2132e9-284a-b725-3412-545defdb1af2",
+    "default" : 9
+  },
+  "children" : [ {
+    "id" : "2f2132e9-284a-b725-3412-545defdb1af2",
+    "name" : "title",
+    "label" : "Title",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Do you offer free estimates?"
+  }, {
+    "id" : "4eb750e6-1ea3-c6e2-d0fd-58fcd3f09880",
+    "name" : "description",
+    "label" : "Description",
+    "required" : false,
+    "locked" : false,
+    "type" : "richtext",
+    "display_width" : null,
+    "default" : "<p>Yes and no. We understand that many other contractors provide this service for free and if everyone charged for their estimates it could become rather costly to get multiple bids for your project. So, we would love to have you schedule a free consultation via phone, Zoom, or in-person at our office in Gainesville. We’ll be happy to provide as much information as we can to help you get a better idea of the cost of your project.</p>\n<p>However, to determine a more accurate cost of any remodel project, we need to spend considerable time traveling to your home, consulting with you, determining your needs, carefully designing and planning the project that you want. To help offset those costs, we do charge a minimum site visit fee of $465 that will be returned to you as a credit should you choose Michael James Remodeling to complete your project.</p>\n<p>We’ve also put together an article to help. <a href=\"https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/\">https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/</a></p>"
+  }, {
+    "id" : "070533c7-1444-c8ac-7a58-ce54ea54058c",
+    "name" : "open_by_default",
+    "label" : "Open By Default",
+    "required" : false,
+    "locked" : false,
+    "display" : "toggle",
+    "type" : "boolean",
+    "display_width" : null,
+    "default" : false
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "title" : "Do you offer free estimates?",
+    "description" : "<p>Yes and no. We understand that many other contractors provide this service for free and if everyone charged for their estimates it could become rather costly to get multiple bids for your project. So, we would love to have you schedule a free consultation via phone, Zoom, or in-person at our office in Gainesville. We’ll be happy to provide as much information as we can to help you get a better idea of the cost of your project.</p>\n<p>However, to determine a more accurate cost of any remodel project, we need to spend considerable time traveling to your home, consulting with you, determining your needs, carefully designing and planning the project that you want. To help offset those costs, we do charge a minimum site visit fee of $465 that will be returned to you as a credit should you choose Michael James Remodeling to complete your project.</p>\n<p>We’ve also put together an article to help. <a href=\"https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/\">https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/</a></p>",
+    "open_by_default" : false
+  }, {
+    "title" : "Do you offer free estimates?",
+    "description" : "<p>Yes and no. We understand that many other contractors provide this service for free and if everyone charged for their estimates it could become rather costly to get multiple bids for your project. So, we would love to have you schedule a free consultation via phone, Zoom, or in-person at our office in Gainesville. We’ll be happy to provide as much information as we can to help you get a better idea of the cost of your project.</p>\n<p>However, to determine a more accurate cost of any remodel project, we need to spend considerable time traveling to your home, consulting with you, determining your needs, carefully designing and planning the project that you want. To help offset those costs, we do charge a minimum site visit fee of $465 that will be returned to you as a credit should you choose Michael James Remodeling to complete your project.</p>\n<p>We’ve also put together an article to help. <a href=\"https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/\">https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/</a></p>",
+    "open_by_default" : false
+  }, {
+    "title" : "Do you offer free estimates?",
+    "description" : "<p>Yes and no. We understand that many other contractors provide this service for free and if everyone charged for their estimates it could become rather costly to get multiple bids for your project. So, we would love to have you schedule a free consultation via phone, Zoom, or in-person at our office in Gainesville. We’ll be happy to provide as much information as we can to help you get a better idea of the cost of your project.</p>\n<p>However, to determine a more accurate cost of any remodel project, we need to spend considerable time traveling to your home, consulting with you, determining your needs, carefully designing and planning the project that you want. To help offset those costs, we do charge a minimum site visit fee of $465 that will be returned to you as a credit should you choose Michael James Remodeling to complete your project.</p>\n<p>We’ve also put together an article to help. <a href=\"https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/\">https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/</a></p>",
+    "open_by_default" : false
+  }, {
+    "title" : "Do you offer free estimates?",
+    "description" : "<p>Yes and no. We understand that many other contractors provide this service for free and if everyone charged for their estimates it could become rather costly to get multiple bids for your project. So, we would love to have you schedule a free consultation via phone, Zoom, or in-person at our office in Gainesville. We’ll be happy to provide as much information as we can to help you get a better idea of the cost of your project.</p>\n<p>However, to determine a more accurate cost of any remodel project, we need to spend considerable time traveling to your home, consulting with you, determining your needs, carefully designing and planning the project that you want. To help offset those costs, we do charge a minimum site visit fee of $465 that will be returned to you as a credit should you choose Michael James Remodeling to complete your project.</p>\n<p>We’ve also put together an article to help. <a href=\"https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/\">https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/</a></p>",
+    "open_by_default" : false
+  }, {
+    "title" : "Do you offer free estimates?",
+    "description" : "<p>Yes and no. We understand that many other contractors provide this service for free and if everyone charged for their estimates it could become rather costly to get multiple bids for your project. So, we would love to have you schedule a free consultation via phone, Zoom, or in-person at our office in Gainesville. We’ll be happy to provide as much information as we can to help you get a better idea of the cost of your project.</p>\n<p>However, to determine a more accurate cost of any remodel project, we need to spend considerable time traveling to your home, consulting with you, determining your needs, carefully designing and planning the project that you want. To help offset those costs, we do charge a minimum site visit fee of $465 that will be returned to you as a credit should you choose Michael James Remodeling to complete your project.</p>\n<p>We’ve also put together an article to help. <a href=\"https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/\">https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/</a></p>",
+    "open_by_default" : false
+  }, {
+    "title" : "Do you offer free estimates?",
+    "description" : "<p>Yes and no. We understand that many other contractors provide this service for free and if everyone charged for their estimates it could become rather costly to get multiple bids for your project. So, we would love to have you schedule a free consultation via phone, Zoom, or in-person at our office in Gainesville. We’ll be happy to provide as much information as we can to help you get a better idea of the cost of your project.</p>\n<p>However, to determine a more accurate cost of any remodel project, we need to spend considerable time traveling to your home, consulting with you, determining your needs, carefully designing and planning the project that you want. To help offset those costs, we do charge a minimum site visit fee of $465 that will be returned to you as a credit should you choose Michael James Remodeling to complete your project.</p>\n<p>We’ve also put together an article to help. <a href=\"https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/\">https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/</a></p>",
+    "open_by_default" : false
+  }, {
+    "title" : "Do you offer free estimates?",
+    "description" : "<p>Yes and no. We understand that many other contractors provide this service for free and if everyone charged for their estimates it could become rather costly to get multiple bids for your project. So, we would love to have you schedule a free consultation via phone, Zoom, or in-person at our office in Gainesville. We’ll be happy to provide as much information as we can to help you get a better idea of the cost of your project.</p>\n<p>However, to determine a more accurate cost of any remodel project, we need to spend considerable time traveling to your home, consulting with you, determining your needs, carefully designing and planning the project that you want. To help offset those costs, we do charge a minimum site visit fee of $465 that will be returned to you as a credit should you choose Michael James Remodeling to complete your project.</p>\n<p>We’ve also put together an article to help. <a href=\"https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/\">https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/</a></p>",
+    "open_by_default" : false
+  }, {
+    "title" : "Do you offer free estimates?",
+    "description" : "<p>Yes and no. We understand that many other contractors provide this service for free and if everyone charged for their estimates it could become rather costly to get multiple bids for your project. So, we would love to have you schedule a free consultation via phone, Zoom, or in-person at our office in Gainesville. We’ll be happy to provide as much information as we can to help you get a better idea of the cost of your project.</p>\n<p>However, to determine a more accurate cost of any remodel project, we need to spend considerable time traveling to your home, consulting with you, determining your needs, carefully designing and planning the project that you want. To help offset those costs, we do charge a minimum site visit fee of $465 that will be returned to you as a credit should you choose Michael James Remodeling to complete your project.</p>\n<p>We’ve also put together an article to help. <a href=\"https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/\">https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/</a></p>",
+    "open_by_default" : false
+  }, {
+    "title" : "Do you offer free estimates?",
+    "description" : "<p>Yes and no. We understand that many other contractors provide this service for free and if everyone charged for their estimates it could become rather costly to get multiple bids for your project. So, we would love to have you schedule a free consultation via phone, Zoom, or in-person at our office in Gainesville. We’ll be happy to provide as much information as we can to help you get a better idea of the cost of your project.</p>\n<p>However, to determine a more accurate cost of any remodel project, we need to spend considerable time traveling to your home, consulting with you, determining your needs, carefully designing and planning the project that you want. To help offset those costs, we do charge a minimum site visit fee of $465 that will be returned to you as a credit should you choose Michael James Remodeling to complete your project.</p>\n<p>We’ve also put together an article to help. <a href=\"https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/\">https://michaeljamesremodeling.com/how-much-does-a-michael-james-remodel-and-home-renovation-cost/</a></p>",
+    "open_by_default" : false
+  } ]
+}, {
+  "id" : "fca9b9c9-6547-9b70-9627-3ce543160da1",
+  "name" : "max_1_open",
+  "label" : "Close Inactive Tab",
+  "required" : false,
+  "locked" : false,
+  "display" : "toggle",
+  "type" : "boolean",
+  "display_width" : null,
+  "default" : true
+} ]

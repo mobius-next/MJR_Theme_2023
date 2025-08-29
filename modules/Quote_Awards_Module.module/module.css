@@ -1,0 +1,196 @@
+.qte-awrd-wrap { 
+    display: inline-block; 
+    position: relative;
+    width: 100%;
+}
+  
+.qte-awrd-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+         
+.qte-awrd-header {
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+.qte-awrd-item {
+    background-color: #FFF;
+    box-shadow: 2px 2px 20px 0px rgba(0, 0, 0, 0.10);
+    padding: 0px 20px 40px;
+}
+   
+.qte-pimg {
+    text-align: center;
+}
+
+.qte-icon {
+    position: absolute;
+    left: -150px;
+    top: -80px;
+}
+
+.qte-awrd-top {
+    max-width: 850px;
+    margin: 0px auto;
+}
+
+.qte-top-inr {
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+.qte-top-left {
+    width: 20%;
+}
+
+.qte-top-rgt {
+    width: 80%;
+}
+
+.qte-quote p {
+    color: #FFF;
+    font-size: 19px;
+    font-style: italic;
+    line-height: 32.4px;
+}
+
+.qte-name p {
+    color: #FFF;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.qte-icon2 {
+    right: -150px;
+    position: absolute;
+    bottom: -30px;
+}
+
+.qte-awrd-btm {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.awrd-item {
+    position: relative;
+    margin-top: 80px;
+}
+
+
+
+
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+    
+  .qte-icon {
+      left: 0px;
+      position: relative;
+      top: -30px;
+  }
+  
+  .qte-icon2 {
+      right: 0px;
+      position: absolute;
+      bottom: -30px;
+  }
+  
+  .qte-icon img {
+      max-width: 100px !important;
+  }
+  
+  .qte-icon2 img {
+      max-width: 100px !important;
+  }
+  
+  .awrd-item {
+      margin-top: 50px;
+      width: 22%;
+      text-align: center;
+  }
+  
+  
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  .awrd-item {
+      margin-top: 40px;
+      position: relative;
+      text-align: center;
+      width: 22%;
+  }
+  
+}  
+
+@media (max-width: 767px) {
+     
+  .qte-top-rgt {
+      width: 100%;
+  }
+
+  .qte-top-left {
+      width: 100%;
+  }
+  
+  .qte-icon {
+      left: 0;
+      position: relative;
+      top: 0px;
+      text-align: left;
+      margin-bottom: 10px;
+  }
+  
+  .qte-icon2 {
+      right: 0;
+      position: relative;
+      bottom: 0px;
+      text-align: right;
+      margin-top: 10px;
+  }
+  
+  .qte-icon2 img ,
+  .qte-icon img {
+      max-width: 90px !important;
+  }
+  
+  .qte-name p { 
+      text-align: center;
+  }
+  
+  .qte-pimg { 
+      margin-bottom: 15px;
+  }
+  
+  .awrd-item {
+      margin-top: 40px;
+      position: relative;
+      text-align: center;
+      width: 22%;
+  }
+
+  .qte-quote p { 
+      margin: 0px !important;  
+      font-size: 16px; 
+      line-height: 32.4px;
+  }
+  
+  
+  
+}
+
+@media (max-width: 479px) {
+  .awrd-item {
+      margin-top: 40px;
+      position: relative;
+      text-align: center;
+      width: 50%;
+  }
+  
+}
+
+

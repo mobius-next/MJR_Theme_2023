@@ -1,0 +1,259 @@
+.prcs-step-wrap {
+    position: relative; 
+    display: inline-block;
+    width: 100%; 
+}
+ 
+.prcs-step-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+ 
+.prcs-hdr-otr {
+    text-align: center;
+    position: relative;
+    border-bottom: 1px solid #BBB;
+    margin-bottom: 56px;
+    padding-bottom: 36px;
+}
+ 
+.prcs-hdr-otr:before {
+    content: "";
+    background-image: url(https://info.michaeljamesremodeling.com/hubfs/MJR_2023/Images/Process/CaretDown.svg);
+    position: absolute;
+    left: calc(50% - 16px);
+    width: 32px;
+    height: 32px;
+    bottom: -15px;
+    background-color: #fff;
+}
+
+.row-fluid-wrapper.row-depth-1.row-number-11.dnd-section.dnd_area-row-5-padding.dnd_area-row-5-background-color.dnd_area-row-5-force-full-width-section .prcs-hdr-otr:before ,
+.row-fluid-wrapper.row-depth-1.row-number-15.dnd_area-row-7-background-color.dnd-section.dnd_area-row-7-force-full-width-section.dnd_area-row-7-padding .prcs-hdr-otr:before {
+    background-color: #f5f5f5; 
+}
+
+.prcs-step-hdr h2 {
+    color: #113628;
+    font-size: 40px;
+    font-family: Plus Jakarta Sans,sans-serif;
+    font-weight: 600;
+}
+ 
+.prcs-step-otr {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding-bottom: 65px;
+    max-width: 1200px;
+    margin: 0px auto;
+}
+
+.prcs-step-left {
+    width: 42%;
+}
+
+.prcs-step-rgt {
+    width: 50%;
+}
+
+.prcs-step-cnt p {
+    color: #656565;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 34px;
+}
+   
+.prcs-card-otr {
+    background: #366642;
+    background: linear-gradient(0deg,#366642,#4f9260),#4f9260;
+    margin: 0 auto;
+    max-width: 840px;
+    padding: 25px 35px 50px;
+    text-align: center;
+}
+
+.prcs-step-image {
+    position: relative;
+}
+
+.prcs-step-image {
+    position: relative;
+}
+
+.prcs-step-image:before {
+    content: "";
+    border: 2px solid #455D58;
+    position: absolute;
+    left: -12px;
+    top: -12px;
+    width: 95%;
+    height: 98%;
+}
+ 
+.prcs-step-btn a {
+    font-size: 22px;
+}
+
+.prcs-step-btn {
+    padding-top: 40px;
+}
+
+.prcs-step-stle h5 {
+    color: #262626;
+    font-size: 30px;
+    line-height: 24px;
+}
+
+.prcs-step-title h4 {
+    color: #FFF;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 24px;
+    font-family: Plus Jakarta Sans,sans-serif;
+}
+
+.prcs-icon {
+    padding-bottom: 10px;
+}
+
+.prcs-card-lst {
+    display: flex;  
+    text-align: left;
+    position: relative;
+}
+ 
+.prcs-step-desc p {
+    color: #fff;
+    font-size: 12px;
+    line-height: 24px;
+    margin: 0px !important;
+}
+
+.prcs-lst-txt p {
+    color: #fff;
+    font-size: 14px;
+    line-height: 24px;
+    margin: 0px !important;
+}
+
+.prcs-lst-item {  
+    position: relative;
+    margin: 30px 20px 5px;
+}
+
+.prcs-lst-item:before {
+    content: "";
+    background-color: #F2DB0B;
+    width: 8px;
+    height: 8px;
+    position: absolute;
+    left: -20px;
+    border-radius: 50%;
+    top: 10px;
+}
+
+.prcs-step-desc {
+    padding-top: 50px;
+}
+
+.prcs-step-image img {
+    position: relative;
+}
+
+
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+ 
+  .prcs-step-left {
+      padding-bottom: 50px;
+      width: 100%;
+      text-align: center;
+  }
+
+  .prcs-step-rgt {
+      width: 100%;
+  }
+  
+  .prcs-card-otr { 
+      padding: 25px 50px 50px; 
+  }
+  
+  .prcs-lst-item {
+      margin: 30px 15px 5px;
+      position: relative;
+      width: 28%; 
+  }
+  
+  .prcs-step-image {
+      position: relative;
+      display: inline-block;
+    max-width:400px;
+  }
+   
+
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+  .prcs-card-lst {    
+    flex-wrap: wrap;   
+}
+  .prcs-step-hdr h2 {
+      color: #113628;
+      font-size: 32px;
+      line-height: 42px;
+  }
+
+  .prcs-step-hdr {
+      margin: 0 auto;
+      max-width: 250px; 
+      text-align: center;
+  }
+  
+  .prcs-step-cnt p { 
+      font-size: 16px;
+      line-height: 26px;
+  }
+    
+  .prcs-step-btn a {
+      font-size: 16px;
+  }
+  
+  .prcs-step-btn {
+      text-align: center;
+  }
+
+  .prcs-lst-item {  
+      width: 100%; 
+  }
+  
+  .prcs-step-image:before { 
+      content: "";
+      height: 98%; 
+      position: absolute; 
+      width: 100%;
+  }
+
+  .prcs-step-left {
+      padding-bottom: 20px;
+      width: 100%;
+  }
+  
+  .prcs-step-otr { 
+      padding-bottom: 15px;
+  }
+  
+}
+
+@media (max-width: 479px) {
+
+ 
+  
+}

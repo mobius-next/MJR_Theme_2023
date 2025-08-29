@@ -1,0 +1,175 @@
+.hero-wrap {
+    display: inline-block;
+    padding: 150px 0;
+    position: relative;
+    width: 100%;
+}
+ 
+.hero-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+  
+.hero-otr {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.hero-left {
+    width: 50%;
+}
+
+.hero-rgt {
+    width: 50%;
+}
+
+.hero-header h1 { 
+    margin-bottom: 0px !important;
+    color: #fff;
+}
+ 
+.hero-title h1 a {
+    color: #FFF;
+    font-size: 50px;
+    font-family: Oranienbaum,serif;
+}
+
+.hero-header h4 {
+    color: #FFF;
+    font-family: Plus Jakarta Sans;
+    font-size: 16px;
+}
+
+.heroBody p {
+    color: #FFF;
+    font-size: 16px;
+}
+
+.hero_read {
+    padding-top: 30px;
+}
+
+.blog-share p {
+    color: #FFF;
+    font-weight: 700;
+    text-transform: uppercase;
+    transform: rotate(90deg);
+    position: absolute;
+    right: 33px;
+    top: 0px;
+}
+
+.social-links ul li a {
+    color: #D4AF37;
+}
+ 
+.hero-date p, .hero-tag a {
+    color: #fff;
+    font-size: 16px;
+    text-transform: uppercase;
+    padding-right: 5px;
+}
+
+.hero-tgrd-otr {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+
+  .hero-wrap {
+      min-height: auto;
+      padding: 120px 0 100px;
+  }
+    
+  .hero-left {
+      width: 80%;
+  }
+
+  .hero-rgt {
+      width: 20%;
+  }
+  
+  .hero-title h1 a { 
+      font-size: 40px;
+  }
+  
+  
+  
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+   
+  .hero-wrap { 
+      padding: 70px 0 50px;
+  }
+
+  .hero-header h1 br {
+      display: none;
+  }
+   
+  .hero-left {
+      width: 100%;
+  }
+
+  .hero-rgt {
+      width: 100%; 
+      padding-top: 50px; 
+  }
+  
+  .hero-title h1 a {
+      font-size: 32px;
+  }
+  
+  .blog-share p { 
+      position: relative;
+      right: initial; 
+      top: 0;
+      transform: rotate(0deg);
+  }
+  
+  .social-links ul {
+      float: left;  
+      position: relative;
+      right: initial;
+      top: initial;
+      display: flex;
+  }
+  
+  .blog-share {
+      display: flex;
+  }
+  
+  .social-links {
+      padding-left: 10px;
+  }
+  
+
+  .hero-date p, .hero-tag a { 
+      font-size: 12px; 
+  }
+
+  .hero-header h4, .heroBody p {
+      color: #fff;
+      font-size: 16px;
+      line-height: 27px;
+  }
+
+  
+}
+
+@media (max-width: 479px) {
+
+  
+}

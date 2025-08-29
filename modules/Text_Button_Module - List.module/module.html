@@ -1,0 +1,47 @@
+<div class="{{name}} txt-btn-wrap">
+  <div class="page-center">
+    <div class="txt-btn-main"> 
+      <div class="txt-btn-otr">  
+       <div class="txt-btn-left">   
+         <div class="tbtn-left-otr">
+            {% if module.header %}
+              <div class="txt-btn-hdr">
+                 <h2>{{ module.header }}</h2>
+              </div> 
+            {% endif %}
+            {% if module.content %}
+              <div class="txt-btn-cnt">
+                {{ module.content }}
+              </div> 
+            {% endif %}  
+          </div>   
+         </div> 
+         <div class="txt-btn-rgt">  
+            {% if module.button.text %}
+              <div class="txt-btn-btn {{ module.button.class }}">
+                {% set href = module.button.link.url.href %}
+                {% if module.button.link.url.type is equalto "EMAIL_ADDRESS" %}
+                  {% set href = "mailto:" + href %}
+                {% endif %}
+                <a href="{{ href }}"
+                  {% if module.button.link.open_in_new_tab %}target="_blank"{% endif %}
+                  {% if module.button.link.rel %}rel="{{ module.button.link.rel }}"{% endif %}
+                  >
+                  {{ module.button.text }}
+                </a>
+              </div> 
+            {% endif %}
+        </div>
+      </div>  
+    </div> 
+	</div>
+</div>
+
+ 
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+ 

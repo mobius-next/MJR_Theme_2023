@@ -1,0 +1,43 @@
+[ {
+  "id" : "18e0e977-7087-ebed-0aba-2182723e5e27",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : ""
+}, {
+  "id" : "e5bbd926-1bb3-7f82-485e-97ff742e68b4",
+  "name" : "style",
+  "label" : "Style",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "b3f47da7-d16d-d42b-75bb-baf555ad2c83",
+    "name" : "background_image",
+    "label" : "Background Image",
+    "required" : false,
+    "locked" : false,
+    "type" : "backgroundimage",
+    "display_width" : null,
+    "default" : {
+      "background_position" : "MIDDLE_CENTER",
+      "background_size" : "cover",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/About/about.png"
+    }
+  } ],
+  "tab" : "STYLE",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "background_image" : {
+      "background_position" : "MIDDLE_CENTER",
+      "background_size" : "cover",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/About/about.png"
+    }
+  }
+} ]

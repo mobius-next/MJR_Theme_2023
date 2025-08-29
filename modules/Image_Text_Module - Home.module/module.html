@@ -1,0 +1,73 @@
+<div class="{{name}} img-txt-wrap">
+  <div class="page-center">
+    <div class="img-txt-main">
+      {% if module.header %}
+        <div class="img-txt-hdr">
+           <h2>{{ module.header }}</h2>
+        </div> 
+      {% endif %}
+      <div class="img-txt-otr">  
+       <div class="img-txt-left"> 
+         <div class="itxt-image-otr">
+           <div class="itxt-image-1">
+            {% if module.image_1.src %}
+              {% set sizeAttrs = 'width="{{ module.image_1.width }}" height="{{ module.image_1.height }}"' %}
+              {% if module.image_1.size_type == 'auto' %}
+                {% set sizeAttrs = 'width="{{ module.image_1.width }}" height="{{ module.image_1.height }}" style="max-width: 100%; height: auto;"' %}
+              {% elif module.image_1.size_type == 'auto_custom_max' %}
+                {% set sizeAttrs = 'width="{{ module.image_1.max_width }}" height="{{ module.image_1.max_height }}" style="max-width: 100%; height: auto;"' %}
+              {% endif %}
+               {% set loadingAttr = module.image_1.loading != 'disabled' ? 'loading="{{ module.image_1.loading }}"' : '' %}
+              <img src="{{ module.image_1.src }}" alt="{{ module.image_1.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+            {% endif %}
+          </div>  
+          <div class="itxt-image-2">
+            {% if module.image_2.src %}
+              {% set sizeAttrs = 'width="{{ module.image_2.width }}" height="{{ module.image_2.height }}"' %}
+              {% if module.image_2.size_type == 'auto' %}
+                {% set sizeAttrs = 'width="{{ module.image_2.width }}" height="{{ module.image_2.height }}" style="max-width: 100%; height: auto;"' %}
+              {% elif module.image_2.size_type == 'auto_custom_max' %}
+                {% set sizeAttrs = 'width="{{ module.image_2.max_width }}" height="{{ module.image_2.max_height }}" style="max-width: 100%; height: auto;"' %}
+              {% endif %}
+               {% set loadingAttr = module.image_2.loading != 'disabled' ? 'loading="{{ module.image_2.loading }}"' : '' %}
+              <img src="{{ module.image_2.src }}" alt="{{ module.image_2.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+            {% endif %}
+          </div>  
+         </div> 
+       </div> 
+       <div class="img-txt-rgt"> 
+         <div class="itxt-rgt-otr"> 
+            {% if module.content %}
+              <div class="img-txt-cnt">
+                {{ module.content }}
+              </div> 
+            {% endif %} 
+            {% if module.button.text %}
+              <div class="img-txt-btn {{ module.button.class }}">
+                {% set href = module.button.link.url.href %}
+                {% if module.button.link.url.type is equalto "EMAIL_ADDRESS" %}
+                  {% set href = "mailto:" + href %}
+                {% endif %}
+                <a href="{{ href }}"
+                  {% if module.button.link.open_in_new_tab %}target="_blank"{% endif %}
+                  {% if module.button.link.rel %}rel="{{ module.button.link.rel }}"{% endif %}
+                  >
+                  {{ module.button.text }}
+                </a>
+              </div> 
+            {% endif %} 
+          </div> 
+        </div>
+      </div>  
+    </div> 
+	</div>
+</div>
+
+ 
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+ 

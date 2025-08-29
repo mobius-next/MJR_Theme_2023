@@ -1,0 +1,37 @@
+[ {
+  "id" : "c3fd75e9-12d1-080f-7822-f93b789d60bd",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Why Process Matters in <br>Luxury Remodeling"
+}, {
+  "id" : "5ca85f96-fa74-b8fe-543c-aca74ea87de1",
+  "name" : "content",
+  "label" : "Content",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<p>At Michael James Remodeling, we understand that every remodeling project is a unique journey. As an award-winning <a href=\"https://dbia.org/what-is-design-build/\"> design-build contractor</a> , we are not just transforming spaces; we're crafting experiences. Our specialized approach to each project, whether it's a kitchen, bath, addition, or a complete home transformation, is meticulously tailored to meet your individual needs and aspirations.</p>\n<p>Our process is designed to bring your vision to life with precision and elegance. Leveraging our extensive expertise in design and engineering, we ensure that your luxury remodeling experience is seamless, personalized, and of the highest caliber. This meticulous attention to detail in every aspect of our process is what makes a Michael James Remodeling project distinct and extraordinary. Join us in crafting a space that isn't just a part of your story, but a masterpiece in itself.</p>"
+}, {
+  "id" : "f8c495bf-22ab-c704-c653-224c6c4deb8e",
+  "name" : "videoplayer_field",
+  "label" : "Video",
+  "required" : false,
+  "locked" : false,
+  "resizable" : true,
+  "show_preview" : true,
+  "show_advanced_options" : false,
+  "type" : "videoplayer",
+  "display_width" : null,
+  "default" : {
+    "player_id" : 151234965321,
+    "height" : 720,
+    "width" : 1280,
+    "player_type" : "hsvideo2"
+  }
+} ]

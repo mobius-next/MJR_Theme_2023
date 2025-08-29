@@ -1,0 +1,20 @@
+[ {
+  "id" : "55002d6e-b50b-bf21-9319-5c07342dda27",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Blog Listing Filter Tag Module"
+}, {
+  "id" : "6efe4483-dfa1-b171-3e16-a4c5a1ae5fa5",
+  "name" : "select_blog",
+  "label" : "Select Blog",
+  "required" : false,
+  "locked" : false,
+  "type" : "blog",
+  "display_width" : null,
+  "default" : 148073996304
+} ]

@@ -1,0 +1,427 @@
+[ {
+  "id" : "2da3d6ad-5cdd-6487-0a50-e52d2ab8cef1",
+  "name" : "item",
+  "label" : "Slide Item",
+  "required" : false,
+  "locked" : true,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : "5ff1c27f-8546-6edd-f88f-514abd49b477",
+    "default" : 17
+  },
+  "children" : [ {
+    "id" : "5ff1c27f-8546-6edd-f88f-514abd49b477",
+    "name" : "title",
+    "label" : "Title",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA"
+  }, {
+    "id" : "0ef51aec-0170-c2f2-998e-7fb9271db454",
+    "name" : "link",
+    "label" : "Link",
+    "required" : false,
+    "locked" : false,
+    "supported_types" : [ "EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG", "CALL_TO_ACTION", "PHONE_NUMBER", "WHATSAPP_NUMBER", "PAYMENT" ],
+    "show_advanced_rel_options" : false,
+    "type" : "link",
+    "display_width" : null,
+    "default" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }, {
+    "id" : "dfdce9b0-c6de-517d-cf48-0495d635eb04",
+    "name" : "image",
+    "label" : "BG Image",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : false,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "title" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  }, {
+    "title" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  }, {
+    "title" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  }, {
+    "title" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  }, {
+    "title" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  }, {
+    "title" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  }, {
+    "title" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  }, {
+    "title" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  }, {
+    "title" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  }, {
+    "title" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  }, {
+    "title" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  }, {
+    "title" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  }, {
+    "title" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  }, {
+    "title" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  }, {
+    "title" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  }, {
+    "title" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  }, {
+    "title" : "Chestatee Master Bathroom/Suite Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Project/Slide-1.png",
+      "alt" : "Slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 512,
+      "max_width" : 1920,
+      "max_height" : 512
+    }
+  } ]
+} ]

@@ -1,0 +1,161 @@
+[ {
+  "id" : "f4127295-774c-1f29-ed0f-bf16a5e4c5f7",
+  "name" : "logo",
+  "label" : "Logo",
+  "required" : false,
+  "locked" : true,
+  "show_loading" : false,
+  "type" : "logo",
+  "display_width" : null,
+  "default" : {
+    "override_inherited_src" : false,
+    "src" : null,
+    "alt" : null,
+    "loading" : "lazy"
+  }
+}, {
+  "id" : "11f63ab2-3a16-05eb-601d-3465506b1d8a",
+  "name" : "menu",
+  "label" : "Menu",
+  "required" : false,
+  "locked" : true,
+  "type" : "menu",
+  "display_width" : null,
+  "default" : 148080277028
+}, {
+  "id" : "1ef31731-1e4f-0611-848d-cf30ce0d21e7",
+  "name" : "phone",
+  "label" : "Phone",
+  "required" : false,
+  "locked" : true,
+  "children" : [ {
+    "id" : "947fe760-a44e-dc37-a23b-3ab0b21e4f86",
+    "name" : "icon",
+    "label" : "Icon",
+    "required" : false,
+    "locked" : false,
+    "icon_set" : "fontawesome-5.14.0",
+    "type" : "icon",
+    "display_width" : null,
+    "default" : {
+      "name" : "Alternate Phone",
+      "unicode" : "f879",
+      "type" : "SOLID"
+    }
+  }, {
+    "id" : "eaee9a8f-edc8-a70f-ffa4-c92dc2f86ded",
+    "name" : "link",
+    "label" : "Link",
+    "required" : false,
+    "locked" : false,
+    "supported_types" : [ "EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG", "CALL_TO_ACTION", "PHONE_NUMBER", "WHATSAPP_NUMBER", "PAYMENT" ],
+    "show_advanced_rel_options" : false,
+    "type" : "link",
+    "display_width" : null,
+    "default" : {
+      "url" : {
+        "content_id" : null,
+        "href" : "+17705992575",
+        "type" : "PHONE_NUMBER"
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }, {
+    "id" : "b7164bd5-5c23-b91d-3acb-9e91666c2897",
+    "name" : "text",
+    "label" : "Text",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "770-599-2575"
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "icon" : {
+      "name" : "Alternate Phone",
+      "unicode" : "f879",
+      "type" : "SOLID"
+    },
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "href" : "+17705992575",
+        "type" : "PHONE_NUMBER"
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    },
+    "text" : "770-599-2575"
+  }
+}, {
+  "id" : "56c72d74-80cb-7f88-caca-aaa941309f23",
+  "name" : "button",
+  "label" : "Button",
+  "required" : false,
+  "locked" : true,
+  "children" : [ {
+    "id" : "6ed519a7-3f5b-1f6c-a341-5d9245fae87c",
+    "name" : "text",
+    "label" : "Text",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Book Free Consultation"
+  }, {
+    "id" : "0a01f23b-19a2-813b-b722-2923621f2cb1",
+    "name" : "class",
+    "label" : "Class",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "btn-purple2"
+  }, {
+    "id" : "927427ca-1453-0632-9a78-a882b5d85007",
+    "name" : "link",
+    "label" : "Link",
+    "required" : false,
+    "locked" : false,
+    "supported_types" : [ "EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG", "CALL_TO_ACTION", "PHONE_NUMBER", "WHATSAPP_NUMBER", "PAYMENT" ],
+    "show_advanced_rel_options" : false,
+    "type" : "link",
+    "display_width" : null,
+    "default" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "text" : "Book Free Consultation",
+    "class" : "btn-purple2",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }
+} ]

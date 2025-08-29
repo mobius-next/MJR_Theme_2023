@@ -1,0 +1,36 @@
+<div class="{{name}} txt-wrap">
+  <div class="page-center">
+    <div class="txt-otr ">
+      {% if module.header %}
+        <div class="txt-hdr">
+           <h2>{{ module.header }}</h2>
+        </div> 
+      {% endif %}
+      <div class="txt-main">  
+       <div class="txt-col"> 
+         {% if module.content_1 %}
+          <div class="txt-desc">
+            {{ module.content_1 }}
+          </div> 
+        {% endif %}  
+       </div> 
+       <div class="txt-col"> 
+          {% if module.content_2 %}
+            <div class="txt-desc">
+              {{ module.content_2 }}
+            </div> 
+          {% endif %} 
+       </div> 
+      </div>  
+    </div> 
+	</div>
+</div>
+
+ 
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+ 

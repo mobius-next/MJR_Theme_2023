@@ -1,0 +1,202 @@
+[ {
+  "id" : "5db37f8e-f3d7-5e76-2de1-30b014a986b4",
+  "name" : "item",
+  "label" : "Slide Item",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : "6ed5e2f3-f8a1-0be8-3b28-4a52dc59c9d6",
+    "default" : 3
+  },
+  "children" : [ {
+    "id" : "6ed5e2f3-f8a1-0be8-3b28-4a52dc59c9d6",
+    "name" : "header",
+    "label" : "Header",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Expect More with Michael James Remodeling"
+  }, {
+    "id" : "d83a07c2-9838-2ed5-31d3-13a62f3e3a46",
+    "name" : "description",
+    "label" : "Description",
+    "required" : false,
+    "locked" : false,
+    "type" : "richtext",
+    "display_width" : null,
+    "default" : "<p>Kitchen, bathroom, basement or entire home renovation, as your luxury remodeling specialists, Michael James Remodeling wants to give you the best remodeling contractor experience you can find in North Georgia.</p>"
+  }, {
+    "id" : "dff10026-de32-d19f-efbc-6027120a2cf5",
+    "name" : "button",
+    "label" : "Button",
+    "required" : false,
+    "locked" : false,
+    "children" : [ {
+      "id" : "e7aebf80-8f98-6861-4157-ee7d6d3d1086",
+      "name" : "text",
+      "label" : "Text",
+      "required" : false,
+      "locked" : false,
+      "allow_new_line" : false,
+      "type" : "text",
+      "display_width" : null,
+      "default" : "Start Now"
+    }, {
+      "id" : "84ab79eb-acf2-2a1e-3983-a0d170b95499",
+      "name" : "class",
+      "label" : "Class",
+      "required" : false,
+      "locked" : false,
+      "allow_new_line" : false,
+      "type" : "text",
+      "display_width" : null,
+      "default" : "btn-purple"
+    }, {
+      "id" : "2420e97c-50e1-25d9-e107-51ebace938ce",
+      "name" : "link",
+      "label" : "Link",
+      "required" : false,
+      "locked" : false,
+      "supported_types" : [ "EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG", "CALL_TO_ACTION", "PHONE_NUMBER", "WHATSAPP_NUMBER", "PAYMENT" ],
+      "show_advanced_rel_options" : false,
+      "type" : "link",
+      "display_width" : null,
+      "default" : {
+        "url" : {
+          "content_id" : null,
+          "type" : "EXTERNAL",
+          "href" : ""
+        },
+        "open_in_new_tab" : false,
+        "no_follow" : false
+      }
+    } ],
+    "tab" : "CONTENT",
+    "expanded" : false,
+    "group_occurrence_meta" : null,
+    "type" : "group",
+    "display_width" : null,
+    "default" : {
+      "text" : "Start Now",
+      "class" : "btn-purple",
+      "link" : {
+        "url" : {
+          "content_id" : null,
+          "type" : "EXTERNAL",
+          "href" : ""
+        },
+        "open_in_new_tab" : false,
+        "no_follow" : false
+      }
+    }
+  }, {
+    "id" : "ce31013b-f96a-8182-8afc-15835e9cc5e5",
+    "name" : "background_image",
+    "label" : "Background Image",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : false,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Home/hero-slide-1.png",
+      "alt" : "hero-slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 781,
+      "max_width" : 1920,
+      "max_height" : 781
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "header" : "Expect More with Michael James Remodeling",
+    "description" : "<p>Kitchen, bathroom, basement or entire home renovation, as your luxury remodeling specialists, Michael James Remodeling wants to give you the best remodeling contractor experience you can find in North Georgia.</p>",
+    "button" : {
+      "text" : "Start Now",
+      "class" : "btn-purple",
+      "link" : {
+        "url" : {
+          "content_id" : null,
+          "type" : "EXTERNAL",
+          "href" : ""
+        },
+        "open_in_new_tab" : false,
+        "no_follow" : false
+      }
+    },
+    "background_image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Home/hero-slide-1.png",
+      "alt" : "hero-slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 781,
+      "max_width" : 1920,
+      "max_height" : 781
+    }
+  }, {
+    "header" : "Expect More with Michael James Remodeling",
+    "description" : "<p>Kitchen, bathroom, basement or entire home renovation, as your luxury remodeling specialists, Michael James Remodeling wants to give you the best remodeling contractor experience you can find in North Georgia.</p>",
+    "button" : {
+      "text" : "Start Now",
+      "class" : "btn-purple",
+      "link" : {
+        "url" : {
+          "content_id" : null,
+          "type" : "EXTERNAL",
+          "href" : ""
+        },
+        "open_in_new_tab" : false,
+        "no_follow" : false
+      }
+    },
+    "background_image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Home/hero-slide-1.png",
+      "alt" : "hero-slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 781,
+      "max_width" : 1920,
+      "max_height" : 781
+    }
+  }, {
+    "header" : "Expect More with Michael James Remodeling",
+    "description" : "<p>Kitchen, bathroom, basement or entire home renovation, as your luxury remodeling specialists, Michael James Remodeling wants to give you the best remodeling contractor experience you can find in North Georgia.</p>",
+    "button" : {
+      "text" : "Start Now",
+      "class" : "btn-purple",
+      "link" : {
+        "url" : {
+          "content_id" : null,
+          "type" : "EXTERNAL",
+          "href" : ""
+        },
+        "open_in_new_tab" : false,
+        "no_follow" : false
+      }
+    },
+    "background_image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Home/hero-slide-1.png",
+      "alt" : "hero-slide-1",
+      "loading" : "lazy",
+      "width" : 1920,
+      "height" : 781,
+      "max_width" : 1920,
+      "max_height" : 781
+    }
+  } ]
+} ]

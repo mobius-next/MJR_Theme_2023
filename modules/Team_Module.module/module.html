@@ -1,0 +1,98 @@
+<div class="{{name}} team-wrap">
+  <div class="page-center">
+    <div class="team-otr">  
+      {% if module.header %}
+        <div class="team-header">
+           <h2>{{ module.header }}</h2>
+        </div> 
+      {% endif %}  
+      <div class="team-main">
+        {% for item in module.item %}
+         <div class="team-item"> 
+           <div class="team-item-inr"> 
+              <div class="team-pimg">
+                 {% if item.image.src %}
+                  {% set sizeAttrs = 'width="{{ item.image.width }}" height="{{ item.image.height }}"' %}
+                  {% if item.image.size_type == 'auto' %}
+                    {% set sizeAttrs = 'width="{{ item.image.width }}" height="{{ item.image.height }}" style="max-width: 100%; height: auto;"' %}
+                  {% elif item.image.size_type == 'auto_custom_max' %}
+                    {% set sizeAttrs = 'width="{{ item.image.max_width }}" height="{{ item.image.max_height }}" style="max-width: 100%; height: auto;"' %}
+                  {% endif %}
+                   {% set loadingAttr = item.image.loading != 'disabled' ? 'loading="{{ item.image.loading }}"' : '' %}
+                  <img src="{{ item.image.src }}" alt="{{ item.image.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+                {% endif %}
+              </div>
+              {% if item.pname %}
+               <div class="team-name">
+                  <h2>{{ item.pname }}</h2>
+                </div> 
+              {% endif %} 
+              {% if item.jtle %}
+               <div class="team-jtle">
+                  <p>{{ item.jtle }}</p>
+                </div> 
+              {% endif %}
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+	</div>
+</div>
+ 
+
+ 
+
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+  
+{% require_js %}
+<script>
+
+if(window.outerWidth < 767) { 
+  $(document).ready(function() {
+    $('.team-main').slick({        
+      autoplay: true,
+      autoplaySpeed: 5000, 
+      slidesToShow: 4, 
+      slidesToScroll: 1, 
+      adaptiveHeight: true, 
+      dots: true, 
+      infinite: true,
+      arrows: true, 
+        responsive: [
+  				  {
+  				    breakpoint: 1024,
+  				    settings: { 
+  				    }
+  				  },
+    				{
+      				breakpoint: 900,
+      				settings: {
+        			slidesToShow: 2,
+        			slidesToScroll: 1,
+                arrows: true, 
+                dots: false 
+     					}
+    				},
+    				{
+     					breakpoint: 500,
+     					settings: {
+        			slidesToShow: 1,
+        			slidesToScroll: 1,
+                arrows: true, 
+                dots: false
+      			}
+    				}
+  				]  
+    });    
+  }); 
+}
+ 
+  
+</script>
+{% end_require_js %}

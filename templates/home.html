@@ -1,0 +1,376 @@
+<!--
+  templateType: page
+  isAvailableForNewContent: true
+  label: Home
+  screenshotPath: ../images/template-previews/home.png
+-->
+
+{% extends "./layouts/base.html" %}
+
+{% block body %}
+
+{# All templates are recommended to have an h1 present for both accessibility and SEO best practice. This should be at the top of the template before any other textual content. The h1 element below is within a dnd area to allow content editors the ability to adjust the content and alignment of the text. #}
+
+{% dnd_area "dnd_area"
+  label="Main section",
+  class="body-container body-container--home"
+%}
+ 
+  
+{# Hero #}
+
+ {% dnd_section background_color="#ffffff",
+   full_width= true,
+   vertical_alignment="MIDDLE",
+   max_width=100%,
+   padding={
+     "default": {
+       "top": 0,
+       "right": 0,
+       "bottom": 0,
+       "left": 0
+     },
+     "mobile": {
+       "top": 0,
+       "right": 0,
+       "bottom": 0,
+       "left": 0
+     }
+   }
+ %}
+   {% dnd_column
+      padding={
+       "default": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       },
+       "mobile": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       }
+     }  
+   %}
+     {% dnd_row %}
+       {% dnd_module path='/MJR_Theme_2023/modules/Hero_Module - Home' %}
+       {% end_dnd_module %}
+     {% end_dnd_row %}
+   {% end_dnd_column %}
+ {% end_dnd_section %} 
+ 
+{# Text 2 Col #}
+
+ {% dnd_section background_color="#fff",
+   full_width= true,
+   vertical_alignment="MIDDLE",
+   max_width=100%,
+   padding={
+     "default": {
+       "top": 80,
+       "right": 0,
+       "bottom": 80,
+       "left": 0
+     },
+     "mobile": {
+       "top": 40,
+       "right": 0,
+       "bottom": 30,
+       "left": 0
+     }
+   }
+ %}
+   {% dnd_column
+      padding={
+       "default": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       },
+       "mobile": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       }
+     }  
+   %}
+     {% dnd_row %}
+       {% dnd_module path='/MJR_Theme_2023/modules/Text_Module - Home' %}
+       {% end_dnd_module %}
+     {% end_dnd_row %}
+   {% end_dnd_column %}
+ {% end_dnd_section %} 
+
+{# Services List #}
+
+ {% dnd_section background_color="#F0EFED",
+   full_width= true,
+   vertical_alignment="MIDDLE",
+   max_width=100%,
+   padding={
+     "default": {
+       "top": 0,
+       "right": 0,
+       "bottom": 0,
+       "left": 0
+     },
+     "mobile": {
+       "top": 0,
+       "right": 0,
+       "bottom": 0,
+       "left": 0
+     }
+     }
+   %}
+   {% dnd_column
+      padding={
+       "default": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       },
+       "mobile": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       }
+     }  
+   %}
+     {% dnd_row %}
+       {% dnd_module path='/MJR_Theme_2023/modules/Services_List_Module' %}
+       {% end_dnd_module %}
+     {% end_dnd_row %}
+   {% end_dnd_column %}
+ {% end_dnd_section %} 
+
+
+{# Image Text #}
+
+ {% dnd_section background_color="#fff",
+   full_width= true,
+   vertical_alignment="MIDDLE",
+   max_width=100%,
+   padding={
+     "default": {
+       "top": 80,
+       "right": 0,
+       "bottom": 80,
+       "left": 0
+     },
+     "mobile": {
+       "top": 50,
+       "right": 0,
+       "bottom": 50,
+       "left": 0
+     }
+     }
+   %}
+   {% dnd_column
+      padding={
+       "default": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       },
+       "mobile": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       }
+     }  
+   %}
+     {% dnd_row %}
+       {% dnd_module path='/MJR_Theme_2023/modules/Image_Text_Module' %}
+       {% end_dnd_module %}
+     {% end_dnd_row %}
+   {% end_dnd_column %}
+ {% end_dnd_section %} 
+
+
+{# Gallery #}
+
+ {% dnd_section background_color="#F0EFED",
+   full_width= true,
+   vertical_alignment="MIDDLE",
+   max_width=100%,
+   padding={
+     "default": {
+       "top": 80,
+       "right": 0,
+       "bottom": 80,
+       "left": 0
+     },
+     "mobile": {
+       "top": 50,
+       "right": 0,
+       "bottom": 50,
+       "left": 0
+     }
+     }
+   %}
+   {% dnd_column
+      padding={
+       "default": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       },
+       "mobile": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       }
+     }  
+   %}
+     {% dnd_row %}
+       {% dnd_module path='/MJR_Theme_2023/modules/Gallery_Module - Home' %}
+       {% end_dnd_module %}
+     {% end_dnd_row %}
+   {% end_dnd_column %}
+ {% end_dnd_section %} 
+
+{# Review Slider #}
+
+ {% dnd_section background_color="#fff",
+   full_width= true,
+   vertical_alignment="MIDDLE",
+   max_width=100%,
+   padding={
+     "default": {
+       "top": 80,
+       "right": 0,
+       "bottom": 20,
+       "left": 0
+     },
+     "mobile": {
+       "top": 70,
+       "right": 0,
+       "bottom": 20,
+       "left": 0
+     }
+     }
+   %}
+   {% dnd_column
+      padding={
+       "default": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       },
+       "mobile": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       }
+     }  
+   %}
+     {% dnd_row %}
+       {% dnd_module path='/MJR_Theme_2023/modules/Review_Slider_Module' %}
+       {% end_dnd_module %}
+     {% end_dnd_row %}
+   {% end_dnd_column %}
+ {% end_dnd_section %} 
+ 
+{# Video Embed #}
+
+ {% dnd_section background_color="#fff",
+   full_width= true,
+   vertical_alignment="MIDDLE",
+   max_width=100%,
+   padding={
+     "default": {
+       "top": 20,
+       "right": 0,
+       "bottom": 80,
+       "left": 0
+     },
+     "mobile": {
+       "top": 20,
+       "right": 0,
+       "bottom": 50,
+       "left": 0
+     }
+     }
+   %}
+   {% dnd_column
+      padding={
+       "default": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       },
+       "mobile": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       }
+     }  
+   %}
+     {% dnd_row %}
+       {% dnd_module path='/MJR_Theme_2023/modules/Video_Embed_Module' %}
+       {% end_dnd_module %}
+     {% end_dnd_row %}
+   {% end_dnd_column %}
+ {% end_dnd_section %} 
+ 
+{# Form Module #}
+
+ {% dnd_section background_color="#214A3A",
+   full_width= true,
+   vertical_alignment="MIDDLE",
+   max_width=100%,
+   padding={
+     "default": {
+       "top": 100,
+       "right": 0,
+       "bottom": 70,
+       "left": 0
+     },
+     "mobile": {
+       "top": 70,
+       "right": 0,
+       "bottom": 50,
+       "left": 0
+     }
+     }
+   %}
+   {% dnd_column
+     padding={
+       "default": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       },
+       "mobile": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       }
+     }  
+     %}
+     {% dnd_row %}
+       {% dnd_module path='/MJR_Theme_2023/modules/Form_Module' %}
+       {% end_dnd_module %}
+     {% end_dnd_row %}
+   {% end_dnd_column %}
+ {% end_dnd_section %}
+ 
+
+{% end_dnd_area %}
+{% endblock body %}

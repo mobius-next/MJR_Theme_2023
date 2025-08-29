@@ -1,0 +1,108 @@
+<div class="resc-card-wrap" >
+  <div class="page-center">
+    <div class="resc-card-main"> 
+      {% if module.header %}
+        <div class="resc-card-header"> 
+          <h2>{{ module.header }}</h2>
+        </div>
+      {% endif %}  
+       
+      <div class="resc-card-otr"> 
+          {% for item in module.item %}
+            <div class="resc-card-item"> 
+              <div class="card-item-inr">  
+                <div class="card-link"> 
+                   {% set href = item.link.url.href %}
+                  {% if item.link.url.type is equalto "EMAIL_ADDRESS" %}
+                    {% set href = "mailto:" + href %}
+                  {% endif %}
+                  <a href="{{ href }}"
+                    {% if item.link.open_in_new_tab %}target="_blank"{% endif %}
+                    {% if item.link.rel %}rel="{{ item.link.rel }}"{% endif %}
+                    > 
+                  </a>
+                </div>
+                <div class="card-img"> 
+                  {% if item.image.src %}
+                    {% set sizeAttrs = 'width="{{ item.image.width }}" height="{{ item.image.height }}"' %}
+                    {% if item.image.size_type == 'auto' %}
+                      {% set sizeAttrs = 'width="{{ item.image.width }}" height="{{ item.image.height }}" style="max-width: 100%; height: auto;"' %}
+                    {% elif item.image.size_type == 'auto_custom_max' %}
+                      {% set sizeAttrs = 'width="{{ item.image.max_width }}" height="{{ item.image.max_height }}" style="max-width: 100%; height: auto;"' %}
+                    {% endif %}
+                     {% set loadingAttr = item.image.loading != 'disabled' ? 'loading="{{ item.image.loading }}"' : '' %}
+                    <img src="{{ item.image.src }}" alt="{{ item.image.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+                  {% endif %}
+                </div>
+                <div class="card-content"> 
+                  {% if item.title %}
+                    <div class="card-title"> 
+                      <h4>{{ item.title }}</h4>
+                    </div>
+                  {% endif %}
+                  {% if item.content %}
+                    <div class="card-desc"> 
+                      {{ item.content }}
+                    </div>
+                  {% endif %}  
+                </div>  
+              </div> 
+           </div>
+         {% endfor %}
+      </div> 
+    </div>
+  </div>
+</div>
+
+{% require_css %}
+<style> 
+   
+</style>
+{% end_require_css %}
+ 
+{% require_js %}
+<script>
+  
+  $(document).ready(function() {
+    $('.resc-card-otr').slick({        
+      autoplay: false,
+      autoplaySpeed: 5000, 
+      slidesToShow: 3, 
+      slidesToScroll: 1, 
+      adaptiveHeight: true, 
+      dots: false, 
+      infinite: true,
+      arrows: true, 
+        responsive: [
+  				  {
+  				    breakpoint: 1024,
+  				    settings: { 
+  				    }
+  				  },
+    				{
+      				breakpoint: 900,
+      				settings: {
+        			slidesToShow: 2,
+        			slidesToScroll: 1,
+                arrows: true, 
+                dots: false
+     					}
+    				},
+    				{
+     					breakpoint: 500,
+     					settings: {
+        			slidesToShow: 1,
+        			slidesToScroll: 1,
+                arrows: true, 
+                dots: false
+      			}
+    				}
+  				]  
+    });    
+  }); 
+ 
+  
+</script>
+{% end_require_js %}
+
+ 

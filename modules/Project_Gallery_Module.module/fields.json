@@ -1,0 +1,339 @@
+[ {
+  "id" : "c3fd75e9-12d1-080f-7822-f93b789d60bd",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Transitional Master Suite Remodel"
+}, {
+  "id" : "5ca85f96-fa74-b8fe-543c-aca74ea87de1",
+  "name" : "content",
+  "label" : "Content",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<p>This master suite remodel included a complete gut of the existing master bathroom, installation of a new zero-entry shower, brick accent wall, acrylic tub with barrel shiplap ceiling, and heated tile floor. The master bedroom remodel included new doors, moldings, brick accent wall as well as a new fireplace façade and reclaimed timber mantlepiece.</p>"
+}, {
+  "id" : "78ddacbf-392a-74e7-bb4f-7fb1456b623f",
+  "name" : "col_1",
+  "label" : "Column 1",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "10b3f559-36ef-dabe-08ca-986eed0f764b",
+    "name" : "item",
+    "label" : "Image Item",
+    "required" : false,
+    "locked" : false,
+    "occurrence" : {
+      "min" : null,
+      "max" : null,
+      "sorting_label_field" : "29a8c547-0cdb-1cf7-1f6e-8d4d01af79f0",
+      "default" : 2
+    },
+    "children" : [ {
+      "id" : "29a8c547-0cdb-1cf7-1f6e-8d4d01af79f0",
+      "name" : "image",
+      "label" : "Image",
+      "required" : false,
+      "locked" : false,
+      "responsive" : true,
+      "resizable" : true,
+      "show_loading" : false,
+      "type" : "image",
+      "display_width" : null,
+      "default" : {
+        "size_type" : "auto",
+        "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+        "alt" : "Gallery-1",
+        "loading" : "lazy",
+        "width" : 2000,
+        "height" : 1333,
+        "max_width" : 2000,
+        "max_height" : 1333
+      }
+    } ],
+    "tab" : "CONTENT",
+    "expanded" : false,
+    "group_occurrence_meta" : null,
+    "type" : "group",
+    "display_width" : null,
+    "default" : [ {
+      "image" : {
+        "size_type" : "auto",
+        "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+        "alt" : "Gallery-1",
+        "loading" : "lazy",
+        "width" : 2000,
+        "height" : 1333,
+        "max_width" : 2000,
+        "max_height" : 1333
+      }
+    }, {
+      "image" : {
+        "size_type" : "auto",
+        "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+        "alt" : "Gallery-1",
+        "loading" : "lazy",
+        "width" : 2000,
+        "height" : 1333,
+        "max_width" : 2000,
+        "max_height" : 1333
+      }
+    } ]
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "item" : [ {
+      "image" : {
+        "size_type" : "auto",
+        "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+        "alt" : "Gallery-1",
+        "loading" : "lazy",
+        "width" : 2000,
+        "height" : 1333,
+        "max_width" : 2000,
+        "max_height" : 1333
+      }
+    }, {
+      "image" : {
+        "size_type" : "auto",
+        "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+        "alt" : "Gallery-1",
+        "loading" : "lazy",
+        "width" : 2000,
+        "height" : 1333,
+        "max_width" : 2000,
+        "max_height" : 1333
+      }
+    } ]
+  }
+}, {
+  "id" : "2c07ba7d-d518-8a88-d86c-c414fb02158c",
+  "name" : "col_2",
+  "label" : "Column 2",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "ab9a5441-c263-aa5c-745d-9bb586bc1f81",
+    "name" : "item",
+    "label" : "Image Item",
+    "required" : false,
+    "locked" : false,
+    "occurrence" : {
+      "min" : null,
+      "max" : null,
+      "sorting_label_field" : "263383ca-13ce-5e55-af66-24fbc2c29b88",
+      "default" : 3
+    },
+    "children" : [ {
+      "id" : "263383ca-13ce-5e55-af66-24fbc2c29b88",
+      "name" : "image",
+      "label" : "Image",
+      "required" : false,
+      "locked" : false,
+      "responsive" : true,
+      "resizable" : true,
+      "show_loading" : false,
+      "type" : "image",
+      "display_width" : null,
+      "default" : {
+        "size_type" : "auto",
+        "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+        "alt" : "Gallery-1",
+        "loading" : "lazy",
+        "width" : 2000,
+        "height" : 1333,
+        "max_width" : 2000,
+        "max_height" : 1333
+      }
+    } ],
+    "tab" : "CONTENT",
+    "expanded" : false,
+    "group_occurrence_meta" : null,
+    "type" : "group",
+    "display_width" : null,
+    "default" : [ {
+      "image" : {
+        "size_type" : "auto",
+        "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+        "alt" : "Gallery-1",
+        "loading" : "lazy",
+        "width" : 2000,
+        "height" : 1333,
+        "max_width" : 2000,
+        "max_height" : 1333
+      }
+    }, {
+      "image" : {
+        "size_type" : "auto",
+        "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+        "alt" : "Gallery-1",
+        "loading" : "lazy",
+        "width" : 2000,
+        "height" : 1333,
+        "max_width" : 2000,
+        "max_height" : 1333
+      }
+    }, {
+      "image" : {
+        "size_type" : "auto",
+        "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+        "alt" : "Gallery-1",
+        "loading" : "lazy",
+        "width" : 2000,
+        "height" : 1333,
+        "max_width" : 2000,
+        "max_height" : 1333
+      }
+    } ]
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "item" : [ {
+      "image" : {
+        "size_type" : "auto",
+        "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+        "alt" : "Gallery-1",
+        "loading" : "lazy",
+        "width" : 2000,
+        "height" : 1333,
+        "max_width" : 2000,
+        "max_height" : 1333
+      }
+    }, {
+      "image" : {
+        "size_type" : "auto",
+        "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+        "alt" : "Gallery-1",
+        "loading" : "lazy",
+        "width" : 2000,
+        "height" : 1333,
+        "max_width" : 2000,
+        "max_height" : 1333
+      }
+    }, {
+      "image" : {
+        "size_type" : "auto",
+        "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+        "alt" : "Gallery-1",
+        "loading" : "lazy",
+        "width" : 2000,
+        "height" : 1333,
+        "max_width" : 2000,
+        "max_height" : 1333
+      }
+    } ]
+  }
+}, {
+  "id" : "4d185647-4c27-c7b4-69f8-837139c1a44f",
+  "name" : "col_3",
+  "label" : "Column 3",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "a7d43aa4-ec79-e996-5e2a-697bebab59c3",
+    "name" : "item",
+    "label" : "Image Item",
+    "required" : false,
+    "locked" : false,
+    "occurrence" : {
+      "min" : null,
+      "max" : null,
+      "sorting_label_field" : "263383ca-13ce-5e55-af66-24fbc2c29b88",
+      "default" : 2
+    },
+    "children" : [ {
+      "id" : "bd685738-aef1-98ca-6cfe-84098b79ee2c",
+      "name" : "image",
+      "label" : "Image",
+      "required" : false,
+      "locked" : false,
+      "responsive" : true,
+      "resizable" : true,
+      "show_loading" : false,
+      "type" : "image",
+      "display_width" : null,
+      "default" : {
+        "size_type" : "auto",
+        "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+        "alt" : "Gallery-1",
+        "loading" : "lazy",
+        "width" : 2000,
+        "height" : 1333,
+        "max_width" : 2000,
+        "max_height" : 1333
+      }
+    } ],
+    "tab" : "CONTENT",
+    "expanded" : false,
+    "group_occurrence_meta" : null,
+    "type" : "group",
+    "display_width" : null,
+    "default" : [ {
+      "image" : {
+        "size_type" : "auto",
+        "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+        "alt" : "Gallery-1",
+        "loading" : "lazy",
+        "width" : 2000,
+        "height" : 1333,
+        "max_width" : 2000,
+        "max_height" : 1333
+      }
+    }, {
+      "image" : {
+        "size_type" : "auto",
+        "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+        "alt" : "Gallery-1",
+        "loading" : "lazy",
+        "width" : 2000,
+        "height" : 1333,
+        "max_width" : 2000,
+        "max_height" : 1333
+      }
+    } ]
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "item" : [ {
+      "image" : {
+        "size_type" : "auto",
+        "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+        "alt" : "Gallery-1",
+        "loading" : "lazy",
+        "width" : 2000,
+        "height" : 1333,
+        "max_width" : 2000,
+        "max_height" : 1333
+      }
+    }, {
+      "image" : {
+        "size_type" : "auto",
+        "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+        "alt" : "Gallery-1",
+        "loading" : "lazy",
+        "width" : 2000,
+        "height" : 1333,
+        "max_width" : 2000,
+        "max_height" : 1333
+      }
+    } ]
+  }
+} ]

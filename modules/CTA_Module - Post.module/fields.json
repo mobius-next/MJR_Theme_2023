@@ -1,0 +1,84 @@
+[ {
+  "id" : "a06b7746-c791-bd9f-86bf-c003adf2c88a",
+  "name" : "display_section",
+  "label" : "Display Section",
+  "required" : false,
+  "locked" : false,
+  "display" : "toggle",
+  "type" : "boolean",
+  "display_width" : null,
+  "default" : true
+}, {
+  "id" : "ed26c99a-1210-3e7f-025d-f0d4bf80b713",
+  "name" : "heading",
+  "label" : "Heading",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<h2>Schedule A Free Virtual Consultation</h2>\n<p>Call Today <a href=\"tel:770-599-2575\">770-599-2575</a></p>"
+}, {
+  "id" : "8900ce9b-1609-342c-975b-9841e111236a",
+  "name" : "button",
+  "label" : "Button",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "c614a0e2-8dce-5d2f-7ed5-eaaef13f1416",
+    "name" : "text",
+    "label" : "Text",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Tell Us What You Need!"
+  }, {
+    "id" : "2a2bbdb6-5c06-ae26-4cae-9a0a75923ce6",
+    "name" : "class",
+    "label" : "Class",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "btn-purple"
+  }, {
+    "id" : "7fdf62d1-0a56-840a-cedb-8f3dc8a25d94",
+    "name" : "link",
+    "label" : "Link",
+    "required" : false,
+    "locked" : false,
+    "supported_types" : [ "EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG", "CALL_TO_ACTION", "PHONE_NUMBER", "WHATSAPP_NUMBER", "PAYMENT" ],
+    "show_advanced_rel_options" : false,
+    "type" : "link",
+    "display_width" : null,
+    "default" : {
+      "url" : {
+        "content_id" : 148975313198,
+        "href" : null,
+        "type" : "CONTENT"
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "text" : "Tell Us What You Need!",
+    "class" : "btn-purple",
+    "link" : {
+      "url" : {
+        "content_id" : 148975313198,
+        "href" : null,
+        "type" : "CONTENT"
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }
+} ]

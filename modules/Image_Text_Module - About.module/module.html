@@ -1,0 +1,59 @@
+<div class="{{name}} aimg-txt-wrap">
+  <div class="page-center">
+    <div class="aimg-txt-main"> 
+      <div class="aimg-txt-otr">  
+       <div class="aimg-txt-left">  
+          <div class="aimg-txt-image">
+            {% if module.image.src %}
+              {% set sizeAttrs = 'width="{{ module.image.width }}" height="{{ module.image.height }}"' %}
+              {% if module.image.size_type == 'auto' %}
+                {% set sizeAttrs = 'width="{{ module.image.width }}" height="{{ module.image.height }}" style="max-width: 100%; height: auto;"' %}
+              {% elif module.image.size_type == 'auto_custom_max' %}
+                {% set sizeAttrs = 'width="{{ module.image.max_width }}" height="{{ module.image.max_height }}" style="max-width: 100%; height: auto;"' %}
+              {% endif %}
+               {% set loadingAttr = module.image.loading != 'disabled' ? 'loading="{{ module.image.loading }}"' : '' %}
+              <img src="{{ module.image.src }}" alt="{{ module.image.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+            {% endif %}
+          </div>  
+       </div> 
+       <div class="aimg-txt-rgt"> 
+         <div class="aitxt-rgt-otr">
+            {% if module.header %}
+              <div class="aimg-txt-hdr">
+                 <h2>{{ module.header }}</h2>
+              </div> 
+            {% endif %}
+            {% if module.content %}
+              <div class="aimg-txt-cnt">
+                {{ module.content }}
+              </div> 
+            {% endif %} 
+            {% if module.button.text %}
+              <div class="aimg-txt-btn {{ module.button.class }}">
+                {% set href = module.button.link.url.href %}
+                {% if module.button.link.url.type is equalto "EMAIL_ADDRESS" %}
+                  {% set href = "mailto:" + href %}
+                {% endif %}
+                <a href="{{ href }}"
+                  {% if module.button.link.open_in_new_tab %}target="_blank"{% endif %}
+                  {% if module.button.link.rel %}rel="{{ module.button.link.rel }}"{% endif %}
+                  >
+                  {{ module.button.text }}
+                </a>
+              </div> 
+            {% endif %} 
+          </div> 
+        </div>
+      </div>  
+    </div> 
+	</div>
+</div>
+
+ 
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+ 

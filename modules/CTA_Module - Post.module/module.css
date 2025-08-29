@@ -1,0 +1,60 @@
+.cta-wrap {
+    position: relative;
+    display: inline-block;
+    width: 100%; 
+    padding: 0px 0px 80px;
+}
+ 
+.cta-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+
+.cta-otr {
+    background-color: #F0EFED;
+    padding: 45px;
+    text-align: center;
+    position: relative;
+}
+  
+.cta-main {
+    max-width: 1080px;
+    margin: 0px auto;
+}
+
+.cta-hdr p ,
+.cta-hdr p a {
+    color: #262626;
+    font-size: 20px;
+}
+
+.cta-hdr h2 {
+    color: #262626;
+}
+
+
+
+
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+
+  
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+
+  
+  
+}
+
+@media (max-width: 479px) {
+ 
+  
+}

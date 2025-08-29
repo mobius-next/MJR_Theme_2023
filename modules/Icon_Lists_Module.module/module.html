@@ -1,0 +1,56 @@
+<div class="{{name}} icon-lists-wrap">
+  <div class="page-center">
+    <div class="icon-lists-otr">  
+      <div class="icon-lists-left"> 
+        {% if module.heading %}
+          <div class="iblrb-header">
+             {{ module.heading }}
+          </div> 
+        {% endif %} 
+      </div>
+      <div class="icon-lists-rgt"> 
+        <div class="icon-lists-main">
+          {% for item in module.item %}
+           <div class="icon-lists-item"> 
+             <div class="iblrb-item-inr"> 
+                <div class="iblrb-icon">
+                   {% if item.image.src %}
+                    {% set sizeAttrs = 'width="{{ item.image.width }}" height="{{ item.image.height }}"' %}
+                    {% if item.image.size_type == 'auto' %}
+                      {% set sizeAttrs = 'width="{{ item.image.width }}" height="{{ item.image.height }}" style="max-width: 100%; height: auto;"' %}
+                    {% elif item.image.size_type == 'auto_custom_max' %}
+                      {% set sizeAttrs = 'width="{{ item.image.max_width }}" height="{{ item.image.max_height }}" style="max-width: 100%; height: auto;"' %}
+                    {% endif %}
+                     {% set loadingAttr = item.image.loading != 'disabled' ? 'loading="{{ item.image.loading }}"' : '' %}
+                    <img src="{{ item.image.src }}" alt="{{ item.image.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+                  {% endif %}
+                </div>
+                {% if item.title %}
+                 <div class="iblrb-title">
+                    <h4>{{ item.title }}</h4>
+                  </div> 
+                {% endif %} 
+                {% if item.sub_text %}
+                 <div class="iblrb-stxt">
+                    <p>{{ item.sub_text }}</p>
+                  </div> 
+                {% endif %}
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div> 
+    </div>
+	</div>
+</div>
+ 
+
+ 
+
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+  

@@ -1,0 +1,29 @@
+[ {
+  "id" : "c3fd75e9-12d1-080f-7822-f93b789d60bd",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "A HOME IN HARMONY WITH YOUR WORLD."
+}, {
+  "id" : "5ca85f96-fa74-b8fe-543c-aca74ea87de1",
+  "name" : "content_1",
+  "label" : "Content 1",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<p>Picture a home that is so in tune with you, it feels like an extension of your family. A place where shared cooking adventures and memorable gatherings come to life effortlessly. It's a home that gracefully adapts through the years, owing to its intuitive design and lasting materials.</p>"
+}, {
+  "id" : "41bfdcb3-6fdc-4d37-6e43-b8f320e392eb",
+  "name" : "content_2",
+  "label" : "Content 2",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<p>Most importantly, it's a sanctuary that echoes your unique style and family moments, cultivating an enduring sense of happiness, belonging, and connection. Whether your home is bustling with youthful energy or cherishing quiet reunions, this is the magic of exceptional design – a hallmark of Michael James Remodeling.</p>"
+} ]

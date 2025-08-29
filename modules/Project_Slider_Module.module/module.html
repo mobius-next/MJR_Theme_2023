@@ -1,0 +1,83 @@
+<div class="prjt-slider"> 
+  {% for item in module.item %}
+  <div class="prjt-inr">
+    <div class="prjt-main" style="background-image: url({{ item.image.src }});">
+      <div class="prjt-link"> 
+        {% set href = item.link.url.href %}
+          {% if item.link.url.type is equalto "EMAIL_ADDRESS" %}
+            {% set href = "mailto:" + href %}
+          {% endif %}
+          <a href="{{ href }}"
+            {% if item.link.open_in_new_tab %}target="_blank"{% endif %}
+            {% if item.link.rel %}rel="{{ item.link.rel }}"{% endif %}
+            > 
+          </a>       
+      </div>
+      <div class="page-center">
+        <div class="prjt-wrap"> 
+          <div class="prjt-slide-otr"> 
+            <div class="prjt-slide"> 
+               <h3>{{ item.title }}</h3>
+            </div>
+          </div> 
+        </div>
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+{% require_css %}
+<style> 
+   
+</style>
+{% end_require_css %}
+ 
+{% require_js %}
+<script>
+  
+  $(document).ready(function() {
+    $('.prjt-slider').slick({        
+      autoplay: false,
+      autoplaySpeed: 5000, 
+      slidesToShow: 1, 
+      slidesToScroll: 1, 
+      adaptiveHeight: true,
+      fade: true,
+      dots: false,
+      prevArrow: '<div class="slick-prev"> <i class="fa-solid fa-caret-left"></i> Previous Project </div>',
+      nextArrow: '<div class="slick-next"> Next Project <i class="fa-solid fa-caret-right"></i></div>',
+      cssEase: 'ease-in-out',
+      infinite: true,
+      arrows: true, 
+      responsive: [
+  				  {
+  				    breakpoint: 1024,
+  				    settings: { 
+  				    }
+  				  },
+    				{
+      				breakpoint: 600,
+      				settings: {
+        			slidesToShow: 1,
+        			slidesToScroll: 1,
+                dots: false
+     					}
+    				},
+    				{
+     					breakpoint: 480,
+     					settings: {
+        			slidesToShow: 1,
+        			slidesToScroll: 1,
+                dots: false
+      			}
+    				}
+  				]  
+    });    
+  }); 
+ 
+  
+</script>
+{% end_require_js %}
+
+ 

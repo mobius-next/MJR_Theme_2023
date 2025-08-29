@@ -1,0 +1,155 @@
+.cform-wrap {
+    position: relative; 
+    display: inline-block;
+    width: 100%; 
+}
+ 
+.cform-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+
+.cform-hdr {
+    text-align: center;
+    padding-bottom: 15px;
+}
+ 
+.cform-hdr h4 { 
+    color: #FFFFFF;
+}
+
+.cform-hdr p {
+    color: #fff;
+    text-align: center;
+    font-size: 19.422px;
+    margin-bottom: 11px !important;
+}
+    
+.cform-hdr h4 {
+    font-family: Plus Jakarta Sans,sans-serif;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    margin-bottom: 10px !important;
+}
+
+.cform-hdr h2 {
+    color: #fff;
+}
+
+.cform-btm-inr {
+    background-color: #327844;
+    padding: 20px 30px 40px;
+    max-width: 900px;
+    margin: 0px auto;
+}
+
+.cform-main {
+    max-width: 1080px;
+    margin: 0px auto;
+}
+
+.cform-main form input[type=email],
+.cform-main form input[type=file],
+.cform-main form input[type=number],
+.cform-main form input[type=password],
+.cform-main form input[type=search],
+.cform-main form input[type=tel],
+.cform-main form input[type=text],
+.cform-main form select,
+.cform-main form textarea {
+    background-color: #EEE;
+    border: 2px solid #EEE;
+    border-radius: 3px;
+    color: #214a3a;
+}
+
+.cform-main .hs_submit.hs-submit {
+    text-align: right;
+}
+
+.cform-main input.hs-button.primary.large {
+    border-radius: 3px;
+    background-color: #F0EFED;
+    color: #113628;
+    font-size: 18px;
+    font-family: Plus Jakarta Sans,sans-serif;
+}
+
+.cform-main textarea {
+    height: 150px;
+    resize: none !important;
+}
+
+.cform-main .hs_error_rollup {
+    display: none !important;
+}
+
+.cform-main .submitted-message {
+    text-align: center;
+    color: #fff;
+    font-weight: 600;
+    font-size: 20px;
+    padding-top: 70px;
+}
+
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+
+  
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+
+  .cform-main input {
+      padding: 15px 20px !important;
+  }
+
+  .cform-hdr h2 {
+      color: #fff;
+      font-size: 36px;
+  }
+   
+  .cform-main .hs-form-field {
+      margin-bottom: 10px !important;
+  }
+
+  .cform-main .hs_submit.hs-submit {
+      text-align: center;
+  }
+  
+  .cform-hdr br {
+      display: none;
+  }
+  
+  .cform-hdr p {
+      color: #fff; 
+      margin-bottom: 5px !important;
+      font-size: 14px;
+      margin-top: -5px !important;
+  }
+  
+  .cform-main .submitted-message { 
+      padding-top: 20px; 
+  }
+  
+}
+
+@media (max-width: 479px) {
+
+  .cform-hdr h4 { 
+      font-size: 14px;
+  }
+  
+  .cform-main input.hs-button.primary.large { 
+      font-size: 16px;
+      padding: 12px 20px!important;
+  }
+  
+}

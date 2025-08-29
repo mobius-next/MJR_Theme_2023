@@ -1,0 +1,49 @@
+<div class="{{name}} txt-video-wrap">
+  <div class="page-center">
+    <div class="txt-video-main"> 
+      <div class="txt-video-otr">  
+       <div class="txt-video-left">  
+         <div class="tvideo-left-otr">
+            {% if module.header %}
+              <div class="txt-video-hdr">
+                 <h2>{{ module.header }}</h2>
+              </div> 
+            {% endif %}
+            {% if module.content %}
+              <div class="txt-video-cnt">
+                {{ module.content }}
+              </div> 
+            {% endif %}  
+          </div> 
+       </div> 
+       <div class="txt-video-rgt"> 
+          <div class="txt-video-vid">
+            {% if module.videoplayer_field.player_id %}
+                {% set max_width = module.videoplayer_field.size_type == 'auto_custom_max' ? module.videoplayer_field.max_width : module.videoplayer_field.width %}
+                {% set max_height = module.videoplayer_field.size_type == 'auto_custom_max' ? module.videoplayer_field.max_height : module.videoplayer_field.height %}
+                {% video_player "embed_player"
+                  player_id={{ module.videoplayer_field.player_id }}
+                  type={{ module.videoplayer_field.player_type || 'scriptV4' }}
+                  full_width={{ module.videoplayer_field.size_type == 'auto_full_width' }},
+                  conversion_asset={{ module.videoplayer_field.conversion_asset|tojson|safe }}
+                  autoplay={{ module.videoplayer_field.autoplay }}
+                  hidden_controls={{ module.videoplayer_field.hide_controls }}
+                  loop={{ module.videoplayer_field.loop_video }}
+                  muted={{ module.videoplayer_field.mute_by_default }}
+                %}
+              {% endif %}
+          </div>  
+        </div>
+      </div>  
+    </div> 
+	</div>
+</div>
+
+ 
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+ 

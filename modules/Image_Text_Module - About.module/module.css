@@ -1,0 +1,106 @@
+.aimg-txt-wrap {
+    position: relative; 
+    display: inline-block;
+    width: 100%; 
+}
+ 
+.aimg-txt-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+ 
+.aimg-txt-hdr { 
+    padding-bottom: 10px;
+}
+
+.aimg-txt-otr {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+      align-items: center;
+}
+
+.aimg-txt-left {
+    width: 42%;
+}
+
+.aimg-txt-rgt {
+    width: 55%;
+}
+
+.aimg-txt-hdr h2 {
+    color: #262626;
+}
+
+.aimg-txt-cnt p {
+    color: #262626;
+    font-size: 18px;
+}
+  
+.aimg-txt-cnt h4 {
+    font-family: Plus Jakarta Sans,sans-serif;
+    font-style: italic;
+    font-weight: 700;
+}
+
+.aimg-txt-btn {
+    padding-top: 20px;
+}
+ 
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+  .aimg-txt-image {
+    max-width: 600px;
+    margin: 0 auto;
+}
+ .aimg-txt-rgt {
+   max-width: 800px;
+    margin: 0 auto;
+}
+  .aimg-txt-left {
+      width: 100%;
+      text-align: center;
+      padding-bottom: 50px;
+  }
+
+  .aimg-txt-rgt {
+      width: 100%;
+  }
+  
+  .aimg-txt-hdr { 
+      text-align: center;
+  }
+  
+  
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+    
+  .aimg-txt-hdr h2 {
+      font-size: 30px; 
+      text-align: center;
+  }
+
+  .aimg-txt-left {
+      padding-bottom: 35px; 
+  }
+  
+  .aimg-txt-cnt p { 
+      font-size: 16px;
+  }
+  
+  
+}
+
+@media (max-width: 479px) {
+
+ 
+  
+}

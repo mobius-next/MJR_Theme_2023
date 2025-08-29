@@ -1,0 +1,145 @@
+.glry-wrap {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    padding: 40px 0px 80px;
+}
+ 
+.glry-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+ 
+.glry-main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap; 
+}
+
+.glry-left {
+    width: 40%;
+}
+
+.glry-rgt {
+    width: 58%;
+}
+
+.iglry-gimg {
+    min-height: 174.44px;
+    background-size: cover;
+    background-position: center;
+    margin: 0px 10px 20px;
+}
+  
+.iglry-items {
+    width: 50%;
+}
+
+.tile img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s;
+}
+
+.glry-hdr h3 {
+    color: #333;
+    font-size: 32px;
+    line-height: 26px;
+}
+
+.glry-desc p {
+    color: #666;
+    font-size: 20px;
+}
+
+body .mfp-bg { 
+    background: #000 !important;
+    opacity: 0.95 !important;
+    z-index: 999999 !important;
+}
+
+body .mfp-wrap { 
+    z-index: 99999999 !important;
+}
+
+body .mfp-arrow-left:before { 
+    border-right: 27px solid #ffffff !important;
+}
+
+body .mfp-arrow-right:before {
+    border-left: 27px solid #ffffff !important;
+}
+
+body .mfp-arrow:before { 
+    opacity: 1 !important;
+}
+
+body .mfp-arrow { 
+    opacity: 1 !important;
+}
+
+body .mfp-close {  
+    opacity: 1 !important; 
+}
+
+ 
+  
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+ 
+  .glry-desc p { 
+      font-size: 18px;
+  }
+
+  
+  
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+  
+  .glry-wrap { 
+      padding: 20px 0 30px; 
+  }
+  
+  .glry-rgt {
+      width: 100%;
+      padding-top: 20px;
+  }
+  
+  .glry-left {
+      width: 100%;
+  }
+  
+  .iglry-gimg {  
+      margin: 0 5px 12px;
+      min-height: 114.274px;
+  }
+  
+  .glry-hdr h3 { 
+      font-size: 24px;
+      line-height: 26px;
+  }
+  
+  .glry-desc p {
+      font-size: 16px;
+  }
+  
+  
+}
+
+@media (max-width: 479px) {
+
+  
+}

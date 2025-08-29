@@ -1,0 +1,101 @@
+[ {
+  "id" : "8631a7b8-9b6f-7663-afb3-7e8dd6068133",
+  "name" : "videoplayer_field",
+  "label" : "Video",
+  "required" : false,
+  "locked" : false,
+  "resizable" : true,
+  "show_preview" : true,
+  "show_advanced_options" : false,
+  "type" : "videoplayer",
+  "display_width" : null,
+  "default" : {
+    "player_id" : 151235584050,
+    "height" : 720,
+    "width" : 1280,
+    "player_type" : "hsvideo2"
+  }
+}, {
+  "id" : "c3fd75e9-12d1-080f-7822-f93b789d60bd",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Kitchen Design & Remodels"
+}, {
+  "id" : "5ca85f96-fa74-b8fe-543c-aca74ea87de1",
+  "name" : "content",
+  "label" : "Content",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<p>Lorem ipsum dolor sit amet consectetur. Viverra lorem purus hendrerit proin sem. Sit quam lectus id massa auctor accumsan. Libero scelerisque hac egestas placerat id aliquam ullamcorper. At aenean amet diam ac. Ullamcorper turpis in risus morbi amet a tincidunt. Faucibus tristique mauris feugiat tellus velit sit. Lorem quis vel in sapien imperdiet scelerisque.<br>Aenean augue enim quis sed. Tincidunt phasellus aliquam massa cras morbi.</p>"
+}, {
+  "id" : "23874ba1-3299-a432-ff58-7f1881d263cf",
+  "name" : "button",
+  "label" : "Button",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "42bf607c-8739-5540-b545-28cd572db876",
+    "name" : "text",
+    "label" : "Text",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Request a Consultation"
+  }, {
+    "id" : "ffad91f6-8e93-ff50-320d-d8c782b118e3",
+    "name" : "class",
+    "label" : "Class",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "btn-purple"
+  }, {
+    "id" : "c44a6e31-ab46-557c-f21e-a4ecf77fa6fe",
+    "name" : "link",
+    "label" : "Link",
+    "required" : false,
+    "locked" : false,
+    "supported_types" : [ "EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG", "CALL_TO_ACTION", "PHONE_NUMBER", "WHATSAPP_NUMBER", "PAYMENT" ],
+    "show_advanced_rel_options" : false,
+    "type" : "link",
+    "display_width" : null,
+    "default" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "text" : "Request a Consultation",
+    "class" : "btn-purple",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }
+} ]

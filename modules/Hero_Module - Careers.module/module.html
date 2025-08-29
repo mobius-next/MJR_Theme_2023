@@ -1,0 +1,30 @@
+<div class="{{name}} hero-wrap">
+  <div class="page-center">
+    <div class="hero-otr ">   
+      <div class="hero-inner"> 
+        {% if module.header %}
+          <div class="hero-header">
+            <h1>{{ module.header }}</h1>
+          </div> 
+        {% endif %}  
+        {% if module.description %}
+          <div class="hero-desc">
+            {{ module.description }}
+          </div> 
+        {% endif %}  
+      </div>  
+    </div> 
+	</div>
+</div>
+
+ 
+{% require_css %}
+<style> 
+   
+  .{{name}}.hero-wrap {
+    {{ module.style.background_image.css }}
+  }
+  
+</style>
+{% end_require_css %}
+ 

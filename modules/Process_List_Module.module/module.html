@@ -1,0 +1,53 @@
+<div class="{{name}} prcs-list-wrap">
+  <div class="page-center">
+    <div class="prcs-list-otr">  
+      {% if module.header %}
+        <div class="plist-header">
+           <h1>{{ module.header }}</h1>
+        </div> 
+      {% endif %} 
+      
+      <div class="prcs-list-main">
+        {% for item in module.item %}
+         <div class="prcs-list-item"> 
+           <div class="plist-item-inr"> 
+              <div class="plist-icon">
+                 {% if item.image.src %}
+                  {% set sizeAttrs = 'width="{{ item.image.width }}" height="{{ item.image.height }}"' %}
+                  {% if item.image.size_type == 'auto' %}
+                    {% set sizeAttrs = 'width="{{ item.image.width }}" height="{{ item.image.height }}" style="max-width: 100%; height: auto;"' %}
+                  {% elif item.image.size_type == 'auto_custom_max' %}
+                    {% set sizeAttrs = 'width="{{ item.image.max_width }}" height="{{ item.image.max_height }}" style="max-width: 100%; height: auto;"' %}
+                  {% endif %}
+                   {% set loadingAttr = item.image.loading != 'disabled' ? 'loading="{{ item.image.loading }}"' : '' %}
+                  <img src="{{ item.image.src }}" alt="{{ item.image.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+                {% endif %}
+              </div>
+              {% if item.sub_title %}
+               <div class="plist-stle">
+                  <h5>{{ item.sub_title }}</h5>
+                </div> 
+              {% endif %}
+              {% if item.title %}
+               <div class="plist-title">
+                  <h4>{{ item.title }}</h4>
+                </div> 
+              {% endif %}  
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+	</div>
+</div>
+  
+
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+
+
+  

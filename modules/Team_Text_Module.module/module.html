@@ -1,0 +1,85 @@
+<div class="{{name}} txt-1img-wrap">
+  <div class="page-center">
+    <div class="txt-1img-main"> 
+      <div class="txt-1img-otr">  
+       <div class="txt-1img-left">  
+         <div class="titxt-left-otr">
+            {% if module.heading %}
+              <div class="txt-1img-hdr">
+                 {{ module.heading }} 
+              </div> 
+            {% endif %}
+           <div class="team-dtls-otr">  
+             <div class="team-dtls-left"> 
+                <div class="team-dtls-img">
+                  {% if module.person_image.src %}
+                    {% set sizeAttrs = 'width="{{ module.person_image.width|escape_attr }}" height="{{ module.person_image.height|escape_attr }}"' %}
+                    {% if module.person_image.size_type == 'auto' %}
+                      {% set sizeAttrs = 'width="{{ module.person_image.width|escape_attr }}" height="{{ module.person_image.height|escape_attr }}" style="max-width: 100%; height: auto;"' %}
+                    {% elif module.person_image.size_type == 'auto_custom_max' %}
+                      {% set sizeAttrs = 'width="{{ module.person_image.max_width|escape_attr }}" height="{{ module.person_image.max_height|escape_attr }}" style="max-width: 100%; height: auto;"' %}
+                    {% endif %}
+                     {% set loadingAttr = module.person_image.loading != 'disabled' ? 'loading="{{ module.person_image.loading|escape_attr }}"' : '' %}
+                    <img src="{{ module.person_image.src|escape_url }}" alt="{{ module.person_image.alt|escape_attr }}" {{ loadingAttr }} {{ sizeAttrs }}>
+                  {% endif %}
+                </div>  
+             </div>
+             <div class="team-dtls-rgt">
+                <div class="team-dtls-stars">
+                  {% if module.stars_image.src %}
+                    {% set sizeAttrs = 'width="{{ module.stars_image.width|escape_attr }}" height="{{ module.stars_image.height|escape_attr }}"' %}
+                    {% if module.stars_image.size_type == 'auto' %}
+                      {% set sizeAttrs = 'width="{{ module.stars_image.width|escape_attr }}" height="{{ module.stars_image.height|escape_attr }}" style="max-width: 100%; height: auto;"' %}
+                    {% elif module.stars_image.size_type == 'auto_custom_max' %}
+                      {% set sizeAttrs = 'width="{{ module.stars_image.max_width|escape_attr }}" height="{{ module.stars_image.max_height|escape_attr }}" style="max-width: 100%; height: auto;"' %}
+                    {% endif %}
+                     {% set loadingAttr = module.stars_image.loading != 'disabled' ? 'loading="{{ module.stars_image.loading|escape_attr }}"' : '' %}
+                    <img src="{{ module.stars_image.src|escape_url }}" alt="{{ module.stars_image.alt|escape_attr }}" {{ loadingAttr }} {{ sizeAttrs }}>
+                  {% endif %}
+                </div>
+                {% if module.pname %}
+                  <div class="team-dtls-name">
+                     <h4>{{ module.pname }}</h4>
+                  </div> 
+                {% endif %}
+               {% if module.job_title %}
+                  <div class="team-dtls-jtle">
+                     <p>{{ module.job_title }}</p>
+                  </div> 
+                {% endif %}
+             </div>
+           </div>
+            {% if module.content %}
+              <div class="txt-1img-cnt">
+                {{ module.content }}
+              </div> 
+            {% endif %}  
+          </div> 
+       </div> 
+       <div class="txt-1img-rgt"> 
+          <div class="txt-1img-image">
+            {% if module.image.src %}
+              {% set sizeAttrs = 'width="{{ module.image.width }}" height="{{ module.image.height }}"' %}
+              {% if module.image.size_type == 'auto' %}
+                {% set sizeAttrs = 'width="{{ module.image.width }}" height="{{ module.image.height }}" style="max-width: 100%; height: auto;"' %}
+              {% elif module.image.size_type == 'auto_custom_max' %}
+                {% set sizeAttrs = 'width="{{ module.image.max_width }}" height="{{ module.image.max_height }}" style="max-width: 100%; height: auto;"' %}
+              {% endif %}
+               {% set loadingAttr = module.image.loading != 'disabled' ? 'loading="{{ module.image.loading }}"' : '' %}
+              <img src="{{ module.image.src }}" alt="{{ module.image.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+            {% endif %}
+          </div>  
+        </div>
+      </div>  
+    </div> 
+	</div>
+</div>
+
+ 
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+ 

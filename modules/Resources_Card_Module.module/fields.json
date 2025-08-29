@@ -1,0 +1,155 @@
+[ {
+  "id" : "6ed5e2f3-f8a1-0be8-3b28-4a52dc59c9d6",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Looking for Kitchen Remodel Resources?"
+}, {
+  "id" : "5db37f8e-f3d7-5e76-2de1-30b014a986b4",
+  "name" : "item",
+  "label" : "Item",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : "6b38a83a-2870-9800-0f70-be9af8443a4c",
+    "default" : 3
+  },
+  "children" : [ {
+    "id" : "b9e9d9dd-ce56-15b3-096b-3f3dff1aafcf",
+    "name" : "image",
+    "label" : "Image",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/What_We_Do/Image_2.png",
+      "alt" : "Image_2",
+      "loading" : "lazy",
+      "width" : 470,
+      "height" : 398,
+      "max_width" : 470,
+      "max_height" : 398
+    }
+  }, {
+    "id" : "6b38a83a-2870-9800-0f70-be9af8443a4c",
+    "name" : "title",
+    "label" : "Title",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "How Much Does it cost to remodel a Kitchen?"
+  }, {
+    "id" : "67e758cc-37a8-578f-33ef-92d25f4fe9e8",
+    "name" : "content",
+    "label" : "Content",
+    "required" : false,
+    "locked" : false,
+    "type" : "richtext",
+    "display_width" : null,
+    "default" : "<p>Lorem ipsum dolor sit amet consectetur. Viverra lorem purus hendrerit proin sem. Sit quam lectus id massa auctor accumsan. Libero scelerisque hac egestas placerat id aliquam ullamcorper. At aenean amet diam ac. Ullamcorper turpis in risus morbi amet a tincidunt. Faucibus tristique mauris feugiat tellus velit sit.</p>"
+  }, {
+    "id" : "5ac8d4b2-b683-1459-db9e-fb44756ac5de",
+    "name" : "link",
+    "label" : "Link",
+    "required" : false,
+    "locked" : false,
+    "supported_types" : [ "EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG", "CALL_TO_ACTION", "PHONE_NUMBER", "WHATSAPP_NUMBER", "PAYMENT" ],
+    "show_advanced_rel_options" : false,
+    "type" : "link",
+    "display_width" : null,
+    "default" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/What_We_Do/Image_2.png",
+      "alt" : "Image_2",
+      "loading" : "lazy",
+      "width" : 470,
+      "height" : 398,
+      "max_width" : 470,
+      "max_height" : 398
+    },
+    "title" : "How Much Does it cost to remodel a Kitchen?",
+    "content" : "<p>Lorem ipsum dolor sit amet consectetur. Viverra lorem purus hendrerit proin sem. Sit quam lectus id massa auctor accumsan. Libero scelerisque hac egestas placerat id aliquam ullamcorper. At aenean amet diam ac. Ullamcorper turpis in risus morbi amet a tincidunt. Faucibus tristique mauris feugiat tellus velit sit.</p>",
+    "link_field" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/What_We_Do/Image_2.png",
+      "alt" : "Image_2",
+      "loading" : "lazy",
+      "width" : 470,
+      "height" : 398,
+      "max_width" : 470,
+      "max_height" : 398
+    },
+    "title" : "How Much Does it cost to remodel a Kitchen?",
+    "content" : "<p>Lorem ipsum dolor sit amet consectetur. Viverra lorem purus hendrerit proin sem. Sit quam lectus id massa auctor accumsan. Libero scelerisque hac egestas placerat id aliquam ullamcorper. At aenean amet diam ac. Ullamcorper turpis in risus morbi amet a tincidunt. Faucibus tristique mauris feugiat tellus velit sit.</p>",
+    "link_field" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/What_We_Do/Image_2.png",
+      "alt" : "Image_2",
+      "loading" : "lazy",
+      "width" : 470,
+      "height" : 398,
+      "max_width" : 470,
+      "max_height" : 398
+    },
+    "title" : "How Much Does it cost to remodel a Kitchen?",
+    "content" : "<p>Lorem ipsum dolor sit amet consectetur. Viverra lorem purus hendrerit proin sem. Sit quam lectus id massa auctor accumsan. Libero scelerisque hac egestas placerat id aliquam ullamcorper. At aenean amet diam ac. Ullamcorper turpis in risus morbi amet a tincidunt. Faucibus tristique mauris feugiat tellus velit sit.</p>",
+    "link_field" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  } ]
+} ]

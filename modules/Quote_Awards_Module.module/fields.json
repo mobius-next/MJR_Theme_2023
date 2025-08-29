@@ -1,0 +1,202 @@
+[ {
+  "id" : "5db37f8e-f3d7-5e76-2de1-30b014a986b4",
+  "name" : "block",
+  "label" : "Quote Block",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "52f1f1a0-0d4f-a659-deff-23511fa1adef",
+    "name" : "quote_icon",
+    "label" : "Quote Icon",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/quote.svg",
+      "alt" : "quote",
+      "loading" : "lazy",
+      "width" : 150,
+      "height" : 124,
+      "max_width" : 150,
+      "max_height" : 124
+    }
+  }, {
+    "id" : "3caa7472-0400-e006-2f8c-7f04c619bb57",
+    "name" : "person_image",
+    "label" : "Person Image",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/person.png",
+      "alt" : "person",
+      "loading" : "lazy",
+      "width" : 90,
+      "height" : 91,
+      "max_width" : 90,
+      "max_height" : 91
+    }
+  }, {
+    "id" : "5e61f48a-02b8-b06f-16c8-c18031d8528c",
+    "name" : "quote",
+    "label" : "Quote",
+    "required" : false,
+    "locked" : false,
+    "type" : "richtext",
+    "display_width" : null,
+    "default" : "<p>The quality of Michael’s work is so good. He has a great eye. He’s easy to work with. I’ve lived in the house through several remodeling projects with Michael and his guys are always so tidy, clean, and non-intrusive. I never worried about a thing.</p>"
+  }, {
+    "id" : "273ac82b-562f-90af-1718-5141bf2e59c9",
+    "name" : "pname",
+    "label" : "Name",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Beth Bell"
+  }, {
+    "id" : "91e6aa60-966a-5d46-c0d5-8d9f61a60877",
+    "name" : "quote_icon_2",
+    "label" : "Quote Icon 2",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/quote-2.svg",
+      "alt" : "quote-2",
+      "loading" : "lazy",
+      "width" : 150,
+      "height" : 124,
+      "max_width" : 150,
+      "max_height" : 124
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "quote_icon" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/quote.svg",
+      "alt" : "quote",
+      "loading" : "lazy",
+      "width" : 150,
+      "height" : 124,
+      "max_width" : 150,
+      "max_height" : 124
+    },
+    "person_image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/person.png",
+      "alt" : "person",
+      "loading" : "lazy",
+      "width" : 90,
+      "height" : 91,
+      "max_width" : 90,
+      "max_height" : 91
+    },
+    "quote" : "<p>The quality of Michael’s work is so good. He has a great eye. He’s easy to work with. I’ve lived in the house through several remodeling projects with Michael and his guys are always so tidy, clean, and non-intrusive. I never worried about a thing.</p>",
+    "pname" : "Beth Bell",
+    "quote_icon_2" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/quote-2.svg",
+      "alt" : "quote-2",
+      "loading" : "lazy",
+      "width" : 150,
+      "height" : 124,
+      "max_width" : 150,
+      "max_height" : 124
+    }
+  }
+}, {
+  "id" : "b2081f60-1af6-05ed-03c3-948c06f0f6c4",
+  "name" : "award_item",
+  "label" : "Award Item",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : "3fa84325-d2b7-3265-c83b-80cbc1fb066c",
+    "default" : 3
+  },
+  "children" : [ {
+    "id" : "3fa84325-d2b7-3265-c83b-80cbc1fb066c",
+    "name" : "image",
+    "label" : "Image",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/award-3.png",
+      "alt" : "award-3",
+      "loading" : "lazy",
+      "width" : 130,
+      "height" : 147,
+      "max_width" : 130,
+      "max_height" : 147
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/award-3.png",
+      "alt" : "award-3",
+      "loading" : "lazy",
+      "width" : 130,
+      "height" : 147,
+      "max_width" : 130,
+      "max_height" : 147
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/award-3.png",
+      "alt" : "award-3",
+      "loading" : "lazy",
+      "width" : 130,
+      "height" : 147,
+      "max_width" : 130,
+      "max_height" : 147
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/award-3.png",
+      "alt" : "award-3",
+      "loading" : "lazy",
+      "width" : 130,
+      "height" : 147,
+      "max_width" : 130,
+      "max_height" : 147
+    }
+  } ]
+} ]

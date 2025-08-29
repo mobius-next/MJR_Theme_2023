@@ -1,0 +1,44 @@
+.services_block-outer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.services_block-inner {
+    flex: 0 0 15.66%;
+    background: #28282A;
+    text-align: center;
+}
+.services_block-content {
+    padding: 20px;
+    color: #fff;
+}
+.services_block-content a {
+    text-decoration: underline;
+    display: block;
+    padding-bottom: 20px;
+}
+.services_block-content h3 {
+    font-family: Plus Jakarta Sans, sans-serif;
+    font-size: 20px;
+    color: #fff;
+    border-bottom: 3px solid #D4AF37;
+    display: inline-block;
+    width: auto;
+    margin: 20px 0px 30px 0px !important;
+    padding-bottom: 10px;
+}
+
+@media(max-width:767px){
+ .services_block-inner {
+    background: #28282a;
+    flex: 0 0 100%;
+    text-align: center;
+} 
+  .services_block-content h3 {
+    display: block;
+}
+  
+}
+
+

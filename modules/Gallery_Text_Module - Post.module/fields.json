@@ -1,0 +1,114 @@
+[ {
+  "id" : "5195d064-8329-de01-49a3-ad2a2271fb25",
+  "name" : "display_section",
+  "label" : "Display Section",
+  "required" : false,
+  "locked" : false,
+  "display" : "toggle",
+  "type" : "boolean",
+  "display_width" : null,
+  "default" : true
+}, {
+  "id" : "78ddacbf-392a-74e7-bb4f-7fb1456b623f",
+  "name" : "gallery_item",
+  "label" : "Gallery Item",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : 4,
+    "sorting_label_field" : "29a8c547-0cdb-1cf7-1f6e-8d4d01af79f0",
+    "default" : 4
+  },
+  "children" : [ {
+    "id" : "29a8c547-0cdb-1cf7-1f6e-8d4d01af79f0",
+    "name" : "image",
+    "label" : "Image",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Blog/Gallery-1.jpg",
+      "alt" : "Gallery-1",
+      "loading" : "lazy",
+      "width" : 2000,
+      "height" : 1333,
+      "max_width" : 2000,
+      "max_height" : 1333
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Blog/Gallery-1.jpg",
+      "alt" : "Gallery-1",
+      "loading" : "lazy",
+      "width" : 2000,
+      "height" : 1333,
+      "max_width" : 2000,
+      "max_height" : 1333
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Blog/Gallery-1.jpg",
+      "alt" : "Gallery-1",
+      "loading" : "lazy",
+      "width" : 2000,
+      "height" : 1333,
+      "max_width" : 2000,
+      "max_height" : 1333
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Blog/Gallery-1.jpg",
+      "alt" : "Gallery-1",
+      "loading" : "lazy",
+      "width" : 2000,
+      "height" : 1333,
+      "max_width" : 2000,
+      "max_height" : 1333
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Blog/Gallery-1.jpg",
+      "alt" : "Gallery-1",
+      "loading" : "lazy",
+      "width" : 2000,
+      "height" : 1333,
+      "max_width" : 2000,
+      "max_height" : 1333
+    }
+  } ]
+}, {
+  "id" : "c3fd75e9-12d1-080f-7822-f93b789d60bd",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Return on investment (ROI)"
+}, {
+  "id" : "5ca85f96-fa74-b8fe-543c-aca74ea87de1",
+  "name" : "content",
+  "label" : "Content",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<p>Ah yes, the phrase that makes spending thousands of dollars on your home just a bit easier. There is no question that the pleasure you, your family, friends, and guests will get from your newly remodel home can more than justify the expense. But, there is peace of mind knowing the checks you write for your home renovation can pay dividends down the road.</p>\n<p>In the Atlanta metro/North Georgia area a typical kitchen remodel will yield a 50-74% return on investment, while a bathroom renovation on average returns 51-65% in additional value.</p>"
+} ]

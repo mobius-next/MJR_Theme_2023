@@ -1,0 +1,232 @@
+[ {
+  "id" : "78ddacbf-392a-74e7-bb4f-7fb1456b623f",
+  "name" : "item",
+  "label" : "List Item",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : "f485df89-d534-2490-1f50-01fe8a084f9d",
+    "default" : 6
+  },
+  "children" : [ {
+    "id" : "29a8c547-0cdb-1cf7-1f6e-8d4d01af79f0",
+    "name" : "image",
+    "label" : "BG Image",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Project/project-2.png",
+      "alt" : "project-2",
+      "loading" : "lazy",
+      "width" : 700,
+      "height" : 700,
+      "max_width" : 700,
+      "max_height" : 700
+    }
+  }, {
+    "id" : "f485df89-d534-2490-1f50-01fe8a084f9d",
+    "name" : "text",
+    "label" : "Text",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Chestatee Master Bathroom/Suite  Remodel Dawsonville, GA"
+  }, {
+    "id" : "40fccb14-c9db-729b-961d-94c0fc0eaed5",
+    "name" : "link",
+    "label" : "Link",
+    "required" : false,
+    "locked" : false,
+    "supported_types" : [ "EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG", "CALL_TO_ACTION", "PHONE_NUMBER", "WHATSAPP_NUMBER", "PAYMENT" ],
+    "show_advanced_rel_options" : false,
+    "type" : "link",
+    "display_width" : null,
+    "default" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Project/project-2.png",
+      "alt" : "project-2",
+      "loading" : "lazy",
+      "width" : 700,
+      "height" : 700,
+      "max_width" : 700,
+      "max_height" : 700
+    },
+    "text" : "Chestatee Master Bathroom/Suite  Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Project/project-2.png",
+      "alt" : "project-2",
+      "loading" : "lazy",
+      "width" : 700,
+      "height" : 700,
+      "max_width" : 700,
+      "max_height" : 700
+    },
+    "text" : "Chestatee Master Bathroom/Suite  Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Project/project-2.png",
+      "alt" : "project-2",
+      "loading" : "lazy",
+      "width" : 700,
+      "height" : 700,
+      "max_width" : 700,
+      "max_height" : 700
+    },
+    "text" : "Chestatee Master Bathroom/Suite  Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Project/project-2.png",
+      "alt" : "project-2",
+      "loading" : "lazy",
+      "width" : 700,
+      "height" : 700,
+      "max_width" : 700,
+      "max_height" : 700
+    },
+    "text" : "Chestatee Master Bathroom/Suite  Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Project/project-2.png",
+      "alt" : "project-2",
+      "loading" : "lazy",
+      "width" : 700,
+      "height" : 700,
+      "max_width" : 700,
+      "max_height" : 700
+    },
+    "text" : "Chestatee Master Bathroom/Suite  Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Project/project-2.png",
+      "alt" : "project-2",
+      "loading" : "lazy",
+      "width" : 700,
+      "height" : 700,
+      "max_width" : 700,
+      "max_height" : 700
+    },
+    "text" : "Chestatee Master Bathroom/Suite  Remodel Dawsonville, GA",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  } ]
+}, {
+  "id" : "fe42efdc-3705-8704-20ab-8c3c27e71095",
+  "name" : "button",
+  "label" : "Button",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "d70b6c37-bf82-916f-4f75-02b0ac10f154",
+    "name" : "text",
+    "label" : "Text",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "View More"
+  }, {
+    "id" : "9861ff5f-af5c-9cd4-d17f-1b55136bea9f",
+    "name" : "class",
+    "label" : "Class",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "btn-purple"
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "text" : "View More",
+    "class" : "btn-purple"
+  }
+} ]

@@ -1,0 +1,84 @@
+[ {
+  "id" : "c3fd75e9-12d1-080f-7822-f93b789d60bd",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Are you frustrated because your house feels outdated or lacking functionality ?"
+}, {
+  "id" : "5ca85f96-fa74-b8fe-543c-aca74ea87de1",
+  "name" : "content",
+  "label" : "Content",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<p>Maybe you have been searching for a new house but can’t find anything you truly love? Are you ready to sell your house but need to give it a makeover first? Whatever the reason, there are many options for updating and modifying your whole home to make it fit your lifestyle and personal vision.</p>\n<p>The idea of a whole-home renovation can feel overwhelming. There are many decisions to make and aspects to consider. Despite all of the options available, the important thing to remember is that home remodeling is an investment. Any home improvements&nbsp; you make, with the right remodeling contractors, can not only elevate the functionality and enjoyment of your home but it also increase its value. Planning a home remodeling? You can count on us for stress free home renovation services.</p>"
+}, {
+  "id" : "169269fe-e5c7-573d-226c-7a96200b9212",
+  "name" : "button",
+  "label" : "Button",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "f485df89-d534-2490-1f50-01fe8a084f9d",
+    "name" : "text",
+    "label" : "Text",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Let’s talk!"
+  }, {
+    "id" : "04b764d1-4297-5468-2ff8-07fa888a0970",
+    "name" : "class",
+    "label" : "Class",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "btn-purple"
+  }, {
+    "id" : "40fccb14-c9db-729b-961d-94c0fc0eaed5",
+    "name" : "link",
+    "label" : "Link",
+    "required" : false,
+    "locked" : false,
+    "supported_types" : [ "EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG", "CALL_TO_ACTION", "PHONE_NUMBER", "WHATSAPP_NUMBER", "PAYMENT" ],
+    "show_advanced_rel_options" : false,
+    "type" : "link",
+    "display_width" : null,
+    "default" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "text" : "Let’s talk!",
+    "class" : "btn-purple",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }
+} ]

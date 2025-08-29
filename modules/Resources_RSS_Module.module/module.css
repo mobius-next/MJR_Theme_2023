@@ -1,0 +1,396 @@
+.resc-card-wrap { 
+    display: inline-block; 
+    position: relative;
+    width: 100%;
+}
+  .resc-card-otr .slick-track {
+    display: flex;
+}
+
+  .resc-card-otr .slick-track .slick-slide>div {
+    height: 100%;
+}
+.resc-card-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+         
+.resc-card-header {
+    padding-bottom: 25px;
+    text-align: center;
+}
+
+.resc-card-item { 
+    position: relative; 
+    box-shadow: 2px 2px 20px 0 rgba(0,0,0,.1);
+}
+
+.resc-card-otr .slick-slide {
+    margin: 15px;
+      height: auto;
+}
+.resc-card-item {
+       height: 100%;
+}
+
+.card-img {
+    background-position: 50%;
+    background-size: cover;
+    margin-bottom: 10px;
+    min-height: 250px;
+    position: relative;
+}
+
+.card-img img {
+    display: none !important;
+}
+  
+.card-quote p {
+    color: #858585;
+    font-size: 18px;
+}
+ 
+.card-name p {
+    color: #113628;
+    font-weight: 700;
+}
+
+.card-content {
+    padding: 20px;
+    min-height: 370px;
+}
+
+.card-title h4 ,
+.card-title h4 a {
+    color: #113628;
+    font-family: Plus Jakarta Sans,sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+}
+
+.card-link a {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+}
+
+.card-desc h1 ,
+.card-desc h2 ,
+.card-desc h3 ,
+.card-desc h4 ,
+.card-desc h5 ,
+.card-desc h6 ,
+.card-desc span ,
+.card-desc p {
+    color: #858585;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+    font-family: Plus Jakarta Sans,sans-serif;
+}
+
+.card-read a {
+    font-size: 20px;
+    font-weight: 500;
+    text-decoration-line: underline;
+    transition: all .5s ease;
+    color: #582753;
+}
+
+.card-tag a, .card-tag a:hover {
+    color: #d4af37;
+    font-family: Oranienbaum;
+    margin: 0!important;
+}
+
+.card-title {
+    padding-top: 14px;
+}
+
+
+/* Slick-theme */
+
+/* Slider */
+.slick-loading .slick-list {
+  background: #fff url('//design-assets.hubspot.com/hubfs/Slick%20Slider/ajax-loader.gif') center center no-repeat;
+}
+/* Icons */
+@font-face {
+  font-family: 'slick';
+  font-weight: normal;
+  font-style: normal;
+  src: url('//design-assets.hubspot.com/hubfs/Slick%20Slider/slick.eot');
+  src: url('//design-assets.hubspot.com/hubfs/Slick%20Slider/slick.eot') format('embedded-opentype'), url('//design-assets.hubspot.com/hubfs/Slick%20Slider/slick.woff') format('woff'), url('//design-assets.hubspot.com/hubfs/Slick%20Slider/slick.ttf') format('truetype'), url('//design-assets.hubspot.com/hubfs/Slick%20Slider/slick.svg') format('svg');
+}
+/* Arrows */
+.resc-card-wrap .slick-prev,
+.resc-card-wrap .slick-next {
+    background-color: transparent;
+    background-position: 50%;
+    background-size: 24px;
+    background-repeat: no-repeat;
+    border: 1px solid #455D58;
+    top: 50%;
+    color: transparent;
+    cursor: pointer;
+    display: block;
+    font-size: 0;
+    height: 50px;
+    line-height: 0;
+    outline: none;
+    padding: 0;
+    position: absolute;
+    -webkit-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+    width: 50px;
+    z-index: 999;
+}
+  
+.resc-card-wrap .slick-prev:hover,
+.resc-card-wrap .slick-prev:focus,
+.resc-card-wrap .slick-next:hover,
+.resc-card-wrap .slick-next:focus {
+  color: transparent;
+  outline: none;
+  background-color: transparent; 
+}
+.resc-card-wrap .slick-prev:hover:before,
+.resc-card-wrap .slick-prev:focus:before,
+.resc-card-wrap .slick-next:hover:before,
+.resc-card-wrap .slick-next:focus:before {
+  opacity: 1;
+}
+.resc-card-wrap .slick-prev.slick-disabled:before,
+.resc-card-wrap .slick-next.slick-disabled:before {
+  opacity: .25;
+}
+.resc-card-wrap .slick-prev:before,
+.resc-card-wrap .slick-next:before {
+/*   font-family: 'slick';
+  font-size: 20px;
+  line-height: 1;
+  opacity: .75;
+  color:  #000;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale; */
+}
+.resc-card-wrap .slick-prev {
+    left: -70px;  
+    background-image: url(https://info.michaeljamesremodeling.com/hubfs/MJR_2023/Images/General/Left-Green.svg) !important;
+}
+.resc-card-wrap [dir='rtl'] .slick-prev {
+  left: -70px; 
+}
+.resc-card-wrap .slick-prev:before {
+/*   content: '←'; */
+}
+.resc-card-wrap [dir='rtl'] .slick-prev:before {
+/*   content: '→'; */
+}
+  
+.resc-card-wrap .slick-next {
+  right: -70px; 
+  background-image: url(https://info.michaeljamesremodeling.com/hubfs/MJR_2023/Images/General/Right-green.svg) !important;
+}
+.resc-card-wrap [dir='rtl'] .slick-next {
+  right: -70px; 
+}
+.resc-card-wrap .slick-next:before {
+/*   content: '→'; */
+}
+.resc-card-wrap [dir='rtl'] .slick-next:before {
+/*   content: '←'; */
+}
+ 
+
+/* Dots */
+.resc-card-wrap .slick-dotted.slick-slider {
+  margin-bottom: 30px;
+}
+.resc-card-wrap .slick-dots {
+    bottom: 10px;
+    display: block;
+    left: 0px;
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    position: relative;
+    text-align: center;
+    width: 100%;
+    z-index: 9999;
+}
+.resc-card-wrap .slick-dots li {
+  position: relative;
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  margin: 0 3px;
+  padding: 0;
+  cursor: pointer;
+}
+.resc-card-wrap .slick-dots li button {
+  font-size: 0;
+  line-height: 0;
+  display: block;
+  width: 15px;
+  border-radius: 50%;
+  height: 15px;
+  padding: 0px;
+  cursor: pointer;
+  color: transparent;
+  border: 1px solid #455D58;
+  outline: none;
+  background: #455D58;
+}
+.resc-card-wrap .slick-dots li button:hover,
+.resc-card-wrap .slick-dots li button:focus {
+  outline: none;
+}
+.resc-card-wrap .slick-dots li button:hover:before,
+.resc-card-wrap .slick-dots li button:focus:before {
+  opacity: 1;
+}
+
+.resc-card-wrap .slick-dots li button:before {
+  font-family: 'slick';
+  font-size: 0px;
+  line-height: 27px;
+  position: absolute;
+  top: 0;
+  left: 3px;
+  width: 0px;
+  height: 0px;
+  content: '•';
+  text-align: center;
+  opacity: 1;
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.resc-card-wrap .slick-dots li.slick-active button {
+  border: 1px solid #455D58;
+  background: transparent;
+}
+
+.resc-card-wrap .slick-dots li.slick-active button:before {
+  opacity: 1;
+  color: #fff;
+}
+ 
+
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+   
+  .resc-card-wrap .slick-prev, .resc-card-wrap .slick-next { 
+    top: 105%;
+  }  
+  
+  .resc-card-main {
+      padding-bottom: 60px;
+  }
+  
+  .resc-card-wrap .slick-next {
+      right: 40%;
+  }
+  
+  .resc-card-wrap .slick-prev {
+      left: 40%;
+  }
+   
+  .card-content {
+      min-height: 430px; 
+  }
+
+  
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+     
+  .resc-card-header h2 {
+      font-size: 32px;
+      line-height: 40px;
+  }
+  
+  .resc-card-wrap .page-center {
+      padding: 0px !important;
+  }
+  
+  .resc-card-header {
+      margin: 0 auto;
+      max-width: 280px;
+      padding-bottom: 15px;
+  }
+  
+  .resc-card-wrap .slick-next {
+      right: 30%;
+  }
+  
+  .resc-card-wrap .slick-prev {
+      left: 30%;
+  }
+  
+  .card-quote p {
+      font-size: 14px;
+      line-height: 27px;
+  }
+
+  .card-name { 
+      text-align: center;
+  }
+
+  .resc-card-item { 
+      padding: 0px 10px 20px;
+  }
+ 
+  .card-title h4 {
+      font-size: 18.532px;
+      font-weight: 700;
+      line-height: 25.66px;
+  }
+
+  .card-desc p {
+      color: #858585;
+      font-size: 12.83px;
+      line-height: 19.245px;
+  }
+  
+  .card-content {
+      padding: 20px 15px 0px; 
+      min-height: 380px;
+  }
+  
+  .card-read a { 
+      font-size: 16px; 
+  }
+  
+  
+  
+  
+}
+
+@media (max-width: 479px) {
+
+  .resc-card-wrap .slick-next {
+      right: 35%;
+  }
+  
+  .resc-card-wrap .slick-prev {
+      left: 35%;
+  }
+  
+  
+}
+
+

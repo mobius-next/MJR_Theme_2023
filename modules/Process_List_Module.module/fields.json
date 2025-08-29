@@ -1,0 +1,123 @@
+[ {
+  "id" : "e376dae9-479e-2599-8df1-ef41aa656119",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "The Michael James Way"
+}, {
+  "id" : "78ddacbf-392a-74e7-bb4f-7fb1456b623f",
+  "name" : "item",
+  "label" : "Item",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : "89882732-c92e-8694-fc22-9ef1f5706498",
+    "default" : 4
+  },
+  "children" : [ {
+    "id" : "29a8c547-0cdb-1cf7-1f6e-8d4d01af79f0",
+    "name" : "image",
+    "label" : "Icon Image",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/Icon-1.svg",
+      "alt" : "Icon-1",
+      "loading" : "lazy",
+      "width" : 70,
+      "height" : 70,
+      "max_width" : 70,
+      "max_height" : 70
+    }
+  }, {
+    "id" : "89882732-c92e-8694-fc22-9ef1f5706498",
+    "name" : "sub_title",
+    "label" : "Sub Title",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Step 1"
+  }, {
+    "id" : "26045cdb-68cc-7fbd-fbdd-17da7add7a59",
+    "name" : "title",
+    "label" : "Title",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "DISCOVERY"
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/Icon-1.svg",
+      "alt" : "Icon-1",
+      "loading" : "lazy",
+      "width" : 70,
+      "height" : 70,
+      "max_width" : 70,
+      "max_height" : 70
+    },
+    "title" : "DISCOVERY",
+    "sub_title" : "Step 1"
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/Icon-1.svg",
+      "alt" : "Icon-1",
+      "loading" : "lazy",
+      "width" : 70,
+      "height" : 70,
+      "max_width" : 70,
+      "max_height" : 70
+    },
+    "title" : "DISCOVERY",
+    "sub_title" : "Step 1"
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/Icon-1.svg",
+      "alt" : "Icon-1",
+      "loading" : "lazy",
+      "width" : 70,
+      "height" : 70,
+      "max_width" : 70,
+      "max_height" : 70
+    },
+    "title" : "DISCOVERY",
+    "sub_title" : "Step 1"
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/Icon-1.svg",
+      "alt" : "Icon-1",
+      "loading" : "lazy",
+      "width" : 70,
+      "height" : 70,
+      "max_width" : 70,
+      "max_height" : 70
+    },
+    "sub_title" : "Step 1",
+    "title" : "DISCOVERY"
+  } ]
+} ]

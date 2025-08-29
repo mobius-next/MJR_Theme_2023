@@ -1,0 +1,373 @@
+.glry-wrap {
+    position: relative; 
+    display: inline-block;
+    width: 100%; 
+}
+ button.mfp-close {
+    width: auto;
+    cursor: pointer !important;
+}
+.glry-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+ 
+.glry-main {
+    text-align: center;  
+}
+   
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around; 
+}
+
+.iglry-gimg {
+    min-height: 300px;
+    background-size: 150%;
+    background-position: center;
+    margin: 15px 7px;
+    transition: transform 0.3s;
+}
+
+.iglry-left {
+    width: 50%;
+}
+
+.iglry-rgt {
+    width: 50%;
+}
+
+.tile {
+    margin: 0px;
+    overflow: hidden; 
+}
+
+.tile img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s;
+}
+
+.tile:hover img {
+    transform: scale(1.1);
+}
+   
+
+.iglry-limg1 {
+    min-height: 500px;
+    margin-top: 0px;
+}
+
+
+.iglry-gimg img {
+    height: 100%!important;
+    left: 0;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+
+.iglry-rgt-btm ,
+.iglry-left-btm {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.iglry-rbtm-col ,
+.iglry-lbtm-col {
+    width: 50%;
+}
+
+.iglry-rgt-btm .iglry-gimg ,
+.iglry-left-btm .iglry-gimg {
+    min-height: 240px; 
+    margin: 0px 7px 15px; 
+}
+
+.iglry-rimg1 {
+    min-height: 500px;
+    margin-top: 0px;
+}
+ 
+.iglry-gimg {
+    overflow: hidden;
+    position: relative;
+}
+
+
+
+
+
+body .mfp-bg { 
+    background: #000 !important;
+    opacity: 0.95 !important;
+    z-index: 999999 !important;
+}
+
+body .mfp-wrap { 
+    z-index: 99999999 !important;
+}
+
+body .mfp-arrow-left:before { 
+    border-right: 27px solid #ffffff !important;
+}
+
+body .mfp-arrow-right:before {
+    border-left: 27px solid #ffffff !important;
+}
+
+body .mfp-arrow:before { 
+    opacity: 1 !important;
+}
+
+body .mfp-arrow { 
+    opacity: 1 !important;
+}
+
+body .mfp-close {  
+    opacity: 1 !important; 
+}
+
+
+
+
+
+/* Slick-theme */
+
+/* Slider */
+.glry-wrap .slick-loading .slick-list {
+  background: #fff url('//design-assets.hubspot.com/hubfs/Slick%20Slider/ajax-loader.gif') center center no-repeat;
+}
+/* Icons */
+@font-face {
+  font-family: 'slick';
+  font-weight: normal;
+  font-style: normal;
+  src: url('//design-assets.hubspot.com/hubfs/Slick%20Slider/slick.eot');
+  src: url('//design-assets.hubspot.com/hubfs/Slick%20Slider/slick.eot') format('embedded-opentype'), url('//design-assets.hubspot.com/hubfs/Slick%20Slider/slick.woff') format('woff'), url('//design-assets.hubspot.com/hubfs/Slick%20Slider/slick.ttf') format('truetype'), url('//design-assets.hubspot.com/hubfs/Slick%20Slider/slick.svg') format('svg');
+}
+/* Arrows */
+.glry-wrap .slick-prev,
+.glry-wrap .slick-next {
+    background-color: transparent;
+    background-position: 50%;
+    background-size: 24px;
+    background-repeat: no-repeat;
+    border: 1px solid #A26028;
+    top: 50%;
+    color: transparent;
+    cursor: pointer;
+    display: block;
+    font-size: 0;
+    height: 50px;
+    line-height: 0;
+    outline: none;
+    padding: 0;
+    position: absolute;
+    -webkit-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+    width: 50px;
+    z-index: 999;
+}
+  
+.glry-wrap .slick-prev:hover,
+.glry-wrap .slick-prev:focus,
+.glry-wrap .slick-next:hover,
+.glry-wrap .slick-next:focus {
+  color: transparent;
+  outline: none;
+  background-color: transparent; 
+}
+.glry-wrap .slick-prev:hover:before,
+.glry-wrap .slick-prev:focus:before,
+.glry-wrap .slick-next:hover:before,
+.glry-wrap .slick-next:focus:before {
+  opacity: 1;
+}
+.glry-wrap .slick-prev.slick-disabled:before,
+.glry-wrap .slick-next.slick-disabled:before {
+  opacity: .25;
+}
+.glry-wrap .slick-prev:before,
+.glry-wrap .slick-next:before {
+/*   font-family: 'slick';
+  font-size: 20px;
+  line-height: 1;
+  opacity: .75;
+  color:  #000;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale; */
+}
+.glry-wrap .slick-prev {
+    left: -70px;  
+    background-image: url(https://info.michaeljamesremodeling.com/hubfs/MJR_2023/Images/General/Left-arrow.svg) !important;
+}
+.glry-wrap [dir='rtl'] .slick-prev {
+  left: -70px; 
+}
+.glry-wrap .slick-prev:before {
+/*   content: '←'; */
+}
+.glry-wrap [dir='rtl'] .slick-prev:before {
+/*   content: '→'; */
+}
+  
+.glry-wrap .slick-next {
+  right: -70px; 
+  background-image: url(https://info.michaeljamesremodeling.com/hubfs/MJR_2023/Images/General/Right-arrow.svg) !important;
+}
+.glry-wrap [dir='rtl'] .slick-next {
+  right: -70px; 
+}
+.glry-wrap .slick-next:before {
+/*   content: '→'; */
+}
+.glry-wrap [dir='rtl'] .slick-next:before {
+/*   content: '←'; */
+}
+
+/* Dots */
+.glry-wrap .slick-dotted.slick-slider {
+  margin-bottom: 30px;
+}
+.glry-wrap .slick-dots {
+    bottom: -20px;
+    display: block;
+    left: 0px;
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    position: relative;
+    text-align: center;
+    width: 100%;
+    z-index: 9999;
+}
+.glry-wrap .slick-dots li {
+  position: relative;
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  margin: 0 8px;
+  padding: 0;
+  cursor: pointer;
+}
+.glry-wrap .slick-dots li button {
+  font-size: 0;
+  line-height: 0;
+  display: block;
+  width: 15px;
+  border-radius: 50%;
+  height: 15px;
+  padding: 0px;
+  cursor: pointer;
+  color: transparent; 
+  outline: none; 
+  border: 1px solid #A26028;
+  background: transparent;
+}
+.glry-wrap .slick-dots li button:hover,
+.glry-wrap .slick-dots li button:focus {
+  outline: none;
+}
+.glry-wrap .slick-dots li button:hover:before,
+.glry-wrap .slick-dots li button:focus:before {
+  opacity: 1;
+}
+.glry-wrap .slick-dots li button:before {
+  font-family: 'slick';
+  font-size: 0px;
+  line-height: 27px;
+  position: absolute;
+  top: 0;
+  left: 3px;
+  width: 0px;
+  height: 0px;
+  content: '•';
+  text-align: center;
+  opacity: 1;
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.glry-wrap .slick-dots li.slick-active button {
+  border: 1px solid #A26028; 
+  background: #A26028; 
+}
+
+.glry-wrap .slick-dots li.slick-active button:before {
+  opacity: 1;
+  color: #fff;
+}
+ 
+
+
+
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+ 
+   
+  
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+   
+  .iglry-rgt {
+      width: 100%;
+  }
+
+  .iglry-left {
+      width: 100%;
+  }
+  
+  .iglry-limg1 {
+      min-height: 147px;
+  }
+  
+  .iglry-gimg {
+      margin: 10px 0 0px;
+      min-height: 283.268px;
+  }
+  
+  .iglry-rgt-btm .iglry-gimg ,
+  .iglry-left-btm .iglry-gimg {
+      margin: 0;
+      min-height: 136.129px;
+  }
+  
+  .iglry-rbtm-col ,
+  .iglry-lbtm-col {
+      width: 49%;
+  }
+  
+  .iglry-rimg1 {
+      min-height: 283.367px;
+  }
+    
+  .iglry-rgt-btm {
+      margin: 10px 0 0px;
+  }
+
+  .mfp-arrow { 
+    top: 90% !important;
+  }
+  
+  
+}
+
+@media (max-width: 479px) {
+
+ 
+  
+}

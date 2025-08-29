@@ -1,0 +1,88 @@
+<div class="{{name}} glry-wrap">
+  <div class="page-center">
+    <div class="glry-main">
+      <div class="glry-top">
+        <div class="glry-top-left">
+          {% if module.header %}
+            <div class="glry-hdr">
+               <h2>{{ module.header }}</h2>
+            </div> 
+          {% endif %}
+        </div>
+        <div class="glry-top-rgt">
+          {% if module.content %}
+            <div class="glry-desc">
+               {{ module.content }}
+            </div> 
+          {% endif %} 
+        </div>
+      </div> 
+      
+      <div class="iglry-otr"> 
+        <div class="gallery">  
+          <div class="iglry-col iglry-col-1">
+            {% for item in module.col_1.item %}
+              <div class="iglry-image">
+                <a href="{{ item.image.src }}" class="tile" >
+                 <div class="iglry-gimg" style="background-image: url({{ item.image.src }});">
+                 </div>
+               </a> 
+              </div>
+            {% endfor %}
+          </div>
+          <div class="iglry-col iglry-col-2">
+            {% for item in module.col_2.item %}
+              <div class="iglry-image">
+                <a href="{{ item.image.src }}" class="tile" >
+                 <div class="iglry-gimg" style="background-image: url({{ item.image.src }});">
+                 </div>
+               </a> 
+              </div>
+            {% endfor %}
+          </div>
+          <div class="iglry-col iglry-col-3">
+            {% for item in module.col_3.item %}
+              <div class="iglry-image">
+                <a href="{{ item.image.src }}" class="tile" >
+                 <div class="iglry-gimg" style="background-image: url({{ item.image.src }});">
+                 </div>
+               </a> 
+              </div>
+            {% endfor %}
+          </div> 
+        </div> 
+      </div>  
+        
+    </div> 
+	</div>
+</div>
+ 
+
+ 
+
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+ 
+
+{% require_js %}
+<script> 
+  
+$(document).ready(function() {
+    $('.tile').magnificPopup({
+        type: 'image',
+        gallery: {
+            enabled: true
+        }
+    });
+});
+
+</script>
+{% end_require_js %}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/magnific-popup.css"> 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js"></script>
+    

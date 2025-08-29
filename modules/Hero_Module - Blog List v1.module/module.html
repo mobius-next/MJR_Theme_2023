@@ -1,0 +1,72 @@
+<div class="{{name}} hero-wrap">
+  <div class="page-center">
+    <div class="hero-otr"> 
+      <div class="hero-left"> 
+        <div class="rss-main">
+          {% set rec_posts = blog_recent_posts( module.select_blog , 1) %}
+          {% for rec_post in rec_posts %}  
+            <div class="hero-featr-otr">  
+              <div class="hero-featr-inr">  
+                <div class="hero-title">
+                  <h1><a href="{{ rec_post.absolute_url }}">{{ rec_post.name|truncatehtml(80) }}</a></h1>
+                </div>
+                 <div class="hero-tgrd-otr"> 
+                    <div class="hero-tgrd-left"> 
+                      <div class="hero-date"> 
+                         <p>{{ rec_post.publish_date_local_time|datetimeformat('%B %e, %Y') }} | </p> 
+                      </div>  
+                    </div> 
+                    <div class="hero-tgrd-rgt"> 
+                      <div class="hero-tag"> 
+                        {% if rec_post.tag_list %}
+                          <span id="heroTopicData">  
+                            {% for tag in rec_post.tag_list %}
+                              {% if loop.index <= 3 && tag.name != "Featured"  %} 
+                              <a class="heroTopicLink" href="{{ blog_tag_url(group.id, tag.slug) }}">{{ tag.name }}</a>{% if not loop.last %}{% endif %}
+                              {% endif %}
+                            {% endfor %}
+                          </span>
+                        {% endif %}
+                     </div> 
+                  </div>
+               </div>   
+                 
+               <div class="heroBody">    
+                  {{ rec_post.post_list_content|safe|truncatehtml(190, '...' , false) }}   
+               </div> 
+               <div class="hero_read btn-yellow">             
+                  <a href="{{ rec_post.absolute_url }}">Read More</a>
+               </div> 
+            </div>
+          </div>  
+          {% endfor %}
+        </div> 
+         
+      </div> 
+      <div class="hero-rgt"> 
+        <div class="blog-share"> 
+              <p>SHARE | </p>
+              <div class="social-links">
+                <ul>   
+                   <li><a id="fb" href="http://www.facebook.com/sharer.php?u={{ content.absolute_url }}" data-social_type="share" data-location="inline" target="_blank"><i class="fa-brands fa-square-facebook"></i></a></li>
+                   <li><a id="twr" href="https://twitter.com/intent/tweet?url={{ content.absolute_url }}" data-social_type="share" data-location="inline" target="_blank"><i class="fa-brands fa-square-twitter"></i></a></li>
+                   <li><a id="lnkin" href="http://www.linkedin.com/shareArticle?mini=true&amp;url={{ content.absolute_url }}" data-social_type="share" data-location="inline" target="_blank"><i class="fa-brands fa-linkedin"></i></a></li>
+                </ul>
+              </div>  
+        </div> 
+      </div> 
+	</div>
+</div>
+
+ 
+{% require_css %}
+<style> 
+   
+  .{{name}}.hero-wrap {
+    {{ module.style.background_image.css }}
+  }
+  
+</style>
+{% end_require_css %}
+  
+  

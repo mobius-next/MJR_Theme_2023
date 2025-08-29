@@ -1,0 +1,253 @@
+[ {
+  "id" : "c3fd75e9-12d1-080f-7822-f93b789d60bd",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Inspiration Gallery"
+}, {
+  "id" : "5ca85f96-fa74-b8fe-543c-aca74ea87de1",
+  "name" : "content",
+  "label" : "Content",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<h4>AWARD-WINNING DESIGN + REMODEL FIRM</h4>"
+}, {
+  "id" : "78ddacbf-392a-74e7-bb4f-7fb1456b623f",
+  "name" : "gallery_item",
+  "label" : "Gallery Item",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "29a8c547-0cdb-1cf7-1f6e-8d4d01af79f0",
+    "name" : "image_1",
+    "label" : "Image 1",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+      "alt" : "Gallery-1",
+      "loading" : "lazy",
+      "width" : 2000,
+      "height" : 1333,
+      "max_width" : 2000,
+      "max_height" : 1333
+    }
+  }, {
+    "id" : "f17a4325-8f6f-726d-9154-3fc2ee70666e",
+    "name" : "image_2",
+    "label" : "Image 2",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Home/gallery_3.png",
+      "alt" : "gallery_3",
+      "loading" : "lazy",
+      "width" : 1248,
+      "height" : 640,
+      "max_width" : 1248,
+      "max_height" : 640
+    }
+  }, {
+    "id" : "403e136e-1ea6-5e2c-e54c-a575953cc4c6",
+    "name" : "image_3",
+    "label" : "Image 3",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Home/gallery_4.png",
+      "alt" : "gallery_4",
+      "loading" : "lazy",
+      "width" : 312,
+      "height" : 160,
+      "max_width" : 312,
+      "max_height" : 160
+    }
+  }, {
+    "id" : "cc30df44-984a-f151-a383-1a5d699f436e",
+    "name" : "image_4",
+    "label" : "Image 4",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-2.jpg",
+      "alt" : "Gallery-2",
+      "loading" : "lazy",
+      "width" : 960,
+      "height" : 540,
+      "max_width" : 960,
+      "max_height" : 540
+    }
+  }, {
+    "id" : "e5726e81-e4a7-753b-ffbd-ae625e33c62b",
+    "name" : "image_5",
+    "label" : "Image 5",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-3.png",
+      "alt" : "Gallery-3",
+      "loading" : "lazy",
+      "width" : 2000,
+      "height" : 1333,
+      "max_width" : 2000,
+      "max_height" : 1333
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "image_1" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-1.png",
+      "alt" : "Gallery-1",
+      "loading" : "lazy",
+      "width" : 2000,
+      "height" : 1333,
+      "max_width" : 2000,
+      "max_height" : 1333
+    },
+    "image_2" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Home/gallery_3.png",
+      "alt" : "gallery_3",
+      "loading" : "lazy",
+      "width" : 1248,
+      "height" : 640,
+      "max_width" : 1248,
+      "max_height" : 640
+    },
+    "image_3" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Home/gallery_4.png",
+      "alt" : "gallery_4",
+      "loading" : "lazy",
+      "width" : 312,
+      "height" : 160,
+      "max_width" : 312,
+      "max_height" : 160
+    },
+    "image_4" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-2.jpg",
+      "alt" : "Gallery-2",
+      "loading" : "lazy",
+      "width" : 960,
+      "height" : 540,
+      "max_width" : 960,
+      "max_height" : 540
+    },
+    "image_5" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Gallery/Gallery-3.png",
+      "alt" : "Gallery-3",
+      "loading" : "lazy",
+      "width" : 2000,
+      "height" : 1333,
+      "max_width" : 2000,
+      "max_height" : 1333
+    }
+  }
+}, {
+  "id" : "169269fe-e5c7-573d-226c-7a96200b9212",
+  "name" : "button",
+  "label" : "Button",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "f485df89-d534-2490-1f50-01fe8a084f9d",
+    "name" : "text",
+    "label" : "Text",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "View Project Gallery"
+  }, {
+    "id" : "04b764d1-4297-5468-2ff8-07fa888a0970",
+    "name" : "class",
+    "label" : "Class",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "btn-purple"
+  }, {
+    "id" : "40fccb14-c9db-729b-961d-94c0fc0eaed5",
+    "name" : "link",
+    "label" : "Link",
+    "required" : false,
+    "locked" : false,
+    "supported_types" : [ "EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG", "CALL_TO_ACTION", "PHONE_NUMBER", "WHATSAPP_NUMBER", "PAYMENT" ],
+    "show_advanced_rel_options" : false,
+    "type" : "link",
+    "display_width" : null,
+    "default" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "text" : "View Project Gallery",
+    "class" : "btn-purple",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }
+} ]

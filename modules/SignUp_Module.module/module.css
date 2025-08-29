@@ -1,0 +1,211 @@
+.sform-wrap {
+    position: relative; 
+    display: inline-block;
+    width: 100%; 
+}
+ 
+.sform-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+
+.sform-otr {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.sform-left {
+    width: 40%;
+    text-align: left;
+}
+
+.sform-rgt {
+    width: 60%;
+    position: relative;
+    border-radius: 10px;
+}
+
+.sform-inner {
+    padding: 15px 30px;
+}
+
+.sform-hdr {
+    padding: 15px 0px;
+    max-width: 460px;
+}
+ 
+.sform-hdr h4 { 
+    color: #FFFFFF;
+}
+
+.sform-hdr p {
+    color: #fff;
+    text-align: center;
+    font-size: 19.422px;
+    margin-bottom: 11px !important;
+}
+    
+.sform-hdr h4 {
+    font-family: Plus Jakarta Sans,sans-serif;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    margin-bottom: 10px !important;
+}
+
+.sform-hdr h2 {
+    color: #fff;
+    font-size: 42px;
+}
+
+.sform-main form {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.sform-main form .hs_email {
+    width: 70%;
+}
+
+.sform-main form .hs_submit {
+    width: 30%;
+}
+
+.sform-main form input[type=email],
+.sform-main form input[type=file],
+.sform-main form input[type=number],
+.sform-main form input[type=password],
+.sform-main form input[type=search],
+.sform-main form input[type=tel],
+.sform-main form input[type=text],
+.sform-main form select,
+.sform-main form textarea {
+    background-color: #EEE;
+    border: 2px solid #EEE;
+    border-radius: 3px;
+    color: #214a3a;
+}
+
+.sform-main h3 {
+    margin: 0px !important;
+}
+
+.sform-main input.hs-button.primary.large {
+    border-radius: 3px;
+    font-family: Plus Jakarta Sans,sans-serif;
+    font-size: 16px;
+    padding: 14px 30px;
+    margin-top: 3px;
+}
+
+.sform-main textarea {
+    height: 150px;
+    resize: none !important;
+}
+
+.sform-main .hs_error_rollup {
+    display: none !important;
+}
+
+
+
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+
+  .sform-inner {
+      padding: 10px ;
+  }
+  
+  .sform-hdr h2 {
+      color: #fff;
+      font-size: 34px;
+      letter-spacing: 1px;
+      line-height: 44px;
+  }
+  
+  .sform-left { 
+      width: 100%;
+  }
+  
+  .sform-hdr h4 { 
+      font-size: 20px;
+  }
+  .sform-otr {
+    justify-content: center;
+}
+   .sform-hdr {
+    text-align: center;
+    margin: 0 auto;
+}
+  
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+  
+  .sform-left {
+      text-align: left;
+      width: 100%;
+  }
+  
+  .sform-rgt {
+      border-radius: 10px;
+      position: relative;
+      width: 100%;
+  }
+
+  .sform-main input {
+      padding: 15px 20px !important;
+  }
+
+  .sform-hdr h2 {
+      color: #FFF;
+      font-size: 24px;
+      letter-spacing: 1.2px;
+  }
+
+  .sform-main .hs-form-field {
+      margin-bottom: 10px !important;
+  }
+
+  .sform-main .hs_submit.hs-submit {
+      text-align: center;
+  }
+  
+  .sform-hdr br {
+      display: none;
+  }
+  
+  .sform-hdr p {
+      color: #fff; 
+      margin-bottom: 5px !important;
+      font-size: 14px;
+      margin-top: -5px !important;
+  }
+  
+  .sform-hdr {
+      max-width: 100%;
+      padding: 0 10px 0px;
+      text-align: center;
+  }
+  
+  .sform-main input.hs-button.primary.large { 
+      padding: 18px 20px!important;
+  }
+  
+}
+
+@media (max-width: 479px) {
+
+  .sform-hdr h4 { 
+      font-size: 14px;
+  }
+   
+  
+}

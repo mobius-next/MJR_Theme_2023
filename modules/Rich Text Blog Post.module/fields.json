@@ -1,0 +1,9 @@
+[ {
+  "id" : "c975d9c7-5b60-14c7-461f-43806dbe0d6d",
+  "name" : "richtext_field",
+  "label" : "Rich text",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null
+} ]

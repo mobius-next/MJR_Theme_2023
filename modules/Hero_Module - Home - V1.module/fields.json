@@ -1,0 +1,210 @@
+[ {
+  "id" : "18e0e977-7087-ebed-0aba-2182723e5e27",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Expect More with Michael James Remodeling"
+}, {
+  "id" : "e5bbd926-1bb3-7f82-485e-97ff742e68b4",
+  "name" : "style",
+  "label" : "Style",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "b3f47da7-d16d-d42b-75bb-baf555ad2c83",
+    "name" : "background_image",
+    "label" : "Background Image",
+    "required" : false,
+    "locked" : false,
+    "type" : "backgroundimage",
+    "display_width" : null,
+    "default" : {
+      "background_position" : "MIDDLE_CENTER",
+      "background_size" : "cover",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Home/hero.png"
+    }
+  } ],
+  "tab" : "STYLE",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "background_image" : {
+      "background_position" : "MIDDLE_CENTER",
+      "background_size" : "cover",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Home/hero.png"
+    }
+  }
+}, {
+  "id" : "10cfd5dc-4ab4-51bb-189f-5fbf17792240",
+  "name" : "description",
+  "label" : "Description",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<p>Kitchen, bathroom, basement or entire home renovation, as your luxury remodeling specialists, Michael James Remodeling wants to give you the best remodeling contractor experience you can find in North Georgia.</p>"
+}, {
+  "id" : "75042394-b394-c8b7-c696-a3613faf1dae",
+  "name" : "image",
+  "label" : "Image",
+  "required" : false,
+  "locked" : false,
+  "responsive" : true,
+  "resizable" : true,
+  "show_loading" : true,
+  "type" : "image",
+  "display_width" : null,
+  "default" : {
+    "size_type" : "auto",
+    "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Home/hero-image-1.png",
+    "alt" : "hero-image-1",
+    "loading" : "eager",
+    "width" : 2000,
+    "height" : 1302,
+    "max_width" : 2000,
+    "max_height" : 1302
+  }
+}, {
+  "id" : "dba8e56e-da16-c77e-944a-947dfdc170fc",
+  "name" : "button",
+  "label" : "Button",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "913246de-7a20-715b-9099-6d8da22739c5",
+    "name" : "text",
+    "label" : "Text",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Start Now"
+  }, {
+    "id" : "d5cd2831-cd7b-0e64-41e3-ff0ca7f6f0f4",
+    "name" : "class",
+    "label" : "Class",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "btn-purple"
+  }, {
+    "id" : "5313987c-e00b-6d15-c7a8-39ab0f5d8e95",
+    "name" : "link",
+    "label" : "Link",
+    "required" : false,
+    "locked" : false,
+    "supported_types" : [ "EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG", "CALL_TO_ACTION", "PHONE_NUMBER", "WHATSAPP_NUMBER", "PAYMENT" ],
+    "show_advanced_rel_options" : false,
+    "type" : "link",
+    "display_width" : null,
+    "default" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "text" : "Start Now",
+    "class" : "btn-purple",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }
+}, {
+  "id" : "852bc6f6-4d89-10c8-1f14-b4cca6ce4552",
+  "name" : "call",
+  "label" : "Call",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "cb3dfe6e-7202-d7b8-0e8e-18ca1829a43f",
+    "name" : "image",
+    "label" : "Image",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/General/Call.png",
+      "alt" : "Call",
+      "loading" : "lazy",
+      "width" : 100,
+      "height" : 103,
+      "max_width" : 100,
+      "max_height" : 103
+    }
+  }, {
+    "id" : "0b011bbc-700e-6ae5-e2d1-338fd0f752da",
+    "name" : "link",
+    "label" : "Link",
+    "required" : false,
+    "locked" : false,
+    "supported_types" : [ "EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG", "CALL_TO_ACTION", "PHONE_NUMBER", "WHATSAPP_NUMBER", "PAYMENT" ],
+    "show_advanced_rel_options" : false,
+    "type" : "link",
+    "display_width" : null,
+    "default" : {
+      "url" : {
+        "content_id" : null,
+        "href" : "+17705992575",
+        "type" : "PHONE_NUMBER"
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/General/Call.png",
+      "alt" : "Call",
+      "loading" : "lazy",
+      "width" : 100,
+      "height" : 103,
+      "max_width" : 100,
+      "max_height" : 103
+    },
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "href" : "+17705992575",
+        "type" : "PHONE_NUMBER"
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }
+} ]

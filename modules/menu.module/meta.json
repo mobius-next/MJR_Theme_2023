@@ -1,0 +1,10 @@
+{
+  "global" : false,
+  "content_types" : [ "LANDING_PAGE", "SITE_PAGE", "BLOG_LISTING", "BLOG_POST" ],
+  "categories" : [ "functionality" ],
+  "host_template_types" : [ "PAGE", "BLOG_POST", "BLOG_LISTING" ],
+  "module_id" : 148078579525,
+  "label" : "Menu",
+  "icon" : "/MJR_Theme_2023/images/module-icons/menu.svg",
+  "is_available_for_new_content" : true
+}

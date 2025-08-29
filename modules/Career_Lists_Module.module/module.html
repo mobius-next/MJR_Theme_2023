@@ -1,0 +1,161 @@
+<div class="{{name}} crr-lists-wrap">
+  <div class="page-center">
+    <div class="crr-lists-otr">   
+        {% if module.heading %}
+          <div class="crr-lists-header">
+             {{ module.heading }}
+          </div> 
+        {% endif %}   
+      
+      <div class="crr-lists-mob ">
+        <div class="crr-lists-main crr-lists-slide">
+          {% for item in module.item %}
+           <div class="crr-lists-item"> 
+             <div class="cblrb-item-inr">  
+                {% if item.title %}
+                 <div class="cblrb-title">
+                    <h4>{{ item.title }}</h4>
+                  </div> 
+                {% endif %}
+               {% if item.sub_title %}
+                 <div class="cblrb-stitle">
+                    <h5>{{ item.sub_title }}</h5>
+                  </div> 
+                {% endif %}
+                {% if item.sub_text %}
+                 <div class="cblrb-stxt">
+                    <p>{{ item.sub_text }}</p>
+                  </div> 
+                {% endif %}
+               {% if item.button.text %}
+                 <div class="cblrb-btn {{ item.button.class }}">
+                    {% set href = item.button.link.url.href %}
+                    {% if item.button.link.url.type is equalto "EMAIL_ADDRESS" %}
+                      {% set href = "mailto:" + href %}
+                    {% endif %}
+                    <a
+                      {% if item.button.link.url.type is equalto "CALL_TO_ACTION"  %}
+                        href="{{ href }}" {# The href here is not escaped as it is not editable and functions as a JavaScript call to the associated CTA #}
+                      {% else %}
+                        href="{{ href|escape_url }}"
+                      {% endif %}
+                      {% if item.button.link.open_in_new_tab %}
+                        target="_blank"
+                      {% endif %}
+                      {% if item.button.link.rel %}
+                        rel="{{ item.button.link.rel|escape_attr }}"
+                      {% endif %}
+                      >
+                      {{ item.button.text }}
+                    </a>
+                  </div> 
+                {% endif %}
+              </div>
+            </div>
+          {% endfor %}
+        </div> 
+      </div>
+      
+      <div class="crr-lists-desk">
+        <div class="crr-lists-main">
+          {% for item in module.item %}
+           <div class="crr-lists-item"> 
+             <div class="cblrb-item-inr">  
+                {% if item.title %}
+                 <div class="cblrb-title">
+                    <h4>{{ item.title }}</h4>
+                  </div> 
+                {% endif %}
+               {% if item.sub_title %}
+                 <div class="cblrb-stitle">
+                    <h5>{{ item.sub_title }}</h5>
+                  </div> 
+                {% endif %}
+                {% if item.sub_text %}
+                 <div class="cblrb-stxt">
+                    <p>{{ item.sub_text }}</p>
+                  </div> 
+                {% endif %}
+               {% if item.button.text %}
+                 <div class="cblrb-btn {{ item.button.class }}">
+                    {% set href = item.button.link.url.href %}
+                    {% if item.button.link.url.type is equalto "EMAIL_ADDRESS" %}
+                      {% set href = "mailto:" + href %}
+                    {% endif %}
+                    <a
+                      {% if item.button.link.url.type is equalto "CALL_TO_ACTION"  %}
+                        href="{{ href }}" {# The href here is not escaped as it is not editable and functions as a JavaScript call to the associated CTA #}
+                      {% else %}
+                        href="{{ href|escape_url }}"
+                      {% endif %}
+                      {% if item.button.link.open_in_new_tab %}
+                        target="_blank"
+                      {% endif %}
+                      {% if item.button.link.rel %}
+                        rel="{{ item.button.link.rel|escape_attr }}"
+                      {% endif %}
+                      >
+                      {{ item.button.text }}
+                    </a>
+                  </div> 
+                {% endif %}
+              </div>
+            </div>
+          {% endfor %}
+        </div> 
+      </div>
+      
+    </div>
+	</div>
+</div>
+  
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+
+{% require_js %}
+<script>
+
+  $(document).ready(function() {
+    $('.crr-lists-slide').slick({        
+      autoplay: true,
+      autoplaySpeed: 5000, 
+      slidesToShow: 3, 
+      slidesToScroll: 1, 
+      adaptiveHeight: true, 
+      dots: false, 
+      infinite: true,
+      arrows: true, 
+        responsive: [
+  				  {
+  				    breakpoint: 1024,
+  				    settings: { 
+  				    }
+  				  },
+    				{
+      				breakpoint: 900,
+      				settings: {
+        			slidesToShow: 1,
+        			slidesToScroll: 1,
+                arrows: true, 
+                dots: false
+     					}
+    				},
+    				{
+     					breakpoint: 500,
+     					settings: {
+        			slidesToShow: 1,
+        			slidesToScroll: 1,
+                arrows: true, 
+                dots: false
+      			}
+    				}
+  				]  
+    });    
+  });  
+  
+</script>
+{% end_require_js %}

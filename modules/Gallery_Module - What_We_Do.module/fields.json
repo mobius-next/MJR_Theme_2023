@@ -1,0 +1,201 @@
+[ {
+  "id" : "78ddacbf-392a-74e7-bb4f-7fb1456b623f",
+  "name" : "gallery_item",
+  "label" : "Gallery Item",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "29a8c547-0cdb-1cf7-1f6e-8d4d01af79f0",
+    "name" : "image_1",
+    "label" : "Image 1",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/What_We_Do/Gallery_1.jpg",
+      "alt" : "Gallery_1",
+      "loading" : "lazy",
+      "width" : 690,
+      "height" : 460,
+      "max_width" : 690,
+      "max_height" : 460
+    }
+  }, {
+    "id" : "f17a4325-8f6f-726d-9154-3fc2ee70666e",
+    "name" : "image_2",
+    "label" : "Image 2",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/What_We_Do/Gallery_2.jpg",
+      "alt" : "Gallery_2",
+      "loading" : "lazy",
+      "width" : 690,
+      "height" : 460,
+      "max_width" : 690,
+      "max_height" : 460
+    }
+  }, {
+    "id" : "403e136e-1ea6-5e2c-e54c-a575953cc4c6",
+    "name" : "image_3",
+    "label" : "Image 3",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/What_We_Do/Gallery_3.jpg",
+      "alt" : "Gallery_3",
+      "loading" : "lazy",
+      "width" : 1300,
+      "height" : 1420,
+      "max_width" : 1300,
+      "max_height" : 1420
+    }
+  }, {
+    "id" : "cc30df44-984a-f151-a383-1a5d699f436e",
+    "name" : "image_4",
+    "label" : "Image 4",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/What_We_Do/Gallery_4.jpg",
+      "alt" : "Gallery_4",
+      "loading" : "lazy",
+      "width" : 1420,
+      "height" : 946,
+      "max_width" : 1420,
+      "max_height" : 946
+    }
+  }, {
+    "id" : "e5726e81-e4a7-753b-ffbd-ae625e33c62b",
+    "name" : "image_5",
+    "label" : "Image 5",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/What_We_Do/Gallery_5.jpg",
+      "alt" : "Gallery_5",
+      "loading" : "lazy",
+      "width" : 690,
+      "height" : 459,
+      "max_width" : 690,
+      "max_height" : 459
+    }
+  }, {
+    "id" : "afb8dfb7-5b28-a83a-07dd-27ea139d5dac",
+    "name" : "image_6",
+    "label" : "Image 6",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/What_We_Do/Gallery_6.jpg",
+      "alt" : "Gallery_6",
+      "loading" : "lazy",
+      "width" : 690,
+      "height" : 460,
+      "max_width" : 690,
+      "max_height" : 460
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "image_1" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/What_We_Do/Gallery_1.jpg",
+      "alt" : "Gallery_1",
+      "loading" : "lazy",
+      "width" : 690,
+      "height" : 460,
+      "max_width" : 690,
+      "max_height" : 460
+    },
+    "image_2" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/What_We_Do/Gallery_2.jpg",
+      "alt" : "Gallery_2",
+      "loading" : "lazy",
+      "width" : 690,
+      "height" : 460,
+      "max_width" : 690,
+      "max_height" : 460
+    },
+    "image_3" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/What_We_Do/Gallery_3.jpg",
+      "alt" : "Gallery_3",
+      "loading" : "lazy",
+      "width" : 1300,
+      "height" : 1420,
+      "max_width" : 1300,
+      "max_height" : 1420
+    },
+    "image_4" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/What_We_Do/Gallery_4.jpg",
+      "alt" : "Gallery_4",
+      "loading" : "lazy",
+      "width" : 1420,
+      "height" : 946,
+      "max_width" : 1420,
+      "max_height" : 946
+    },
+    "image_5" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/What_We_Do/Gallery_5.jpg",
+      "alt" : "Gallery_5",
+      "loading" : "lazy",
+      "width" : 690,
+      "height" : 459,
+      "max_width" : 690,
+      "max_height" : 459
+    },
+    "image_6" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/What_We_Do/Gallery_6.jpg",
+      "alt" : "Gallery_6",
+      "loading" : "lazy",
+      "width" : 690,
+      "height" : 460,
+      "max_width" : 690,
+      "max_height" : 460
+    }
+  }
+} ]

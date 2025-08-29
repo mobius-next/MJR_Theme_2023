@@ -1,0 +1,10 @@
+{
+  "global" : false,
+  "content_types" : [ "LANDING_PAGE", "SITE_PAGE" ],
+  "categories" : [ "commerce" ],
+  "host_template_types" : [ "PAGE" ],
+  "module_id" : 148078579562,
+  "label" : "Pricing card",
+  "icon" : "/MJR_Theme_2023/images/module-icons/table.svg",
+  "is_available_for_new_content" : true
+}

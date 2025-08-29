@@ -1,0 +1,131 @@
+[ {
+  "id" : "6ed5e2f3-f8a1-0be8-3b28-4a52dc59c9d6",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "What Our Customers Say"
+}, {
+  "id" : "f705bcf5-7ee4-c4e6-593d-14ad93bd385b",
+  "name" : "description",
+  "label" : "Description",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<p>We Could go on for hours about the quality of our work, Our family dedication to craft of home remodeling, and other factors that separate Michael James Construction from other Contractors. but there are no voices more important than those of our past customers. Read what they had to say about the experience of working with Michael James.</p>"
+}, {
+  "id" : "5db37f8e-f3d7-5e76-2de1-30b014a986b4",
+  "name" : "item",
+  "label" : "Slide Item",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : "273ac82b-562f-90af-1718-5141bf2e59c9",
+    "default" : 4
+  },
+  "children" : [ {
+    "id" : "57180007-e332-ccc1-9c95-87b98fdf672f",
+    "name" : "star_image",
+    "label" : "Star Image",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/General/stars.svg",
+      "alt" : "stars",
+      "loading" : "lazy",
+      "width" : 163,
+      "height" : 31,
+      "max_width" : 163,
+      "max_height" : 31
+    }
+  }, {
+    "id" : "5e61f48a-02b8-b06f-16c8-c18031d8528c",
+    "name" : "quote",
+    "label" : "Quote",
+    "required" : false,
+    "locked" : false,
+    "type" : "richtext",
+    "display_width" : null,
+    "default" : "<p>Michael James and his guys have completed several small projects for us. He has a unique ability to interpret the dream of his client and the produce a unique way to accomplish the same. An amazing component of work is that at the completion of every day on the job, they leave the workspace and surrounding area spotless. Michael is thoughtful, professional, highly creative. he is the best I have encountered in his field. And above all, he is wonderful person.</p>"
+  }, {
+    "id" : "273ac82b-562f-90af-1718-5141bf2e59c9",
+    "name" : "pname",
+    "label" : "Name",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Jock Horner"
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "star_image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/General/stars.svg",
+      "alt" : "stars",
+      "loading" : "lazy",
+      "width" : 163,
+      "height" : 31,
+      "max_width" : 163,
+      "max_height" : 31
+    },
+    "quote" : "<p>Michael James and his guys have completed several small projects for us. He has a unique ability to interpret the dream of his client and the produce a unique way to accomplish the same. An amazing component of work is that at the completion of every day on the job, they leave the workspace and surrounding area spotless. Michael is thoughtful, professional, highly creative. he is the best I have encountered in his field. And above all, he is wonderful person.</p>",
+    "pname" : "Jock Horner"
+  }, {
+    "star_image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/General/stars.svg",
+      "alt" : "stars",
+      "loading" : "lazy",
+      "width" : 163,
+      "height" : 31,
+      "max_width" : 163,
+      "max_height" : 31
+    },
+    "quote" : "<p>Michael James and his guys have completed several small projects for us. He has a unique ability to interpret the dream of his client and the produce a unique way to accomplish the same. An amazing component of work is that at the completion of every day on the job, they leave the workspace and surrounding area spotless. Michael is thoughtful, professional, highly creative. he is the best I have encountered in his field. And above all, he is wonderful person.</p>",
+    "pname" : "Jock Horner"
+  }, {
+    "star_image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/General/stars.svg",
+      "alt" : "stars",
+      "loading" : "lazy",
+      "width" : 163,
+      "height" : 31,
+      "max_width" : 163,
+      "max_height" : 31
+    },
+    "quote" : "<p>Michael James and his guys have completed several small projects for us. He has a unique ability to interpret the dream of his client and the produce a unique way to accomplish the same. An amazing component of work is that at the completion of every day on the job, they leave the workspace and surrounding area spotless. Michael is thoughtful, professional, highly creative. he is the best I have encountered in his field. And above all, he is wonderful person.</p>",
+    "pname" : "Jock Horner"
+  }, {
+    "star_image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/General/stars.svg",
+      "alt" : "stars",
+      "loading" : "lazy",
+      "width" : 163,
+      "height" : 31,
+      "max_width" : 163,
+      "max_height" : 31
+    },
+    "quote" : "<p>Michael James and his guys have completed several small projects for us. He has a unique ability to interpret the dream of his client and the produce a unique way to accomplish the same. An amazing component of work is that at the completion of every day on the job, they leave the workspace and surrounding area spotless. Michael is thoughtful, professional, highly creative. he is the best I have encountered in his field. And above all, he is wonderful person.</p>",
+    "pname" : "Jock Horner"
+  } ]
+} ]

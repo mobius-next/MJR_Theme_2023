@@ -1,0 +1,57 @@
+.hero-wrap {
+    display: inline-block;
+    padding: 300px 0 120px;
+    position: relative;
+    width: 100%;
+    min-height: 512px;
+}
+ 
+.hero-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+  
+.hero-header h1 { 
+    margin-bottom: 0px !important;
+    color: #fff;
+}
+ 
+  
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+
+  .hero-wrap { 
+      min-height: 300px; 
+      padding: 240px 0 100px;
+  }
+    
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+
+  .hero-wrap {
+      padding: 80px 10px 50px;
+      min-height: 180px;
+  }
+
+  .hero-header h1 br {
+      display: none;
+  }
+  
+  .hero-header h1 { 
+      font-size: 24px;
+      line-height: 32px;
+  }
+  
+}
+
+@media (max-width: 479px) {
+
+  
+}

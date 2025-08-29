@@ -1,0 +1,57 @@
+<!--
+  templateType: blog_post
+  isAvailableForNewContent: true
+  label: Blog post 2023
+  screenshotPath: ../images/template-previews/blog-post.png
+-->
+ 
+{% set template_css = "../../css/templates/blog.css" %}
+{% extends "./layouts/base.html" %}
+
+
+{% block body %}
+<div class="body-container body-container--blog-post">
+
+  {# Blog New post #}
+   
+  {% module "module_170211301940527" path="/MJR_Theme_2023/modules/Hero_Module - Post", label="Hero_Module - Post" %}
+  
+  {# Blog post #}
+  
+  <div class="blog-post-main">
+    <div class="page-center">
+      <article class="blog-post">
+        <div class="blog-post-otr wrap">   
+          <div class="blog-post-header">
+             <h1>{{ content.name }}</h1> 
+              <span>{{ content.publish_date_local_time|datetimeformat('%B %e, %Y') }} | 
+                {% for tag in content.tag_list %}
+                  {% if loop.index <= 3 && tag.name != "Featured"  %} 
+                    <a class="ucTopicLink" href="{{ blog_tag_url(group.id, tag.slug) }}">{{ tag.name }}</a>{% if not loop.last %}{% endif %}
+                  {% endif %}
+                {% endfor %}
+              </span>
+          </div>
+          <div class="blog-post__body">
+            {{ content.post_body }}
+          </div>  
+        </div>
+      </article> 
+    </div>
+  </div> 
+     
+{% module "module_170211435768641" path="/MJR_Theme_2023/modules/Gallery_Text_Module - Post", label="Gallery_Text_Module - Post" %}
+ <div class="page-center blog-post__body"> 
+  {% module "module_17059410385934" path="/MJR_Theme_2023/modules/Rich Text Blog Post", label="Rich Text Blog Post" %}
+  </div>
+{% module "module_17039417483115" path="/MJR_Theme_2023/modules/CTA_Module - Post", label="CTA_Module - Post" %}
+  
+{# {% module "module_170210960234810" path="/MJR_Theme_2023/modules/Form_Module - Post", label="Form_Module - Post" %} #}
+
+  
+  
+  
+</div>
+
+{% endblock body %}
+

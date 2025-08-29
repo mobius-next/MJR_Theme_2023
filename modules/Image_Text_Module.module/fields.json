@@ -1,0 +1,126 @@
+[ {
+  "id" : "c3fd75e9-12d1-080f-7822-f93b789d60bd",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Why Choose Michael James Remodeling"
+}, {
+  "id" : "9dbd6b0c-583b-c46c-23c6-bbde3bbf229b",
+  "name" : "image_1",
+  "label" : "Image 1",
+  "required" : false,
+  "locked" : false,
+  "responsive" : true,
+  "resizable" : true,
+  "show_loading" : false,
+  "type" : "image",
+  "display_width" : null,
+  "default" : {
+    "size_type" : "auto",
+    "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Services/Home%20Remodeling/image-1.png",
+    "alt" : "image-1",
+    "loading" : "lazy",
+    "width" : 295,
+    "height" : 449,
+    "max_width" : 295,
+    "max_height" : 449
+  }
+}, {
+  "id" : "b3d953d0-7830-53b3-203f-0286d99415fa",
+  "name" : "image_2",
+  "label" : "Image 2",
+  "required" : false,
+  "locked" : false,
+  "responsive" : true,
+  "resizable" : true,
+  "show_loading" : false,
+  "type" : "image",
+  "display_width" : null,
+  "default" : {
+    "size_type" : "auto",
+    "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Services/Home%20Remodeling/image-2.png",
+    "alt" : "image-2",
+    "loading" : "lazy",
+    "width" : 295,
+    "height" : 447,
+    "max_width" : 295,
+    "max_height" : 447
+  }
+}, {
+  "id" : "5ca85f96-fa74-b8fe-543c-aca74ea87de1",
+  "name" : "content",
+  "label" : "Content",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<h4>Making your vision come true, that’s what we do</h4>\n<p>Some look for a beatuiful place. Other make a palce beautiful.</p>\n<br>\n<h4>Don’t Be Fooled by Substandard Renovation Contractors</h4>\n<p>Whether you’re ready for a new kitchen, master bathroom, basement, room addition or whole home remodel, if not handled professionally, a renovation project can be a stressful and disruptive process. Your remodeling contractor has the ability to make the experience a dream or a nightmare. And finding the best remodeling contractor can be the hardest part of the entire project.</p>\n<p>At Michael James Remodeling, we want you to enjoy the entire process. From the excitement of the design phase, through the actual construction, to the years of enjoyment you’ll have after its completion, our goal is to not only deliver a remodel you will love, but the best remodeling contractor experience; one that you can’t wait to show off and talk about to your friends.</p>"
+}, {
+  "id" : "169269fe-e5c7-573d-226c-7a96200b9212",
+  "name" : "button",
+  "label" : "Button",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "f485df89-d534-2490-1f50-01fe8a084f9d",
+    "name" : "text",
+    "label" : "Text",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Learn more about the Michael James Way"
+  }, {
+    "id" : "04b764d1-4297-5468-2ff8-07fa888a0970",
+    "name" : "class",
+    "label" : "Class",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "btn-purple"
+  }, {
+    "id" : "40fccb14-c9db-729b-961d-94c0fc0eaed5",
+    "name" : "link",
+    "label" : "Link",
+    "required" : false,
+    "locked" : false,
+    "supported_types" : [ "EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG", "CALL_TO_ACTION", "PHONE_NUMBER", "WHATSAPP_NUMBER", "PAYMENT" ],
+    "show_advanced_rel_options" : false,
+    "type" : "link",
+    "display_width" : null,
+    "default" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "text" : "Learn more about the Michael James Way",
+    "class" : "btn-purple",
+    "link" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }
+} ]

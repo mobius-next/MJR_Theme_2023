@@ -1,0 +1,285 @@
+.video-sldr-wrap {
+    position: relative; 
+    display: inline-block;
+    width: 100%; 
+}
+ 
+.video-sldr-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+   
+.video-thumb {
+    min-height: 300px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    margin: 10px;
+}
+
+
+.video-sldr-wrap .slick-slide .video-thumb:before ,
+.video-sldr-wrap .slick-slide.slick-current.slick-active .video-thumb:before {
+    background: rgba(0,0,0,.6);
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+}
+
+.video-sldr-wrap .slick-slide .video-thumb:after ,
+.video-sldr-wrap .slick-slide.slick-current.slick-active .video-thumb:after {
+    background-image: url(https://info.michaeljamesremodeling.com/hubfs/MJR_2023/Images/Project/play-icon.svg);
+    content: "";
+    height: 75px;
+    left: 40%;
+    position: absolute;
+    top: 40%;
+    width: 75px;
+    background-size: cover;
+    background-position: center;
+}
+
+.video-thumb img {
+    display: none;
+}
+
+
+.main {
+  display:block;
+} 
+ 
+.video-embed {
+    margin: 10px;
+}
+
+
+/* Slick-theme */
+
+/* Slider */
+.slick-loading .slick-list {
+  background: #fff url('//design-assets.hubspot.com/hubfs/Slick%20Slider/ajax-loader.gif') center center no-repeat;
+}
+/* Icons */
+@font-face {
+  font-family: 'slick';
+  font-weight: normal;
+  font-style: normal;
+  src: url('//design-assets.hubspot.com/hubfs/Slick%20Slider/slick.eot');
+  src: url('//design-assets.hubspot.com/hubfs/Slick%20Slider/slick.eot') format('embedded-opentype'), url('//design-assets.hubspot.com/hubfs/Slick%20Slider/slick.woff') format('woff'), url('//design-assets.hubspot.com/hubfs/Slick%20Slider/slick.ttf') format('truetype'), url('//design-assets.hubspot.com/hubfs/Slick%20Slider/slick.svg') format('svg');
+}
+/* Arrows */
+.video-sldr-wrap .slick-prev,
+.video-sldr-wrap .slick-next {
+    background-color: #fff;
+    background-position: 50%;
+    background-size: 13px;
+    background-repeat: no-repeat;
+    border: none;
+    top: 50% ;
+    color: transparent;
+    cursor: pointer;
+    display: block;
+    font-size: 0;
+    height: 50px;
+    line-height: 0;
+    outline: none;
+    padding: 0;
+    position: absolute;
+    -webkit-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+    width: 50px;
+    z-index: 999; 
+}
+  
+.video-sldr-wrap .slick-prev:hover,
+.video-sldr-wrap .slick-prev:focus,
+.video-sldr-wrap .slick-next:hover,
+.video-sldr-wrap .slick-next:focus {
+  color: transparent;
+  outline: none;
+  background-color: #fff; 
+}
+.video-sldr-wrap .slick-prev:hover:before,
+.video-sldr-wrap .slick-prev:focus:before,
+.video-sldr-wrap .slick-next:hover:before,
+.video-sldr-wrap .slick-next:focus:before {
+  opacity: 1;
+}
+.video-sldr-wrap .slick-prev.slick-disabled:before,
+.video-sldr-wrap .slick-next.slick-disabled:before {
+  opacity: .25;
+}
+.video-sldr-wrap .slick-prev:before,
+.video-sldr-wrap .slick-next:before {
+/*   font-family: 'slick';
+  font-size: 20px;
+  line-height: 1;
+  opacity: .75;
+  color:  #000;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale; */
+}
+.video-sldr-wrap .slick-prev {
+    left: 20px;  
+    background-image: url(https://info.michaeljamesremodeling.com/hubfs/MJR_2023/Images/General/left.svg) !important;
+}
+.video-sldr-wrap [dir='rtl'] .slick-prev {
+  left: 20px; 
+}
+.video-sldr-wrap .slick-prev:before {
+/*   content: '←'; */
+}
+.video-sldr-wrap [dir='rtl'] .slick-prev:before {
+/*   content: '→'; */
+}
+  
+.video-sldr-wrap .slick-next {
+  right: 20px; 
+  background-image: url(https://info.michaeljamesremodeling.com/hubfs/MJR_2023/Images/General/right.svg) !important;
+}
+.video-sldr-wrap [dir='rtl'] .slick-next {
+  right: 20px; 
+}
+.video-sldr-wrap .slick-next:before {
+/*   content: '→'; */
+}
+.video-sldr-wrap [dir='rtl'] .slick-next:before {
+/*   content: '←'; */
+}
+
+/* Dots */
+.video-sldr-wrap .slick-dotted.slick-slider {
+  margin-bottom: 30px;
+}
+.video-sldr-wrap .slick-dots {
+    bottom: -20px;
+    display: block;
+    left: 0px;
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    position: relative;
+    text-align: center;
+    width: 100%;
+    z-index: 9999;
+}
+.video-sldr-wrap .slick-dots li {
+  position: relative;
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin: 0 12px;
+  padding: 0;
+  cursor: pointer;
+}
+.video-sldr-wrap .slick-dots li button {
+  font-size: 0;
+  line-height: 0;
+  display: block;
+  width: 25px;
+  border-radius: 50%;
+  height: 25px;
+  padding: 0px;
+  cursor: pointer;
+  color: transparent;
+  border: 0px solid rgb(7 37 110 / 0%);
+  outline: none;
+  background: transparent;
+}
+.video-sldr-wrap .slick-dots li button:hover,
+.video-sldr-wrap .slick-dots li button:focus {
+  outline: none;
+}
+.video-sldr-wrap .slick-dots li button:hover:before,
+.video-sldr-wrap .slick-dots li button:focus:before {
+  opacity: 1;
+}
+.video-sldr-wrap .slick-dots li button:before {
+  font-family: 'slick';
+  font-size: 12px;
+  line-height: 27px;
+  position: absolute;
+  top: 0;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  content: '•';
+  text-align: center;
+  opacity: .7;
+  color: #327844;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.video-sldr-wrap .slick-dots li.slick-active button {
+  border: 0px solid rgb(7 37 110 / 20%);
+}
+
+.video-sldr-wrap .slick-dots li.slick-active button:before {
+  opacity: 1;
+  color: #327844;
+}
+ 
+
+
+
+
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+ .video-sldr-wrap {
+    max-width: 800px;
+    margin: 0 auto;
+    display: block;
+}
+  .video-thumb { 
+      min-height: 220px; 
+  }
+  
+  .video-sldr-wrap .slick-slide .video-thumb:hover:after,
+  .video-sldr-wrap .slick-slide.slick-current.slick-active .video-thumb:after {
+      content: "";
+      height: 50px;
+      width: 50px;
+  }
+  
+  
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+  .video-sldr-wrap .slick-prev {
+   left: 0px;
+}
+    .video-sldr-wrap .slick-next {
+   right: 0px;
+}
+ .video-sldr-wrap .slick-slide .video-thumb:after, .video-sldr-wrap .slick-slide.slick-current.slick-active .video-thumb:after {
+   
+    height: 30px;   
+    width: 30px;
+}
+.video-thumb {
+    margin: 0 auto;
+    max-width: 140px;
+    min-height: 100px;
+    background-size: cover;
+    background-position: center;
+}
+  
+}
+
+@media (max-width: 479px) {
+   
+ 
+  
+}

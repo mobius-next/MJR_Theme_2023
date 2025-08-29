@@ -1,0 +1,45 @@
+[ {
+  "id" : "f24f010d-e913-708e-6d03-f99cce02fe06",
+  "name" : "list_item",
+  "label" : "List Item",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : "c3fd75e9-12d1-080f-7822-f93b789d60bd",
+    "default" : 2
+  },
+  "children" : [ {
+    "id" : "c3fd75e9-12d1-080f-7822-f93b789d60bd",
+    "name" : "header",
+    "label" : "Header",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Join the Michael James Team"
+  }, {
+    "id" : "5ca85f96-fa74-b8fe-543c-aca74ea87de1",
+    "name" : "content",
+    "label" : "Content",
+    "required" : false,
+    "locked" : false,
+    "type" : "richtext",
+    "display_width" : null,
+    "default" : "<p>Michael James Remodeling is a growing, family-owned, residential remodeling company with big goals. We’re always looking for hardworking, professional people to join and grow with our team.</p>\n<p>Positions include: carpenters, sales, project managers, office staff, and more.</p>\n<p>Working with Michael James Remodeling requires more than skill and experience; it requires a willingness to grow and dedication to exceeding client expectations by providing the best service in the industry. If you’re looking for a challenging and rewarding opportunity, complete the form below. We want to hear from you!</p>"
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "header" : "Join the Michael James Team",
+    "content" : "<p>Michael James Remodeling is a growing, family-owned, residential remodeling company with big goals. We’re always looking for hardworking, professional people to join and grow with our team.</p>\n<p>Positions include: carpenters, sales, project managers, office staff, and more.</p>\n<p>Working with Michael James Remodeling requires more than skill and experience; it requires a willingness to grow and dedication to exceeding client expectations by providing the best service in the industry. If you’re looking for a challenging and rewarding opportunity, complete the form below. We want to hear from you!</p>"
+  }, {
+    "header" : "Join the Michael James Team",
+    "content" : "<p>Michael James Remodeling is a growing, family-owned, residential remodeling company with big goals. We’re always looking for hardworking, professional people to join and grow with our team.</p>\n<p>Positions include: carpenters, sales, project managers, office staff, and more.</p>\n<p>Working with Michael James Remodeling requires more than skill and experience; it requires a willingness to grow and dedication to exceeding client expectations by providing the best service in the industry. If you’re looking for a challenging and rewarding opportunity, complete the form below. We want to hear from you!</p>"
+  } ]
+} ]

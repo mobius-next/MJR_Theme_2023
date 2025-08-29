@@ -1,0 +1,35 @@
+{% if module.display_section %} 
+
+<div class="{{name}} cta-wrap">
+  <div class="page-center">
+    <div class="cta-otr ">   
+      <div class="cta-inner"> 
+      {% if module.heading %}
+        <div class="cta-hdr">
+          {{ module.heading }}
+        </div> 
+      {% endif %}     
+       <div class="cta-btn {{ module.button.class }}"> 
+         {% set href = module.button.link.url.href %}
+          {% if module.button.link.url.type is equalto "EMAIL_ADDRESS" %}
+            {% set href = "mailto:" + href %}
+          {% endif %}
+          <a href="{{ href }}"
+            {% if module.button.link.open_in_new_tab %}target="_blank"{% endif %}
+            {% if module.button.link.rel %}rel="{{ module.button.link.rel }}"{% endif %}
+            >
+            {{ module.button.text }}
+          </a>  
+       </div>  
+      </div>  
+    </div> 
+	</div>
+</div>
+   
+{% require_css %}
+<style> 
+    
+</style>
+{% end_require_css %}
+ 
+{% endif %}

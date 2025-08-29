@@ -1,0 +1,30 @@
+[ {
+  "id" : "6ed5e2f3-f8a1-0be8-3b28-4a52dc59c9d6",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Looking for Kitchen Remodel Resources?"
+}, {
+  "id" : "858c4ae8-6ada-3af3-c15d-7826f2f8a3cd",
+  "name" : "select_blog",
+  "label" : "Select Blog",
+  "required" : false,
+  "locked" : false,
+  "type" : "blog",
+  "display_width" : null,
+  "default" : 148073996304
+}, {
+  "id" : "636a16c6-d037-fb9d-6f5c-6d915c6fde18",
+  "name" : "tag",
+  "label" : "Tag",
+  "required" : false,
+  "locked" : false,
+  "tag_value" : "SLUG",
+  "type" : "tag",
+  "display_width" : null,
+  "default" : "kitchen"
+} ]

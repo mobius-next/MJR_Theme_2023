@@ -1,0 +1,126 @@
+[ {
+  "id" : "78ddacbf-392a-74e7-bb4f-7fb1456b623f",
+  "name" : "item",
+  "label" : "Slide Item",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : "29a8c547-0cdb-1cf7-1f6e-8d4d01af79f0",
+    "default" : 4
+  },
+  "children" : [ {
+    "id" : "4d4c67e6-de9a-5915-8ae4-591d8a42fd4e",
+    "name" : "videoplayer_field",
+    "label" : "Video",
+    "required" : false,
+    "locked" : false,
+    "resizable" : true,
+    "show_preview" : true,
+    "show_advanced_options" : false,
+    "type" : "videoplayer",
+    "display_width" : null,
+    "default" : {
+      "player_id" : 151235584050,
+      "height" : 720,
+      "width" : 1280,
+      "player_type" : "hsvideo2"
+    }
+  }, {
+    "id" : "29a8c547-0cdb-1cf7-1f6e-8d4d01af79f0",
+    "name" : "image",
+    "label" : "Thumbnail Image",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Project/thumbnail.jpg",
+      "alt" : "thumbnail",
+      "loading" : "lazy",
+      "width" : 480,
+      "height" : 360,
+      "max_width" : 480,
+      "max_height" : 360
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "videoplayer_field" : {
+      "player_id" : 151235584050,
+      "height" : 720,
+      "width" : 1280,
+      "player_type" : "hsvideo2"
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Project/thumbnail.jpg",
+      "alt" : "thumbnail",
+      "loading" : "lazy",
+      "width" : 480,
+      "height" : 360,
+      "max_width" : 480,
+      "max_height" : 360
+    }
+  }, {
+    "videoplayer_field" : {
+      "player_id" : 151235584050,
+      "height" : 720,
+      "width" : 1280,
+      "player_type" : "hsvideo2"
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Project/thumbnail.jpg",
+      "alt" : "thumbnail",
+      "loading" : "lazy",
+      "width" : 480,
+      "height" : 360,
+      "max_width" : 480,
+      "max_height" : 360
+    }
+  }, {
+    "videoplayer_field" : {
+      "player_id" : 151235584050,
+      "height" : 720,
+      "width" : 1280,
+      "player_type" : "hsvideo2"
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Project/thumbnail.jpg",
+      "alt" : "thumbnail",
+      "loading" : "lazy",
+      "width" : 480,
+      "height" : 360,
+      "max_width" : 480,
+      "max_height" : 360
+    }
+  }, {
+    "videoplayer_field" : {
+      "player_id" : 151235584050,
+      "height" : 720,
+      "width" : 1280,
+      "player_type" : "hsvideo2"
+    },
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Project/thumbnail.jpg",
+      "alt" : "thumbnail",
+      "loading" : "lazy",
+      "width" : 480,
+      "height" : 360,
+      "max_width" : 480,
+      "max_height" : 360
+    }
+  } ]
+} ]

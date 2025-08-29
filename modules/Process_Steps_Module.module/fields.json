@@ -1,0 +1,236 @@
+[ {
+  "id" : "08f198f1-f82e-a0d6-6ab5-c207ea9ec38f",
+  "name" : "sub_title",
+  "label" : "Sub Title",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Step 1"
+}, {
+  "id" : "c3fd75e9-12d1-080f-7822-f93b789d60bd",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "DISCOVERY"
+}, {
+  "id" : "29a8c547-0cdb-1cf7-1f6e-8d4d01af79f0",
+  "name" : "image",
+  "label" : "Image",
+  "required" : false,
+  "locked" : false,
+  "responsive" : true,
+  "resizable" : true,
+  "show_loading" : false,
+  "type" : "image",
+  "display_width" : null,
+  "default" : {
+    "size_type" : "auto",
+    "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/Image-1.png",
+    "alt" : "Image-1",
+    "loading" : "lazy",
+    "width" : 585,
+    "height" : 361,
+    "max_width" : 585,
+    "max_height" : 361
+  }
+}, {
+  "id" : "5ca85f96-fa74-b8fe-543c-aca74ea87de1",
+  "name" : "content",
+  "label" : "Content",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<p>Our journey begins with a Discovery call, where we discuss your vision and confirm our compatibility. We then schedule an in-home consultation (consultation fee applicable) to thoroughly understand your project's scope, budget, and timeline.</p>"
+}, {
+  "id" : "96bb4540-4c2c-06e7-9592-b2f8b966a8a3",
+  "name" : "card",
+  "label" : "Card",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "3cea0fec-9ed1-01ff-d846-a95a7d976de1",
+    "name" : "icon",
+    "label" : "Icon",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/icon-w1.svg",
+      "alt" : "icon-w1",
+      "loading" : "lazy",
+      "width" : 40,
+      "height" : 40,
+      "max_width" : 40,
+      "max_height" : 40
+    }
+  }, {
+    "id" : "f020b846-f730-668a-8470-d25e68f99410",
+    "name" : "title",
+    "label" : "Title",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "What You Receive:"
+  }, {
+    "id" : "ba3d08c5-4c4f-66a4-fdc4-58f17addd50a",
+    "name" : "list_item",
+    "label" : "List Item",
+    "required" : false,
+    "locked" : false,
+    "occurrence" : {
+      "min" : null,
+      "max" : null,
+      "sorting_label_field" : "63fc9dfa-3b23-6202-b219-e23dc2e251a7",
+      "default" : 3
+    },
+    "children" : [ {
+      "id" : "63fc9dfa-3b23-6202-b219-e23dc2e251a7",
+      "name" : "text",
+      "label" : "Text",
+      "required" : false,
+      "locked" : false,
+      "allow_new_line" : false,
+      "type" : "text",
+      "display_width" : null,
+      "default" : "Initial consultation call with a seasoned Project Consultant"
+    } ],
+    "tab" : "CONTENT",
+    "expanded" : false,
+    "group_occurrence_meta" : null,
+    "type" : "group",
+    "display_width" : null,
+    "default" : [ {
+      "text" : "Initial consultation call with a seasoned Project Consultant"
+    }, {
+      "text" : "Initial consultation call with a seasoned Project Consultant"
+    }, {
+      "text" : "Initial consultation call with a seasoned Project Consultant"
+    } ]
+  }, {
+    "id" : "83de0e65-9b9d-d23e-fbae-7c12c5f2e64b",
+    "name" : "bottom_content",
+    "label" : "Bottom Content",
+    "required" : false,
+    "locked" : false,
+    "type" : "richtext",
+    "display_width" : null,
+    "default" : "<p>*Drawings and renderings remain Michael James Remodeling’s property until contract finalization.</p>"
+  }, {
+    "id" : "169269fe-e5c7-573d-226c-7a96200b9212",
+    "name" : "button",
+    "label" : "Button",
+    "required" : false,
+    "locked" : false,
+    "children" : [ {
+      "id" : "f485df89-d534-2490-1f50-01fe8a084f9d",
+      "name" : "text",
+      "label" : "Text",
+      "required" : false,
+      "locked" : false,
+      "allow_new_line" : false,
+      "type" : "text",
+      "display_width" : null,
+      "default" : "Schedule a Free Discovery Call"
+    }, {
+      "id" : "04b764d1-4297-5468-2ff8-07fa888a0970",
+      "name" : "class",
+      "label" : "Class",
+      "required" : false,
+      "locked" : false,
+      "allow_new_line" : false,
+      "type" : "text",
+      "display_width" : null,
+      "default" : "btn-purple"
+    }, {
+      "id" : "40fccb14-c9db-729b-961d-94c0fc0eaed5",
+      "name" : "link",
+      "label" : "Link",
+      "required" : false,
+      "locked" : false,
+      "supported_types" : [ "EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG", "CALL_TO_ACTION", "PHONE_NUMBER", "WHATSAPP_NUMBER", "PAYMENT" ],
+      "show_advanced_rel_options" : false,
+      "type" : "link",
+      "display_width" : null,
+      "default" : {
+        "url" : {
+          "content_id" : null,
+          "type" : "EXTERNAL",
+          "href" : ""
+        },
+        "open_in_new_tab" : false,
+        "no_follow" : false
+      }
+    } ],
+    "tab" : "CONTENT",
+    "expanded" : false,
+    "group_occurrence_meta" : null,
+    "type" : "group",
+    "display_width" : null,
+    "default" : {
+      "text" : "Schedule a Free Discovery Call",
+      "class" : "btn-purple",
+      "link" : {
+        "url" : {
+          "content_id" : null,
+          "type" : "EXTERNAL",
+          "href" : ""
+        },
+        "open_in_new_tab" : false,
+        "no_follow" : false
+      }
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "icon" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/Process/icon-w1.svg",
+      "alt" : "icon-w1",
+      "loading" : "lazy",
+      "width" : 40,
+      "height" : 40,
+      "max_width" : 40,
+      "max_height" : 40
+    },
+    "title" : "What You Receive:",
+    "list_item" : [ {
+      "text" : "Initial consultation call with a seasoned Project Consultant"
+    }, {
+      "text" : "Initial consultation call with a seasoned Project Consultant"
+    }, {
+      "text" : "Initial consultation call with a seasoned Project Consultant"
+    } ],
+    "bottom_content" : "<p>*Drawings and renderings remain Michael James Remodeling’s property until contract finalization.</p>",
+    "button" : {
+      "text" : "Schedule a Free Discovery Call",
+      "class" : "btn-purple",
+      "link" : {
+        "url" : {
+          "content_id" : null,
+          "type" : "EXTERNAL",
+          "href" : ""
+        },
+        "open_in_new_tab" : false,
+        "no_follow" : false
+      }
+    }
+  }
+} ]

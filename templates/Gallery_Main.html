@@ -1,0 +1,107 @@
+<!--
+  templateType: page
+  isAvailableForNewContent: true
+  label: Gallery Main
+  screenshotPath: ../images/template-previews/about.png
+-->
+
+{% extends "./layouts/base.html" %}
+
+{% block body %}
+{% dnd_area "dnd_area"
+  label="Main section",
+  class="body-container body-container--glry-main"
+%}
+
+{# Gallery List #}
+
+ {% dnd_section background_color="#ffffff",
+   full_width= true,
+   vertical_alignment="MIDDLE",
+   max_width=100%,
+   padding={
+     "default": {
+       "top": 100,
+       "right": 0,
+       "bottom": 100,
+       "left": 0
+     },
+     "mobile": {
+       "top": 50,
+       "right": 0,
+       "bottom": 50,
+       "left": 0
+     }
+     }
+   %}
+   {% dnd_column
+     padding={
+       "default": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       },
+       "mobile": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       }
+     }  
+     %}
+     {% dnd_row %}
+       {% dnd_module path='/MJR_Theme_2023/modules/Gallery_List_Module' %}
+       {% end_dnd_module %}
+     {% end_dnd_row %}
+   {% end_dnd_column %}
+ {% end_dnd_section %}
+ 
+
+{# Form Module #}
+
+ {% dnd_section background_color="#214A3A",
+   full_width= true,
+   vertical_alignment="MIDDLE",
+   max_width=100%,
+   padding={
+     "default": {
+       "top": 100,
+       "right": 0,
+       "bottom": 70,
+       "left": 0
+     },
+     "mobile": {
+       "top": 70,
+       "right": 0,
+       "bottom": 50,
+       "left": 0
+     }
+     }
+   %}
+   {% dnd_column
+     padding={
+       "default": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       },
+       "mobile": {
+         "top": 0,
+         "right": 0,
+         "bottom": 0,
+         "left": 0
+       }
+     }  
+     %}
+     {% dnd_row %}
+       {% dnd_module path='/MJR_Theme_2023/modules/Form_Module' %}
+       {% end_dnd_module %}
+     {% end_dnd_row %}
+   {% end_dnd_column %}
+ {% end_dnd_section %}
+ 
+
+{% end_dnd_area %}
+{% endblock body %}

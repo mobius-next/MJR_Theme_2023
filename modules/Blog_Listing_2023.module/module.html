@@ -1,0 +1,105 @@
+{# Blog listing #}
+  
+<div class="{{name}} blog-lists-wrap">
+  <div class="page-center">
+    <div class="blog-lists-otr ">   
+      <div class="blog-section ucBlogSection">
+        <div class="blog-listing-wrapper ucBlogListingWrapper  cell-wrapper">
+          <div class="post-listing blog-list-inner ucPostListing">
+            {% for content in contents %}
+
+            <div class="post-item {{ content.widgets.type_of_page.body.value }} post-item blog-list-item c-blog-article ucPostItem">
+            <div class="ucPostItem1">
+            {% if not simple_list_page %}
+            <div class="ucPostInner">
+              <a href="{{content.absolute_url}}" class="abso-link">
+
+              {% if not content.post_list_summary_featured_image %}
+              <div class="ucFeatureImageBg">
+                <div class="hs-featured-image-wrapper" style="background-image:url(https://25625369.fs1.hubspotusercontent-eu1.net/hubfs/25625369/Ten2two_2023/Images/Blog/featured.png)">
+                    <a href="{{content.absolute_url}}" title="" class="hs-featured-image-link" >
+                        <img src="https://25625369.fs1.hubspotusercontent-eu1.net/hubfs/25625369/Ten2two_2023/Images/Blog/featured.png" class="hs-featured-image1">
+                    </a>
+                  </div> 
+                </div>
+                {% else %}
+                  <div class="ucFeatureImageBg" >
+                      <div class="hs-featured-image-wrapper hs-featured-image-wrapperratio" style="background-image:url({{ content.post_list_summary_featured_image }})">
+                          <a href="{{content.absolute_url}}" title="" class="hs-featured-image-link" >
+                           <!--<img src="{{ content.post_list_summary_featured_image }}" class="hs-featured-image1" alt="{{ content.featured_image_alt_text | escape }}">--> 
+                          </a>  
+                  </div>  
+                </div>
+                {% endif %}  
+              </a> 
+              <div class="ucPostItemContent">   
+                <div class="ucPostBodydiv">  
+                   <div class="tag-read-otr">  
+                      <div class="list-tag"> 
+                        {% if content.tag_list %}
+                          <span id="ucHubspotTopicData">  
+                            {% for tag in content.tag_list %}
+                              {% if loop.index <= 3 && tag.name != "Featured"  %} 
+                              <a class="ucTopicLink" href="{{ blog_tag_url(group.id, tag.slug) }}">{{ tag.name }}</a>{% if not loop.last %}{% endif %}
+                              {% endif %}
+                            {% endfor %}
+                          </span>
+                        {% endif %} 
+                     </div>  
+                  </div>   
+                  <div class="ucPostHeader">  
+                    <h5><a href="{{content.absolute_url}}">{{ content.name|truncatehtml(70) }}</a></h5>
+                  </div>    
+                  <div class="list-date"> 
+                     <p>{{ content.publish_date_local_time|datetimeformat('%B %e, %Y') }}</p>
+                  </div>
+                  <div class="ucPostBody ucTotalWords" data-file="{{content.absolute_url}}" data-target="article">    
+                       {{ content.post_list_content|safe|truncatehtml(130, '...' , false) }}   
+                  </div> 
+                  <div class="PostBody_read" >             
+                      <a href="{{content.absolute_url}}">Read More</a>
+                  </div>  
+                </div>   
+              </div>
+            </div>
+            {% else %}
+            <h2 class="ucPostListingSimple"><a href="{{content.absolute_url}}">{{ content.name }}</a></h2>
+            {% endif %}
+          </div> 
+        </div>  
+      {% endfor %}
+    </div>
+  </div>
+</div>
+  
+  
+<div class="blog-pagination">
+      {% set page_list = [-2, -1, 0, 1, 2] %}
+      {% if contents.total_page_count - current_page_num == 1 %}{% set offset = -1 %}
+      {% elif contents.total_page_count - current_page_num == 0 %}{% set offset = -2 %}
+      {% elif current_page_num == 2 %}{% set offset = 1 %}
+      {% elif current_page_num == 1 %}{% set offset = 2 %}
+      {% else %}{% set offset = 0 %}{% endif %}
+
+      <a class="blog-pagination__link blog-pagination__prev-link {{ "blog-pagination__prev-link--disabled" if !last_page_num }}"  {% if last_page_num %} href="{{ blog_page_link(last_page_num) }}" {% endif %}>
+        {% icon name="chevron-left" style="SOLID", width="13", no_wrapper=True %}
+        Previous
+      </a>
+      {% for page in page_list %}
+        {% set this_page = current_page_num + page + offset %}
+        {% if this_page > 0 and this_page <= contents.total_page_count %}
+          <a class="blog-pagination__link blog-pagination__number-link {{ "blog-pagination__link--active" if this_page == current_page_num }}" href="{{ blog_page_link(this_page) }}">{{ this_page }}</a>
+        {% endif %}
+      {% endfor %}
+      <a class="blog-pagination__link blog-pagination__next-link {{ "blog-pagination__next-link--disabled" if !next_page_num }}" {% if next_page_num %} href="{{ blog_page_link(current_page_num + 1) }}"  {% endif %} >
+        Next
+        {% icon name="chevron-right" style="SOLID", width="13", no_wrapper=True %}
+      </a>
+    </div>    
+      
+      
+    </div> 
+	</div>
+</div>
+
+   

@@ -1,0 +1,25 @@
+[ {
+  "id" : "ed26c99a-1210-3e7f-025d-f0d4bf80b713",
+  "name" : "heading",
+  "label" : "Heading",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<h4>Schedule Your Project Consultation TODAY!</h4>\n<h4>Call Today: 770-599-2575</h4>\n<p>or</p>\n<h4>Tell Us About Your Project Plans</h4>"
+}, {
+  "id" : "0fbf0511-0b2c-8edf-77d2-656d762a4ed6",
+  "name" : "form",
+  "label" : "Form",
+  "required" : false,
+  "locked" : false,
+  "type" : "form",
+  "display_width" : null,
+  "default" : {
+    "form_id" : "5a926df3-010d-4212-9b25-8886442a219b",
+    "response_type" : "inline",
+    "message" : "Thanks for submitting the form.",
+    "gotowebinar_webinar_key" : null,
+    "form_type" : "HUBSPOT"
+  }
+} ]

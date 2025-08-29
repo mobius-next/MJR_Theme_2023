@@ -1,0 +1,229 @@
+.prjt-list-wrap {
+    position: relative; 
+    display: inline-block;
+    width: 100%; 
+}
+ 
+.prjt-list-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+ 
+.prjt-list-main { 
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+   
+.prjt-list-item {
+    width: 47.5%;
+    text-align: center;
+    margin: 15px;
+    background-size: 155%;
+    background-position: center;
+    position: relative;
+    transition: all .7s ease;
+    display: none;
+}
+
+.prjt-list-item:hover { 
+    position: relative;
+    background-size: 142%;
+    transition: all .7s ease; 
+}
+
+.prjt-list-item:before {
+    content: "";
+    border: 2px solid #FFF;
+    position: absolute;
+    width: 93%;
+    height: 92%;
+    left: 20px;
+    top: 20px;
+    z-index: 1;  
+    transition: all .7s ease;
+}
+
+
+.prjt-list-item:after{
+    background-color: #171717;
+    content: "";
+    height: 100%;
+    left: 0;
+    opacity: .4;
+    position: absolute;
+    top: 0;
+    transition: all .7s ease;
+    width: 100%;
+}
+
+.prjt-list-item:hover:after {
+    content: "";
+    position: absolute;
+    background-color: #292929;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+    opacity: 0.8;
+    transition: all .7s ease;
+}
+
+.prjt-litem-inr {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+    z-index: 11;
+}
+ 
+.prjt-list-txt h3 {
+    color: #FFF;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    font-size: 36px;
+}
+
+.prjt-list-txt {
+    max-width: 470px;
+    margin: 0px auto;
+}
+
+.prjt-litem-link a {
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: 11;
+}
+
+.btn-purple span {
+    background-color: #582753;
+    border: 3px solid #582753;
+    color: #fff; 
+    font-family: Oranienbaum,serif;
+    border-radius: 0px;
+    display: inline-block;
+    font-size: 24px;
+    font-weight: 500;
+    min-width: 180px;
+    padding: 13px 30px;
+    text-align: center;
+    transition: all .5s ease;
+    cursor: pointer;
+}
+ 
+.btn-purple span:hover , 
+.btn-purple span:focus {
+      background-color: #582753;
+      border: 3px solid #582753;
+      color: #fff; 
+}
+
+.prjt-btm {
+    text-align: center;
+    padding-top: 40px;
+}
+
+
+
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+ 
+  .prjt-list-item {
+      width: 47%; 
+      margin: 10px; 
+      background-size: cover;
+  }
+  
+  .prjt-list-item:hover { 
+      position: relative;
+      background-size: cover;
+      transition: all .7s ease; 
+  }
+  
+  .prjt-list-btn a {
+      font-size: 30px;
+      min-width: 300px;
+  }
+
+  .prjt-litem-inr {
+      min-height: 450px; 
+  }
+  
+  .prjt-list-txt h3 { 
+      font-size: 30px;
+  }
+  
+  .prjt-list-txt {
+      max-width: 100%; 
+      padding: 0px 40px;
+  }
+
+  .prjt-list-item:before {
+      content: ""; 
+      width: 90%;
+      height: 90%; 
+  }
+  
+  .btn-purple span:hover , 
+  .btn-purple span:focus {
+      background-color: #582753;
+      border: 3px solid #582753;
+      color: #fff; 
+  }
+  
+  
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+
+  .prjt-list-item {
+      width: 100%; 
+      margin: 10px; 
+  }
+ 
+  .prjt-litem-inr {
+      min-height: 315px;
+      max-width: 220px;
+      margin: 0px auto;
+  }
+
+  .prjt-list-txt h3 {
+      color: #FFF;
+      text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+      font-size: 20px;
+  }
+  
+  .prjt-list-item:before { 
+      width: 90%;
+      height: 88%; 
+  }
+  
+  .btn-purple span { 
+      font-size: 20px; 
+      min-width: 150px;
+      padding: 10px 20px;  
+  }
+  
+  
+  
+  
+}
+
+@media (max-width: 479px) {
+   
+  .prjt-list-txt { 
+      padding: 0px 20px;
+  }
+ 
+  
+}

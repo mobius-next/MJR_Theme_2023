@@ -1,0 +1,103 @@
+<div class="{{name}} prcs-step-wrap">
+  <div class="page-center">
+    <div class="prcs-step-main"> 
+      <div class="prcs-hdr-otr">
+        {% if module.sub_title %}
+          <div class="prcs-step-stle">
+             <h5>{{ module.sub_title }}</h5>
+          </div> 
+        {% endif %}
+        {% if module.header %}
+          <div class="prcs-step-hdr">
+             <h2>{{ module.header }}</h2>
+          </div> 
+        {% endif %}
+      </div>
+      <div class="prcs-step-otr">  
+       <div class="prcs-step-left">  
+          <div class="prcs-step-image">
+            {% if module.image.src %}
+              {% set sizeAttrs = 'width="{{ module.image.width }}" height="{{ module.image.height }}"' %}
+              {% if module.image.size_type == 'auto' %}
+                {% set sizeAttrs = 'width="{{ module.image.width }}" height="{{ module.image.height }}" style="max-width: 100%; height: auto;"' %}
+              {% elif module.image.size_type == 'auto_custom_max' %}
+                {% set sizeAttrs = 'width="{{ module.image.max_width }}" height="{{ module.image.max_height }}" style="max-width: 100%; height: auto;"' %}
+              {% endif %}
+               {% set loadingAttr = module.image.loading != 'disabled' ? 'loading="{{ module.image.loading }}"' : '' %}
+              <img src="{{ module.image.src }}" alt="{{ module.image.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+            {% endif %}
+          </div>  
+       </div> 
+       <div class="prcs-step-rgt"> 
+         <div class="pstep-rgt-otr"> 
+            {% if module.content %}
+              <div class="prcs-step-cnt">
+                {{ module.content }}
+              </div> 
+            {% endif %}  
+          </div> 
+        </div>
+      </div>  
+       
+      <div class="prcs-card-otr">  
+       <div class="prcs-card-inr">  
+          <div class="prcs-icon">
+            {% if module.card.icon.src %}
+              {% set sizeAttrs = 'width="{{ module.card.icon.width }}" height="{{ module.card.icon.height }}"' %}
+              {% if module.card.icon.size_type == 'auto' %}
+                {% set sizeAttrs = 'width="{{ module.card.icon.width }}" height="{{ module.card.icon.height }}" style="max-width: 100%; height: auto;"' %}
+              {% elif module.card.icon.size_type == 'auto_custom_max' %}
+                {% set sizeAttrs = 'width="{{ module.card.icon.max_width }}" height="{{ module.card.icon.max_height }}" style="max-width: 100%; height: auto;"' %}
+              {% endif %}
+               {% set loadingAttr = module.card.icon.loading != 'disabled' ? 'loading="{{ module.card.icon.loading }}"' : '' %}
+              <img src="{{ module.card.icon.src }}" alt="{{ module.card.icon.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+            {% endif %}
+          </div>  
+          {% if module.card.title %}
+            <div class="prcs-step-title">
+               <h4>{{ module.card.title }}</h4>
+            </div> 
+          {% endif %}
+         
+          <div class="prcs-card-lst"> 
+            {% for item in module.card.list_item %}
+             <div class="prcs-lst-item">  
+              <div class="prcs-lst-txt">
+                 <p>{{ item.text }}</p> 
+              </div>  
+             </div> 
+            {% endfor %}
+          </div>  
+          {% if module.card.bottom_content %}
+            <div class="prcs-step-desc"> 
+              {{ module.card.bottom_content }}
+            </div> 
+          {% endif %} 
+          {% if module.card.button.text %}
+             <div class="prcs-step-btn {{ module.card.button.class }}">
+               {% set href = module.card.button.link.url.href %}
+                {% if module.card.button.link.url.type is equalto "EMAIL_ADDRESS" %}
+                  {% set href = "mailto:" + href %}
+                {% endif %}
+                <a href="{{ href }}"
+                  {% if module.card.button.link.open_in_new_tab %}target="_blank"{% endif %}
+                  {% if module.card.button.link.rel %}rel="{{ module.card.button.link.rel }}"{% endif %}
+                  >
+                  {{ module.card.button.text }}
+                </a> 
+             </div> 
+          {% endif %}  
+        </div>  
+      </div>  
+    </div> 
+	</div>
+</div>
+
+ 
+{% require_css %}
+<style> 
+   
+ 
+</style>
+{% end_require_css %}
+ 

@@ -1,0 +1,81 @@
+.logo-list-wrap {
+    position: relative; 
+    display: inline-block;
+    width: 100%; 
+}
+ 
+.logo-list-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+  
+.logo-list-otr {
+    max-width: 1150px;
+    margin: 0px auto;
+}
+
+.logo-list-main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+   
+.logo-list-item {
+    margin: 5px;
+    position: relative;
+}
+       
+
+ 
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+ 
+  .logo-list-item {
+      margin: 7px;
+      width: 18%;
+      text-align: center;
+  }
+
+  .logo-list-main { 
+      justify-content: center;
+  }
+  
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+  
+  .logo-list-img {
+      max-width: 80px !important;
+      text-align: center;
+      margin: 0px auto;
+  }
+  
+  .logo-list-main { 
+      align-items: center;
+  }
+  
+  .logo-list-item:nth-child(5) .logo-list-img {
+      max-width: 70px !important;
+  }
+
+  .logo-list-item {
+      margin: 15px 5px;
+      width: 29%;
+  }
+
+
+  
+}
+
+@media (max-width: 479px) {
+ 
+  
+  
+}

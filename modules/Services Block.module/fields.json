@@ -1,0 +1,228 @@
+[ {
+  "id" : "b3feac6d-d8d3-d0b2-2fe5-72967df4cc24",
+  "name" : "field_group",
+  "label" : "Field group",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : null,
+    "default" : 6
+  },
+  "children" : [ {
+    "id" : "da3f7137-d34c-afc3-87ef-03e4e0e2008d",
+    "name" : "image_field",
+    "label" : "Image",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Services/Frame.svg",
+      "alt" : "Frame",
+      "loading" : "lazy",
+      "width" : 80,
+      "height" : 78,
+      "max_width" : 80,
+      "max_height" : 78
+    }
+  }, {
+    "id" : "5c8e3564-531e-138b-b0f2-f0a37ec2a2b5",
+    "name" : "heading",
+    "label" : "Heading",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Home Remodeling"
+  }, {
+    "id" : "5f2b974a-9ed7-3faa-c664-8df29e5e207d",
+    "name" : "content",
+    "label" : "Content",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Lorem ipsum dolor sit amet consectetur. Adipiscing neque laoreet vulputate a consectetur senectus. Enim "
+  }, {
+    "id" : "3c5b3afa-f2b0-f05e-d992-d48914714561",
+    "name" : "link_text",
+    "label" : "Link Text",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Read More"
+  }, {
+    "id" : "8590d0fb-1e08-1d43-77ff-93b0f5d4e75b",
+    "name" : "link_field",
+    "label" : "Link",
+    "required" : false,
+    "locked" : false,
+    "supported_types" : [ "EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG", "CALL_TO_ACTION", "PHONE_NUMBER", "WHATSAPP_NUMBER", "PAYMENT" ],
+    "show_advanced_rel_options" : false,
+    "type" : "link",
+    "display_width" : null,
+    "default" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "image_field" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Services/Frame.svg",
+      "alt" : "Frame",
+      "loading" : "lazy",
+      "width" : 80,
+      "height" : 78,
+      "max_width" : 80,
+      "max_height" : 78
+    },
+    "heading" : "Home Remodeling",
+    "content" : "Lorem ipsum dolor sit amet consectetur. Adipiscing neque laoreet vulputate a consectetur senectus. Enim ",
+    "link_text" : "Read More",
+    "link_field" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }, {
+    "image_field" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Services/Frame.svg",
+      "alt" : "Frame",
+      "loading" : "lazy",
+      "width" : 80,
+      "height" : 78,
+      "max_width" : 80,
+      "max_height" : 78
+    },
+    "heading" : "Home Remodeling",
+    "content" : "Lorem ipsum dolor sit amet consectetur. Adipiscing neque laoreet vulputate a consectetur senectus. Enim ",
+    "link_text" : "Read More",
+    "link_field" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }, {
+    "image_field" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Services/Frame.svg",
+      "alt" : "Frame",
+      "loading" : "lazy",
+      "width" : 80,
+      "height" : 78,
+      "max_width" : 80,
+      "max_height" : 78
+    },
+    "heading" : "Home Remodeling",
+    "content" : "Lorem ipsum dolor sit amet consectetur. Adipiscing neque laoreet vulputate a consectetur senectus. Enim ",
+    "link_text" : "Read More",
+    "link_field" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }, {
+    "image_field" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Services/Frame.svg",
+      "alt" : "Frame",
+      "loading" : "lazy",
+      "width" : 80,
+      "height" : 78,
+      "max_width" : 80,
+      "max_height" : 78
+    },
+    "heading" : "Home Remodeling",
+    "content" : "Lorem ipsum dolor sit amet consectetur. Adipiscing neque laoreet vulputate a consectetur senectus. Enim ",
+    "link_text" : "Read More",
+    "link_field" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }, {
+    "image_field" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Services/Frame.svg",
+      "alt" : "Frame",
+      "loading" : "lazy",
+      "width" : 80,
+      "height" : 78,
+      "max_width" : 80,
+      "max_height" : 78
+    },
+    "heading" : "Home Remodeling",
+    "content" : "Lorem ipsum dolor sit amet consectetur. Adipiscing neque laoreet vulputate a consectetur senectus. Enim ",
+    "link_text" : "Read More",
+    "link_field" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }, {
+    "image_field" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/Services/Frame.svg",
+      "alt" : "Frame",
+      "loading" : "lazy",
+      "width" : 80,
+      "height" : 78,
+      "max_width" : 80,
+      "max_height" : 78
+    },
+    "heading" : "Home Remodeling",
+    "content" : "Lorem ipsum dolor sit amet consectetur. Adipiscing neque laoreet vulputate a consectetur senectus. Enim ",
+    "link_text" : "Read More",
+    "link_field" : {
+      "url" : {
+        "content_id" : null,
+        "type" : "EXTERNAL",
+        "href" : ""
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  } ]
+} ]

@@ -1,0 +1,123 @@
+[ {
+  "id" : "e376dae9-479e-2599-8df1-ef41aa656119",
+  "name" : "header",
+  "label" : "Header",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Meet Your Michael James Remodeling Team"
+}, {
+  "id" : "78ddacbf-392a-74e7-bb4f-7fb1456b623f",
+  "name" : "item",
+  "label" : "Item",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : "26045cdb-68cc-7fbd-fbdd-17da7add7a59",
+    "default" : 4
+  },
+  "children" : [ {
+    "id" : "29a8c547-0cdb-1cf7-1f6e-8d4d01af79f0",
+    "name" : "image",
+    "label" : "Person Image",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/About/person-2.png",
+      "alt" : "person-2",
+      "loading" : "lazy",
+      "width" : 300,
+      "height" : 299,
+      "max_width" : 300,
+      "max_height" : 299
+    }
+  }, {
+    "id" : "26045cdb-68cc-7fbd-fbdd-17da7add7a59",
+    "name" : "pname",
+    "label" : "Name",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Fate"
+  }, {
+    "id" : "0ace62a7-8758-dcc3-52b1-bffa27d19838",
+    "name" : "jtle",
+    "label" : "Job Title",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "DESIGNATION"
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/About/person-2.png",
+      "alt" : "person-2",
+      "loading" : "lazy",
+      "width" : 300,
+      "height" : 299,
+      "max_width" : 300,
+      "max_height" : 299
+    },
+    "pname" : "Fate",
+    "jtle" : "DESIGNATION"
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/About/person-2.png",
+      "alt" : "person-2",
+      "loading" : "lazy",
+      "width" : 300,
+      "height" : 299,
+      "max_width" : 300,
+      "max_height" : 299
+    },
+    "pname" : "Fate",
+    "jtle" : "DESIGNATION"
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/About/person-2.png",
+      "alt" : "person-2",
+      "loading" : "lazy",
+      "width" : 300,
+      "height" : 299,
+      "max_width" : 300,
+      "max_height" : 299
+    },
+    "pname" : "Fate",
+    "jtle" : "DESIGNATION"
+  }, {
+    "image" : {
+      "size_type" : "auto",
+      "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_2023/Images/About/person-2.png",
+      "alt" : "person-2",
+      "loading" : "lazy",
+      "width" : 300,
+      "height" : 299,
+      "max_width" : 300,
+      "max_height" : 299
+    },
+    "pname" : "Fate",
+    "jtle" : "DESIGNATION"
+  } ]
+} ]

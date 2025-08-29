@@ -1,0 +1,264 @@
+.footer-wrap {
+    position: relative;  
+    background-color: #fff;
+    padding: 0px 0px;
+}
+
+.page-center3 {
+    padding: 0px 30px;
+    max-width: 1900px;
+    margin: 0px auto;
+}
+ 
+.footer-wrap > div {
+    position: relative;
+    z-index: 9;
+}
+  
+.footer-logo img {
+    max-width: 270px;
+}
+
+.footer-btm {
+    background-color: #171717;
+    text-align: center;
+    padding: 17px 0px;
+    position: relative;
+}
+
+.footer-btm-inr {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer-smenu ul li a {
+    color: #CBCBCB;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration-line: underline;
+}
+
+.footer-smenu ul li {
+    margin-right: 30px;
+}
+
+.footer-top {
+    padding: 60px 0px;
+}
+
+.footer-col {
+    width: 25%;
+    position: relative;
+}
+
+.footer-title h5 {
+    color: #113628;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: Plus Jakarta Sans,sans-serif;
+}
+
+.footer-menu ul li a {
+    color: #656565;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.footer-menu ul li a:hover {
+    color: #582753; 
+}
+
+.footer-menu ul li {
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+.footer-otr {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+    
+.footer-cpyrgt p {
+    margin: 0!important;
+    color: #CBCBCB;
+    font-size: 13.672px;
+    font-weight: 400;
+    line-height: 23.8px;
+}
+
+.footer-social ul li a {
+    color: #383838;
+    font-size: 28px;
+}
+
+.footer-social ul li {
+    margin-right: 20px;
+}
+
+.footer-btn a { 
+    font-family: Plus Jakarta Sans,sans-serif;
+}
+
+.footer-btn a:hover ,
+.footer-btn a:focus { 
+    font-family: Plus Jakarta Sans,sans-serif;
+}
+
+.footer-btn {
+    margin-top: 40px;
+}
+
+.footer-txt p {
+    color: #656565;
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 12px !important;
+}
+
+.footer-txt p a {
+    color: #656565; 
+}
+
+.footer-social {
+    padding-top: 10px;
+}
+
+ 
+.back-to-top {
+  background-color: #582753;
+  text-decoration: none;
+  cursor: pointer;
+  width: 50px;
+  height: 50px;
+  z-index: 999;
+  position: fixed;
+  right: 40px;
+  bottom: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;   
+  color: #fff !important;
+}
+ 
+    
+.accordion-title {
+    margin: 0; 
+    cursor: pointer; 
+    line-height: 19px; 
+    color: #113628;
+    font-family: Plus Jakarta Sans,sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    position: relative;
+}
+
+span.ftr-icon {
+    position: absolute;
+    right: 0px;
+    top: -2px;
+}
+
+.accordion-inner.active span.ftr-icon {
+    transform: rotate(90deg);
+    top: -2px;
+}
+   
+.accordion-item {
+    border-bottom: solid 2px #D9D9D9;
+}
+ 
+ 
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+ 
+  .footer-col.footer-col1 {
+      width: 100%;
+      padding-bottom: 40px;
+  }
+
+  .footer-col {
+      position: relative;
+      width: 33%;
+  }
+   
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+  
+  
+}  
+
+@media (max-width: 767px) {
+    
+  .footer-col {
+      position: relative;
+      width: 100%;
+  }
+  
+  .footer-social ul {
+      flex-direction: row !important; 
+  }
+
+  .footer-cpyrgt p {
+      color: #fff; 
+      font-size: 10px;
+  }
+  
+  .footer-social ul li {
+      margin-left: 10px;
+      margin-right: 10px;
+  }
+    
+  .footer-logo img {
+      max-width: 100%;
+  }
+  
+  .footer-col {
+      position: relative;
+      width: 100%;
+      padding-bottom: 30px;
+  }
+  
+  .footer-top {
+      padding: 30px 0 0px;
+  }
+  
+  .back-to-top { 
+      width: 40px;
+      height: 40px;
+      z-index: 99999; 
+      right: 20px;
+      bottom: 30px; 
+  }
+
+  .footer-btm-inr { 
+      display: inline-block; 
+  }
+
+  .footer-smenu ul {
+      flex-direction: row;
+      justify-content: center;
+      width: 100%;
+  }
+  
+  .footer-smenu ul li {
+      margin-right: 10px;
+      margin-left: 10px;
+  }
+
+  
+  
+}
+
+@media (max-width: 479px) {
+
+ 
+  
+}
+

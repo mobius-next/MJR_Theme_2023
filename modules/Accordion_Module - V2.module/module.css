@@ -1,0 +1,327 @@
+.acrdn-wrap {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+      
+.acrdn-hdr h1 {
+    font-size: 82px;
+    color: #113628;
+}
+
+.acrdn-hdr {
+    padding-bottom: 70px;
+}
+
+.acrdn-desc p {
+    color: #707883;
+    font-size: 20px;
+}
+
+.acrdn-desc p a {
+    color: #727272;
+    font-weight: 600;
+    text-decoration-line: underline;
+}
+
+.acrdn-desc {
+    padding-bottom: 50px;
+}
+
+.hs-accordion__item {
+    border-bottom: 1px solid #e9e9e9;
+    float: left;
+    position: relative;
+    width: 100%;
+}
+  
+.hs-accordion__item button {
+    align-items: center;
+    -webkit-appearance: none;
+    background-color: transparent;
+    border: 0;
+    border-radius: 0;
+    color: #113628;
+    cursor: pointer;
+    display: flex;
+    flex-wrap: wrap;
+    font-family: Plus Jakarta Sans,sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 32px 40px 32px 0px;
+    position: relative;
+    text-align: left;
+    width: 100%;
+}
+
+.hs-accordion__item:last-of-type button {
+    border-bottom-color: transparent;
+}
+.hs-accordion__item button:focus {
+    outline: none;
+}
+.hs-accordion__item button:hover {
+/*     color: #00b9d6;
+    opacity: .8; */
+}
+.hs-accordion__item[aria-expanded=true] button {   /* [aria-expanded=true] means accordion will be 'open' */
+/*     color: #00b9d6;
+    border-bottom-color: #00b9d6; */
+}
+
+span.acrdn-dqicon {
+    display: none;
+    margin-right: 20px;
+}
+
+.hs-accordion__item.open button span.acrdn-dqicon {
+    display: block;
+    margin-right: 20px;
+}
+
+span.acrdn-lqicon {
+    display: block;
+    margin-right: 20px;
+}
+
+.hs-accordion__item.open button span.acrdn-lqicon {
+    display: none; 
+}
+
+.hs-accordion main {
+    margin: 0px 60px;
+}
+
+.hs-accordion__item-icon {
+    position: absolute;
+    height: 1.25em;
+    width: 1.25em;
+    right: 0px;
+    top: 50px;
+    -webkit-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+    /* border: 1px solid #a5a5a5; */
+    /* border-radius: 50%; */
+    -webkit-transition: all .2s ease-in;
+    -o-transition: all .2s ease-in;
+    transition: all .2s ease-in;
+    pointer-events: none;
+    opacity: 1;
+}
+.hs-accordion__item-icon:before {
+    display: none;
+    content: "";
+    position: absolute;
+    top: 16.5px;
+    left: -1px;
+    transform: rotate(47deg);
+    height: 1px;
+    width: 21px;
+    background-color: #000;
+}
+.hs-accordion__item-icon:after {
+    display: none;
+    content: "";
+    position: absolute;
+    top: 7px;
+    left: 22px;
+    transform: rotate(40deg);
+    height: 20px;
+    width: 1px;
+    background-color: #000;
+}
+.hs-accordion__item button:hover .hs-accordion__item-icon {
+/*     border-color: #00b9d6; */
+}
+.hs-accordion__item button:hover .hs-accordion__item-icon:before,
+.hs-accordion__item button:hover .hs-accordion__item-icon:after {
+    display: none;
+    background-color: #000;
+}
+.hs-accordion__item[aria-expanded=true] .hs-accordion__item-icon {
+/*     -webkit-transform: translateY(-50%) rotate(135deg);
+        -ms-transform: translateY(-50%) rotate(135deg);
+            transform: translateY(-50%) rotate(135deg);
+    border-color: transparent;
+    background-color: transparent; */
+}
+
+.hs-accordion__item.open .hs-accordion__item-icon {
+    transform: rotate(180deg);
+    right: 0px;
+    top: 34px;
+} 
+
+/* .hs-accordion__item[aria-expanded=true] .hs-accordion__item-icon:before  {  
+    transform: rotate(132deg);
+}
+.hs-accordion__item[aria-expanded=true] .hs-accordion__item-icon:after  {  
+    transform: rotate(141deg);
+} */
+
+.hs-accordion__item[aria-expanded=true] .hs-accordion__item-icon:before,
+.hs-accordion__item[aria-expanded=true] .hs-accordion__item-icon:after,
+.hs-accordion__item[aria-expanded=true] button:hover .hs-accordion__item-icon:before,
+.hs-accordion__item[aria-expanded=true] button:hover .hs-accordion__item-icon:after {
+    background-color: #000;   
+}
+.hs-accordion__item main { 
+    -webkit-transition: opacity .3s ease-out .2s, max-height .3s ease-out;
+    -o-transition: opacity .3s ease-out .2s, max-height .3s ease-out;
+    transition: opacity .3s ease-out .2s, max-height .3s ease-out;
+    line-height: 1.6; 
+    display: none;
+}
+.hs-accordion__item[aria-expanded=true] main {
+    opacity: 1;
+    max-height: 100%;
+    -webkit-transition: opacity .5s ease-in, max-height .5s ease-in;
+    -o-transition: opacity .5s ease-in, max-height .5s ease-in;
+    transition: opacity .5s ease-in, max-height .5s ease-in; 
+}
+.hs-accordion__item-content {
+    padding: 0px 0px 10px;
+}
+.hs-accordion__item-content p {
+    margin: 0;
+    text-align: left;
+    color: #656565;
+    font-size: 18px;
+}
+
+.hs-accordion__item-content p a {
+    color: #113628;
+    font-weight: 600;
+}
+ 
+.accordion {
+    list-style: none;
+    padding: 0;
+    margin: 0; 
+    margin-top: 10px;
+}
+  
+   
+
+
+/******** Mobile Styling *********/
+
+@media (max-width: 1080px) {
+     
+  .acrdn-hdr h1 {
+      font-size: 50px;
+  }
+  
+  .acrdn-hdr {
+      padding-bottom: 40px;
+  }
+  
+  .acrdn-desc {
+      padding-bottom: 20px;
+  }
+  
+  .hs-accordion__item button {
+      font-size: 20px;
+  }
+ 
+  .hs-accordion {
+      display: table;
+      margin: 0 0px;
+  }
+
+  .hs-accordion__item {
+      margin: 20px 0px 0;
+      position: relative;
+      width: 100%;
+  }
+
+  .hs-accordion__item-content p {
+      font-size: 16px;
+      margin: 0;
+      text-align: left;
+  }
+  
+  .acrdn-desc {
+      padding-bottom: 20px;
+  }
+  
+  .btn-left {
+      width: 10%;
+  }
+  
+  .btn-mid {
+      width: 88%;
+  }
+
+  
+  
+}
+
+@media only screen and (min-width:768px) and (max-width: 1024px) and (orientation: portrait) {
+   
+ 
+  
+  
+}  
+
+@media (max-width: 767px) {
+      
+  .acrdn-hdr {
+      padding-bottom: 14px;
+  }
+  
+  .acrdn-hdr h1 {
+      font-size: 36px;
+  }
+  
+  .acrdn-desc p { 
+      font-size: 16.349px;
+  }
+  
+  .hs-accordion main {
+      margin: 0 0px;
+  }
+
+  .hs-accordion__item button {
+      font-size: 14px;
+      padding: 0px 30px 14px 0px;
+  }
+      
+  .hs-accordion__item-icon {
+      right: 0;
+      top: 15px;
+  }
+   
+  .hs-accordion__item.open .hs-accordion__item-icon {
+      right: 0;
+      top: 7px;
+      transform: rotate(180deg);
+  }
+  
+  .acrdn-desc {
+      padding-bottom: 20px;
+  }
+  
+  .hs-accordion__item-content p {
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+      margin: 0;
+  }
+
+  .btn-mid {
+      width: 85%;
+  }
+  
+  .btn-left {
+      width: 14%;
+  }
+  
+}
+
+@media (max-width: 479px) {
+ 
+}  
+  
+

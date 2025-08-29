@@ -1,0 +1,102 @@
+[ {
+  "id" : "ddf3479c-5b87-2f2f-0b8a-cbe6849af659",
+  "name" : "heading",
+  "label" : "Heading",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<h6>Our Team Speaks</h6>\n<h2>Discover What Our Team Says</h2>"
+}, {
+  "id" : "c5d920f6-1433-a0a6-18d9-af53bc7ecbef",
+  "name" : "person_image",
+  "label" : "Person Image",
+  "required" : false,
+  "locked" : false,
+  "responsive" : true,
+  "resizable" : true,
+  "show_loading" : false,
+  "type" : "image",
+  "display_width" : null,
+  "default" : {
+    "size_type" : "auto",
+    "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/About/person.png",
+    "alt" : "person",
+    "loading" : "lazy",
+    "width" : 130,
+    "height" : 130,
+    "max_width" : 130,
+    "max_height" : 130
+  }
+}, {
+  "id" : "b89f7906-4d1a-2d4c-7b6c-435ba2b7103f",
+  "name" : "stars_image",
+  "label" : "Stars Image",
+  "required" : false,
+  "locked" : false,
+  "responsive" : true,
+  "resizable" : true,
+  "show_loading" : false,
+  "type" : "image",
+  "display_width" : null,
+  "default" : {
+    "size_type" : "auto",
+    "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/About/stars.svg",
+    "alt" : "stars",
+    "loading" : "lazy",
+    "width" : 138,
+    "height" : 28,
+    "max_width" : 138,
+    "max_height" : 28
+  }
+}, {
+  "id" : "1eb0db5b-da65-8f21-0e7b-ca70521c2ba4",
+  "name" : "pname",
+  "label" : "Name",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Fate Cheramie"
+}, {
+  "id" : "a11502c9-1dc9-2b3e-7d7a-0ccd37074b3d",
+  "name" : "job_title",
+  "label" : "Job Title",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "OPERATIONS MANAGER"
+}, {
+  "id" : "5ca85f96-fa74-b8fe-543c-aca74ea87de1",
+  "name" : "content",
+  "label" : "Content",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<h4>Collaborative Enviroment</h4>\n<p>Lorem ipsum dolor sit amet consectetur. Diam in vestibulum lectus et cursus interdum sodales quis netus. Blandit nisl augue.</p>"
+}, {
+  "id" : "29a8c547-0cdb-1cf7-1f6e-8d4d01af79f0",
+  "name" : "image",
+  "label" : "Image",
+  "required" : false,
+  "locked" : false,
+  "responsive" : true,
+  "resizable" : true,
+  "show_loading" : false,
+  "type" : "image",
+  "display_width" : null,
+  "default" : {
+    "size_type" : "auto",
+    "src" : "https://20904771.fs1.hubspotusercontent-na1.net/hubfs/20904771/MJR_CMS_2023/Images/About/team.png",
+    "alt" : "team",
+    "loading" : "lazy",
+    "width" : 610,
+    "height" : 482,
+    "max_width" : 610,
+    "max_height" : 482
+  }
+} ]

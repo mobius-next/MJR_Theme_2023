@@ -1,0 +1,97 @@
+<div class="hero-home"> 
+  {% for item in module.item %}
+  <div class="hero-inr">
+    <div class="hero-main" style="background-image: url({{ item.background_image.src }});">
+      <div class="page-center">
+        <div class="hero-wrap"> 
+          <div class="hero-slide-otr"> 
+            <div class="hero-slide"> 
+              <div class="hero-otr">  
+                <div class="hero-content"> 
+                  {% if item.header %}
+                    <div class="hero-header"> 
+                      <h1>{{ item.header }}</h1>
+                    </div>
+                  {% endif %}  
+                  {% if item.description %}
+                    <div class="hero-desc"> 
+                      {{ item.description }}
+                    </div>
+                  {% endif %}  
+                  {% if item.button.text %}
+                    <div class="hero-btn {{ item.button.class }}"> 
+                      {% set href = item.button.link.url.href %}
+                      {% if item.button.link.url.type is equalto "EMAIL_ADDRESS" %}
+                        {% set href = "mailto:" + href %}
+                      {% endif %}
+                      <a href="{{ href }}"
+                        {% if item.button.link.open_in_new_tab %}target="_blank"{% endif %}
+                        {% if item.button.link.rel %}rel="{{ item.button.link.rel }}"{% endif %}
+                        >
+                        {{ item.button.text }}
+                      </a>
+                    </div> 
+                  {% endif %}  
+                </div>  
+              </div> 
+            </div>
+          </div> 
+        </div>
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+{% require_css %}
+<style> 
+   
+</style>
+{% end_require_css %}
+ 
+{% require_js %}
+<script>
+  
+  $(document).ready(function() {
+    $('.hero-home').slick({        
+      autoplay: false,
+      autoplaySpeed: 5000, 
+      slidesToShow: 1, 
+      slidesToScroll: 1, 
+      adaptiveHeight: true,
+      fade: true,
+      dots: false,
+      cssEase: 'ease-in-out',
+      infinite: true,
+      arrows: true, 
+      responsive: [
+  				  {
+  				    breakpoint: 1024,
+  				    settings: { 
+  				    }
+  				  },
+    				{
+      				breakpoint: 600,
+      				settings: {
+        			slidesToShow: 1,
+        			slidesToScroll: 1,
+                dots: false
+     					}
+    				},
+    				{
+     					breakpoint: 480,
+     					settings: {
+        			slidesToShow: 1,
+        			slidesToScroll: 1,
+                dots: false
+      			}
+    				}
+  				]  
+    });    
+  }); 
+ 
+  
+</script>
+{% end_require_js %}
+
+ 
